@@ -4208,6 +4208,90 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you enrollment funnel for Islamic summer camps and Muslim youth camps — local SEO, faith-aware landing pages, registration and waitlist funnels, and trust-building short videos that turn searches into filled seats.",
     "slug": "camp-enrollment-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Small clinics and dental practices in the US, UK and Canada whose front desk is one person, and whose phone rings while that person is with a patient",
+      "Tradesmen and home-services businesses — plumbers, electricians, HVAC, roofing — whose best-paying jobs come by phone, and whose phone is missed while they are on a job",
+      "Women-only salons, Muslim-owned restaurants and small service businesses whose callers often prefer Urdu or Arabic, and hang up when nobody answers in their language",
+      "Any small service business that already has our funnel or Shorts work and wants the same treatment for the phone — the one channel a website can never answer"
+    ],
+    "deliverables": [
+      "A done-for-you AI receptionist on your own business number — it answers every call, day and night, in Urdu, Arabic and English, and books the appointment while the caller is still on the line",
+      "Trilingual call scripts written for your business — your services, your prices, your hours, your booking rules — in the words your callers actually use, not a generic robot script",
+      "Booking-system integration, so the AI books straight into your calendar and the appointment is real before the call ends — no double bookings, no paper diary to check later",
+      "A missed-call safety net — every call the AI cannot complete gets an instant SMS or WhatsApp callback, so no caller is ever left wondering whether you received them",
+      "A call summary after every call, sent to you — who called, what they wanted, what was booked — so you read your whole day in two minutes each morning",
+      "A free one-week demo on your own number first, with a report of the missed calls from that week, so you see the value before spending anything"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "Muslim woman in a hijab talking happily on her mobile phone in her bright living room, a cup of tea on the table, booking an appointment in her own language",
+        "caption": "A caller who can speak her own language does not hang up — she books. The Urdu and Arabic scripts are the part of this setup no generic AI tool will ever give your business.",
+        "src": "/images/services/ai-receptionist-setup-trilingual-calls.jpg"
+      },
+      {
+        "after": "deliverables",
+        "alt": "Laptop on a small business desk showing a call-summary dashboard with booked appointments and answered calls, a smartphone beside it showing a missed-call callback message, coffee cup nearby",
+        "caption": "Every call ends with a summary in your inbox — who called, what they wanted, what was booked. You read your whole day in two minutes each morning, and nothing slips through.",
+        "src": "/images/services/ai-receptionist-setup-demo-dashboard.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No. We do not build an AI tool, and we never pretend to. We set up your receptionist on established platforms such as Retell, Bland or Vapi, and we do the part those platforms do not sell: the trilingual scripts, the booking-system integration, the missed-call follow-up and the care plan that keeps it working month after month.",
+        "q": "Do you build the AI receptionist tool yourselves?"
+      },
+      {
+        "a": "No, and any agency that promises a number is selling certainty it does not control. A booking depends on your prices, your availability and the caller's decision. What we promise is the work that earns bookings: every call answered in seconds, in the caller's language, with a booking offered and a summary sent to you.",
+        "q": "Do you guarantee every call will be answered or booked?"
+      },
+      {
+        "a": "Yes — always, and in plain words at the start of the call. Callers are told they are speaking with your AI assistant, and they can ask for a human at any time. That honesty is not a limitation; it is why callers trust the system enough to book with it.",
+        "q": "Will callers know they are talking to an AI?"
+      },
+      {
+        "a": "Yes. The scripts are written in Urdu, Arabic and English, in the words your callers actually use — not machine-translated phrases. A Muslim-owned clinic or salon whose callers switch languages mid-sentence gets an answering service that switches with them, which is exactly what generic AI tools do not offer.",
+        "q": "Can the AI really speak Urdu and Arabic?"
+      },
+      {
+        "a": "We run the AI receptionist on your own business number for one full week, free. At the end of the week you get a report: how many calls came in, how many would have been missed, and what was booked. You judge the setup on your own numbers, then decide — the demo costs you nothing.",
+        "q": "What does the free one-week demo include?"
+      }
+    ],
+    "image": "/images/services/ai-receptionist-setup-hero.jpg",
+    "imageAlt": "Bearded Muslim small-business owner in a smart waistcoat answering a ringing desk phone with a smile in a bright modern clinic reception, a laptop beside him showing a call dashboard",
+    "imageCaption": "The phone is where your best customers arrive — and where most of them are lost. A business whose phone is answered in seconds, in the caller's own language, wins the booking before price is ever compared.",
+    "isNew": true,
+    "name": "AI Receptionist Setup",
+    "priceLabel": "$499–$999 setup + $149–$299/mo",
+    "priceNote": "The one-time setup is $499–$999, plus a $149–$299 monthly care plan for script updates, call summaries and booking-system integration. The AI tool subscription itself (about $49–$199 a month) is your own cost, stated upfront — never hidden inside our fee. Start with the free one-week demo on your own number, see the missed calls from that week, and decide with the facts in front of you.",
+    "problem": [
+      "It is a Tuesday afternoon in Houston and a plumber is under a sink, his hands full, his phone ringing in his van. The caller is a homeowner with a burst pipe who needs someone today. The phone rings four times, goes to voicemail, and the homeowner does what 82 percent of callers do — she calls the next plumber on the list. The first plumber never knew she existed, never knew the job was worth $1,200, and never knew that the call he missed at 2:40 in the afternoon was the most expensive call of his week. His website is fine, his reviews are fine, and his phone — the one channel every customer uses first — is the leak nobody measures.",
+      "The arithmetic makes the leak expensive. About 62 percent of small-business calls go unanswered, 85 percent of those callers never ring back, and a single missed call is worth $425 in legal services and up to $1,200 in home services. A ten-person service business loses roughly $4,000 to $7,000 every month to missed calls alone. Yet the phone is treated as an afterthought: a voicemail, a missed-call list nobody returns, a receptionist who is busy with the customer standing in front of them. The customers are already calling, the jobs are already there, and the answering is missing."
+    ],
+    "process": [
+      {
+        "text": "We run the AI receptionist on your own business number for one week, free, and report what it caught: how many calls came in, how many would have been missed, and what was booked. You judge the setup on your own numbers before spending anything.",
+        "title": "Free one-week demo"
+      },
+      {
+        "text": "Your services, prices, hours and booking rules, written into Urdu, Arabic and English scripts in the words your callers actually use, connected to your calendar so bookings are real before the call ends. We never build a tool — we set up an established platform, and we test every script with real calls before it goes live.",
+        "title": "We build the setup"
+      },
+      {
+        "text": "Every call is answered in seconds, every booking lands in your calendar, every call ends with a summary sent to you, and the care plan keeps the scripts, the booking rules and the follow-up working month after month. Each month's report shows what was answered, what was booked, and what you recovered.",
+        "title": "Your phone never misses a caller again"
+      }
+    ],
+    "proof": "The numbers are the proof: about 62 percent of small-business calls go unanswered, 85 percent of those callers never ring back, and 82 percent call a competitor straight away — while a ten-person service business loses roughly $4,000 to $7,000 a month to missed calls. The market behind the fix is growing fast: the AI receptionist market is forecast to grow from about $2.7 billion in 2025 to about $31.3 billion by 2035, and RingCentral's AI Receptionist reached 16,400 customers in the second quarter of 2026, up 400 percent in a year. An AI receptionist costs about $600 to $4,800 a year against $30,000 to $60,000 for a human receptionist — yet no one sells a done-for-you setup with Urdu and Arabic scripts to the small Muslim-owned businesses whose callers need them most. We start with a free one-week demo on your own number, so you see exactly what you are losing before deciding anything.",
+    "related": [
+      "clinic-shorts-retainer",
+      "trusted-tradesman-funnel"
+    ],
+    "short": "Done-for-you AI receptionist for small service businesses — 24/7 phone answering in Urdu, Arabic and English, appointments booked while the caller is still on the line, missed calls followed up by SMS and WhatsApp, and a summary of every call sent to you.",
+    "slug": "ai-receptionist-setup"
   }
 ];
 

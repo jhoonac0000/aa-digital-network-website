@@ -119,6 +119,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/tutoring-enrollment-funnel`, lastModified: "2026-11-27", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-muslim-tutoring-centers-win-more-students`, lastModified: "2026-11-27", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/camp-enrollment-funnel`, lastModified: "2026-11-28", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-islamic-summer-camps-fill-every-seat`, lastModified: "2026-11-28", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-islamic-summer-camps-fill-every-seat`, lastModified: "2026-11-28", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/ai-receptionist-setup`, lastModified: "2026-11-29", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist`, lastModified: "2026-11-29", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

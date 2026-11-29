@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-small-businesses-stop-missing-calls-with-an-ai-receptionist">
+            <img className="card-img" src="/images/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist.jpg" alt="Small salon reception desk at golden hour with a desk phone ringing unanswered, an empty chair and an open appointment book, warm light through the window" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist">How Small Businesses Stop Missing Calls With an AI Receptionist</Link></h3>
+            <p>Your phone misses 62% of calls — and most callers never ring back. Here is the AI receptionist setup that answers in Urdu, Arabic and English.</p>
+            <p className="small"><Link href="/services/ai-receptionist-setup">Related service →</Link></p>
+          </div>
           <div className="card" key="why-your-cold-emails-go-to-spam">
             <img className="card-img" src="/images/blog/why-your-cold-emails-go-to-spam.jpg" alt="Illustration of cold emails being diverted by a spam filter shield into a junk folder instead of reaching the inbox" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/why-your-cold-emails-go-to-spam">Why Your Cold Emails Go to Spam</Link></h3>
