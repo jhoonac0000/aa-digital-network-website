@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-ziyarat-tour-operators-fill-every-group">
+            <img className="card-img" src="/images/blog/how-ziyarat-tour-operators-fill-every-group.jpg" alt="Muslim family with suitcases and backpacks walking through a bright modern airport departure hall, parents and two children in modest dress" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-ziyarat-tour-operators-fill-every-group">How Ziyarat Tour Operators Fill Every Group</Link></h3>
+            <p>22 million pilgrims reached Karbala for Arbaeen 2026 — yet most small ziyarat operators are invisible on Google. Here is the funnel that fills their groups.</p>
+            <p className="small"><Link href="/services/ziyarat-group-booking-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-small-businesses-stop-missing-calls-with-an-ai-receptionist">
             <img className="card-img" src="/images/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist.jpg" alt="Small salon reception desk at golden hour with a desk phone ringing unanswered, an empty chair and an open appointment book, warm light through the window" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist">How Small Businesses Stop Missing Calls With an AI Receptionist</Link></h3>

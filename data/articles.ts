@@ -5966,6 +5966,131 @@ export const ARTICLES: Article[] = [
     "service": "ai-receptionist-setup",
     "slug": "how-small-businesses-stop-missing-calls-with-an-ai-receptionist",
     "title": "How Small Businesses Stop Missing Calls With an AI Receptionist"
+  }  ,
+  {
+    "excerpt": "22 million pilgrims reached Karbala for Arbaeen 2026 — yet most small ziyarat operators are invisible on Google. Here is the funnel that fills their groups.",
+    "extraImages": [
+      {
+        "after": "The evening search: where the decision is made",
+        "alt": "Muslim family sitting together around a dining table in the evening discussing a group pilgrimage trip, a laptop open on the table showing a travel booking page",
+        "caption": "The decision is made at home, in the evening, with the family around the table. If your pages have no clear trip details and no easy way to inquire, that evening belongs to another operator.",
+        "src": "/images/blog/how-ziyarat-tour-operators-fill-every-group-2.jpg"
+      },
+      {
+        "after": "The WhatsApp reply that wins the booking",
+        "alt": "Close-up of a laptop screen on a desk showing a clean group trip booking page with travel dates and hotel options, a blank notebook with a pen and a steaming cup of tea beside it",
+        "caption": "A booking is won in the reply, not in the advert: a family that gets a clear answer in minutes stops calling other operators.",
+        "src": "/images/blog/how-ziyarat-tour-operators-fill-every-group-3.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly group-booking retainer. We start with a free ziyarat visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Ziyarat Group Booking Funnel cost?"
+      },
+      {
+        "a": "No — never. We are not a travel agency, not a visa agent, and not an Iraq or Iran permit handler. We build the funnel that brings you qualified group-booking inquiries. The travel itself, the visa, the permits and the hotels stay entirely with you as the licensed operator.",
+        "q": "Are you a travel agency or visa agent?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. We make no visa guarantee, no price guarantee and no safety guarantee — prices change, visas and permits are decided by the authorities, and conditions in Iraq and Iran can change. What we promise is the work that earns enquiries: trip pages families trust, a profile they can find, and replies that arrive fast.",
+        "q": "Do you guarantee visas, prices or safety?"
+      },
+      {
+        "a": "No — we never claim shrine footage, never present a stock clip as a real trip, and never use a past pilgrim's words without permission. The videos show your operation, your trips and written reviews on screen. Trust is the whole business here, and a funnel that fakes it is not a funnel.",
+        "q": "Do your videos show the shrines or real pilgrims?"
+      },
+      {
+        "a": "No — but the window is short. Shaban groups depart in early January 2027, with 3 Shaban falling on 5 January and 15 Shaban on 16 January, and families are booking now. Starting this week puts your trip pages in front of them while they are choosing. Starting in January means competing after most seats are already taken.",
+        "q": "When should our operation start — is it too late for the Shaban trips?"
+      }
+    ],
+    "image": "/images/blog/how-ziyarat-tour-operators-fill-every-group.jpg",
+    "imageAlt": "Muslim family with suitcases and backpacks walking through a bright modern airport departure hall, parents and two children in modest dress",
+    "imageCaption": "The first booking is decided in a search, not in the office: a family that finds an operator that explains its trips plainly is a family that inquires.",
+    "related": [
+      {
+        "slug": "how-umrah-travel-agencies-win-more-bookings",
+        "title": "How Umrah Travel Agencies Win More Bookings"
+      },
+      {
+        "slug": "why-local-businesses-lose-customers-on-google",
+        "title": "Why Local Businesses Lose Customers on Google"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "If you run a small or mid-size ziyarat tour operation and want more group bookings, the honest answer is a system, not a single advert. A complete Google Business Profile, local pages that match the searches Shia families actually type, a landing page for every group trip with its dates, hotel distance and ground price, and a WhatsApp inquiry funnel that answers fast will do more for your booking diary than any one-off promotion. Shia families are not browsing for inspiration — they are planning the most important journey of their lives — and they are choosing the operator that explains it first.",
+          "That is the whole idea behind the service we run for ziyarat operators: a [Ziyarat Group Booking Funnel](/services/ziyarat-group-booking-funnel) that builds the profile, the local pages, the trip pages and the inquiry flow for you, for $499 to $799 a month after a $1,000 to $2,000 build, starting with a free audit of what a family finds when it searches for you today. Everything in this guide explains how that funnel works, what families actually search for, and what it can and cannot promise — so you can judge whether it fits your operation before spending anything."
+        ]
+      },
+      {
+        "heading": "The family planning their first ziyarat",
+        "paragraphs": [
+          "Picture a family in Dearborn. The parents, the grandmother and two adult children have been saving for two years for their first ziyarat to Karbala. The decision is the biggest the family will make all year — which Shaban or Ramzan group, which hotel, how far the walk to the Haram will be for the grandmother, and whether the price they are quoted today will still be the price when they pay. They open a laptop one evening after dinner and search \"Karbala ziyarat from Detroit\". What they find is a big aggregator site, one operator whose website lists no trips at all, and a Facebook page last updated nine months ago. They send a message. Nobody answers that evening. They give up and ask at the masjid instead. The small licensed operator three streets away that could have helped them never knew the family existed — because the family could not find it.",
+          "We see this pattern across every ziyarat market we audit, and it is rarely about the operator's quality. The invisible operator usually assumes the problem is that families are too few, or too price-sensitive, or too hard to reach. They are none of those things. They are a proven, growing market — about 22 million pilgrims travelled to Karbala for Arbaeen 2026, up from about 21.1 million in 2025, with about 5 million foreign pilgrims from 172 countries — and they are searching every day, in every city with a Shia community. The problem is upstream: the operators that understand them are invisible in the one place families look, and the operators that are visible do not understand them.",
+          "There is a second, quieter cost. Every family that gives up on finding an operator, or books with a big aggregator because nobody local offered an alternative, is a family that will remember who helped them — and who did not. A single group trip is worth about $26,000 in ground-package revenue — 40 adults at about $650 each, before airfare and visa — so one extra filled group repays a whole year of a marketing retainer several times over. But the real arithmetic is not the operator's: it is the family's. Ziyarat is the biggest journey of their lives, and the operator that explains its trips plainly is the one they will choose — and recommend to every cousin, colleague and masjid friend they know."
+        ]
+      },
+      {
+        "heading": "What families actually search for",
+        "paragraphs": [
+          "Start with the searches, because they explain why this is worth fixing. Shia families do not search the way travel agencies think they search. They search in worry, in plain words, on a phone, in the evening — and they call the first result that explains it in language they understand. \"Karbala ziyarat from Houston\" is typed by a family that has already decided to travel. \"Ziyarat tours near me\" is typed by a family that wants a real office and a real person. \"Shaban ziyarat packages 2027\" is typed by a family planning around an Islamic date, often months ahead. And a search with a hotel distance is typed by a family comparing value before they ever call.",
+          "Two consequences follow. First, if your website is generic — \"ziyarat tours\" with no city, no dates, no hotel distances and no ground prices — you are absent from the exact searches that matter, even if you rank well for generic terms. The family searching for a trip from their city never sees you, because Google matches their words to your pages, and your pages do not have their words. Second, the family who does find you will compare your pages against competitors' pages — and judge you on clarity, honesty and ease of inquiry, not on the brochure they cannot verify. A page that lists the dates, the hotel distance, the inclusions and the ground price, and offers an inquiry in one tap, beats a bigger operator with a silent website, every time.",
+          "This is where a small ziyarat operator should win easily, and where most operators say almost nothing. A Shia family choosing an operator is checking a specific list — consciously or not. Which Islamic dates, and in which hotel, how far from the Haram? What is included, and what is not? What does it cost, and when was that price checked? Who do they call if something goes wrong? Generic travel-marketing agencies cannot write this list credibly, because they do not know which details matter — the Shaban and Arbaeen calendar, Haram distance, group logistics, the Urdu-speaking family deciding together — and the operators themselves are organisers, not marketers."
+        ],
+        "bullets": [
+          "\"Karbala ziyarat from [city]\" — the highest-intent search in the whole system, typed by a family that has already decided to travel and is choosing which operator to book with",
+          "\"Ziyarat tours near me\" — the search of a family that wants a real office, a real person, and someone they can visit before they pay",
+          "\"Shaban ziyarat packages 2027\" or \"Arbaeen group 2027\" — the search of a family planning around an Islamic date, often months ahead, looking for the operator that has those dates ready",
+          "\"Najaf ziyarat package price\" with a hotel distance — the search of a family comparing value, checking how far the hotel is from the Haram before they ever call"
+        ]
+      },
+      {
+        "heading": "The evening search: where the decision is made",
+        "paragraphs": [
+          "The decision to book a ziyarat is almost never made in an office. It is made at home, in the evening, with the family around the table — usually after something happened: a parent mentioned it at dinner, a friend came back from Karbala, a Shaban date made them count the weeks. One partner reads, the other listens, the grandmother asks about the walking distance, and together they decide whether to message someone. That is the moment the funnel is built for, and it is the moment most operator websites completely ignore.",
+          "So the funnel starts with the evening reader in mind. The trip pages are written in plain language, not travel-agent language — short sentences, clear headings, no jargon without an explanation beside it. The trip details sit on the page, not behind a form: a family can read the dates, the hotel distance, the inclusions and the ground price without giving an email address first, because trust is earned before it is asked for. And the inquiry is one tap, on WhatsApp or a short form, with a clear statement of what happens next and what it costs. A family that finds their exact questions answered does not keep searching. They ask, they get an answer, and they come to you.",
+          "Notice what this list is: your daily working knowledge, the things you explain at every first inquiry without thinking. A generic agency cannot write it, because it does not know which details a careful family checks first. And an operator that hides the trip details and the price until the family is already on the phone is asking the most careful customers in the market to commit blind. Say it plainly on your pages. The evening reader is not shopping for the cheapest operator. They are shopping for the operator they can trust with the biggest journey of their lives."
+        ]
+      },
+      {
+        "heading": "One page per trip: the change that fills seats",
+        "paragraphs": [
+          "Most small operators list their trips in one place — a single page, a PDF, or a Facebook post — and wonder why the phone stays quiet. A family comparing trips does not want a list. They want a page. One page for the 3 Shaban group, one page for the 15 Shaban group, one page for the Ramzan group: each with its own Islamic and Gregorian dates, its own hotel and distance from the Haram, its own inclusions, its own ground price and the date that price was checked, and the seats left. A family that lands on the exact page for the exact trip they want does not keep searching. They read, they compare, and they inquire.",
+          "The page-per-trip change does three jobs at once. First, it matches the search: Google can send the family searching for \"Shaban ziyarat from Chicago\" to the Shaban page, not to a homepage that says nothing about Shaban. Second, it answers the family's real questions before they ask them — the grandmother's walking distance, the children's beds, the ziyarat days in Najaf and Kazmain, what is included and what is not — so the inquiry that arrives is already serious. Third, it proves the operator is real and organised: an operator with a page for every trip is an operator that runs real groups, and families can feel the difference between that and a bare Facebook page in seconds.",
+          "Building those pages is our work, not yours: the local pages, the trip pages in your approved wording with your real prices and price-check dates, and the follow-up sequence that turns an inquiry into a booked family — gently, in the family's own language, with no pressure and no countdown timers. A family that has just been helped for free does not need to be chased. They book, because the next step is obvious, and because the operator that just explained its trips plainly is the operator they want to travel with."
+        ]
+      },
+      {
+        "heading": "The WhatsApp reply that wins the booking",
+        "paragraphs": [
+          "Families decide together, in a group chat, in the evening — and the operator that answers first usually wins the booking. That is the whole reason the funnel is built around WhatsApp, not around a contact form nobody checks. When a family messages at 9pm about a Shaban group, the reply cannot wait until Monday morning, because by Monday they have messaged three other operators and booked with the one that answered. Speed is not a nice extra here. It is the funnel.",
+          "So the inquiry flow is built for the evening, not for office hours. A WhatsApp inquiry reaches a real person fast, with the trip details already in front of them. A missed message gets a follow-up, not silence. A family that asked about Shaban gets the Shaban page, not a generic brochure. And every inquiry arrives organised — which trip, which dates, how many travellers — so the person answering can give a real answer in the first message instead of asking five questions back. The operators that win bookings are rarely the cheapest. They are the ones that answer, clearly, while the family is still deciding.",
+          "This is also why the funnel never makes a promise it cannot keep. No visa guarantee, no price guarantee, no safety guarantee, no \"guaranteed Haram view\" headline. The reply is honest about what is fixed and what can change, and the price-check date on the page says so in plain words. A family planning ziyarat is listening for honesty, because the journey matters too much for a sales trick. The operator that answers fast and answers honestly is the operator the family books with — and the operator the whole masjid hears about. The same speed discipline is why an [instant lead response](/services/instant-lead-response) system matters for every inquiry the funnel brings in."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "Every operator owner we work with asks the same question, usually first: where is the line? The answer is that the line is absolute, and the funnel is built around it. We are not a travel agency. We are not a visa agent. We are not an Iraq or Iran permit handler. The funnel sends qualified families to you, a licensed operator. The travel, the visa, the permits and the hotels stay entirely with you. A funnel that blurs that line is not a funnel — it is a liability, and we will not build one.",
+          "Two more boundaries are absolute. We never guarantee a visa, a price or safety, because prices change, visas and permits are decided by the authorities, and conditions in Iraq and Iran can change — in 2026, regional war cut pilgrim flow from February to May and about 80% of Najaf's hotels closed, before Arbaeen crowds came back to record levels in August. And we never use pressure tactics: no countdown timers on a page about a family's ziyarat, no \"book now or lose your place\" headlines, no fake urgency around a sacred journey. The pitch, if you can call it that, is trust: a family planning ziyarat deserves an operator that understands why it matters, and the funnel exists to make that operator findable.",
+          "The same honesty rule governs the whole funnel. No fake testimonials, no invented pilgrims, no shrine footage claimed as a real trip, no borrowed credentials. The proof on the page is the public arithmetic — about 22 million pilgrims at Arbaeen 2026, about 5 million of them foreign, Iraq's tourism revenue up 25% in a year — and the free audit that shows an operator exactly where it stands before spending anything. A family choosing an operator for ziyarat is listening for honesty, and honesty is the one thing a funnel cannot fake."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "Our [Ziyarat Group Booking Funnel](/services/ziyarat-group-booking-funnel) is $499 to $799 a month depending on the scope of lead management and the number of cities you serve, with a one-time build of $1,000 to $2,000, starting with a free ziyarat visibility audit so you see what families find today before committing. For scale: a single group trip is worth about $26,000 in ground-package revenue — 40 adults at about $650 each — so one extra filled group repays a whole year of the funnel several times over, and unlike an advert, the profile, pages and reviews you build keep working after the month ends. And the Shaban groups depart in early January 2027, with families booking now — so the operators that are findable now take the bookings. Message us on WhatsApp with your city and we will check your local competition as part of the audit.",
+          "Two boundaries, stated plainly. We are not a travel agency, visa agent or permit handler — that stays entirely with your licensed operation. And nobody can guarantee a visa, a price, safety or a number of bookings: inquiries depend on competition, reviews, prices and many factors outside any agency's control, and any agency that guarantees bookings is selling certainty that does not exist. What we can promise is the work itself — trip pages families trust, every trip explained plainly, inquiries that arrive fast, and steady activity — reported in plain monthly numbers, so you can judge us on your own groups filling up. The same discipline applies to the moment an enquiry arrives, which is why the same funnel thinking works for any community travel business — it is the same discipline behind our [Umrah Booking Funnel](/services/umrah-booking-funnel) for Umrah agencies and our [GBP fix and review system](/services/gbp-fix-review-system) for local businesses. If this fits your operation, the audit is free, and the first step is a message."
+        ]
+      }
+    ],
+    "service": "ziyarat-group-booking-funnel",
+    "slug": "how-ziyarat-tour-operators-fill-every-group",
+    "title": "How Ziyarat Tour Operators Fill Every Group"
   }
 ];
 

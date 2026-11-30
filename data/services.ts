@@ -4292,6 +4292,91 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you AI receptionist for small service businesses — 24/7 phone answering in Urdu, Arabic and English, appointments booked while the caller is still on the line, missed calls followed up by SMS and WhatsApp, and a summary of every call sent to you.",
     "slug": "ai-receptionist-setup"
+  }  ,
+  {
+    "audiences": [
+      "Small and mid-size Shia ziyarat tour operators in the US, UK and Canada",
+      "Family-run karwan organisers running Shaban, Ramzan and Arbaeen groups to Karbala and Najaf",
+      "Operators whose bookings still come only from masjid announcements and WhatsApp groups",
+      "Operator owners who are organisers first and marketers second"
+    ],
+    "deliverables": [
+      "Google Business Profile optimisation: correct categories, services, hours and photos, so \"Karbala ziyarat from [your city]\" and \"ziyarat tours near me\" find you first",
+      "Local SEO pages for your city and your trips — Shaban ziyarat, Ramzan ziyarat, Arbaeen group — in the words Shia families actually search",
+      "A landing page for every group trip: Islamic and Gregorian dates, hotel distance from the Haram, inclusions, ground price and seats left — so a family can compare without calling three operators",
+      "A WhatsApp inquiry and group-booking funnel, so a family that messages in the evening reaches a real person fast, and no enquiry is ever missed silently",
+      "Trust-building short videos — operator introduction, hotel-near-Haram walkthrough, past pilgrims' written reviews on screen — never claiming shrine footage or a real trip",
+      "A free ziyarat visibility audit first: what a family finds when it searches for ziyarat tours in your city today",
+      "A short monthly report: enquiries, group inquiries, and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "Muslim family with two children sitting together at a dining table at home in the evening, parents looking at a laptop showing pilgrimage travel packages",
+        "caption": "One search, one family decision. The operator that appears with a complete profile, clear trip pages and a working inquiry is the one the family trusts in that moment.",
+        "src": "/images/services/ziyarat-group-booking-funnel-search.jpg"
+      },
+      {
+        "after": "deliverables",
+        "alt": "Smartphone on a wooden desk showing a friendly chat conversation with a travel agency about Karbala trip dates, a passport and printed itinerary beside it",
+        "caption": "The booking is won in the reply, not in the advert: a family that gets a clear answer in minutes stops calling other operators.",
+        "src": "/images/services/ziyarat-group-booking-funnel-whatsapp.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are not a travel agency, not a visa agent, and not an Iraq or Iran permit handler. We build the funnel that brings you qualified group-booking inquiries. The travel itself, the visa, the permits and the hotels stay entirely with you as the licensed operator.",
+        "q": "Are you a travel agency or visa agent?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. We make no visa guarantee, no price guarantee and no safety guarantee — prices change, visas and permits are decided by the authorities, and conditions in Iraq and Iran can change. What we promise is the work that earns enquiries: trip pages families trust, a profile they can find, and replies that arrive fast.",
+        "q": "Do you guarantee visas, prices or safety?"
+      },
+      {
+        "a": "No — we never claim shrine footage, never present a stock clip as a real trip, and never use a past pilgrim's words without permission. The videos show your operation, your trips and written reviews on screen. Trust is the whole business here, and a funnel that fakes it is not a funnel.",
+        "q": "Do your videos show the shrines or real pilgrims?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly group-booking retainer. We start with a free ziyarat visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Ziyarat Group Booking Funnel cost?"
+      },
+      {
+        "a": "Yes — a small family-run karwan is a common starting point. The funnel is built around your real capacity: the trip pages, the WhatsApp inquiry flow and the follow-up all work whether you run two groups a year or twenty. A small operator that answers fast beats a large agency that does not answer at all.",
+        "q": "I run a small family karwan. Can this still work?"
+      }
+    ],
+    "image": "/images/services/ziyarat-group-booking-funnel-hero.jpg",
+    "imageAlt": "Warm modern travel agency office interior with a consultant desk, pilgrimage tour brochures, a large wall map of the Middle East and a framed certificate on the wall",
+    "imageCaption": "The first booking is decided in a search, not in the office: a family that finds an operator that explains its trips plainly is a family that inquires.",
+    "isNew": true,
+    "name": "Ziyarat Group Booking Funnel",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $499–$799 monthly group-booking retainer. Start with the free ziyarat visibility audit, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A Shia family in Houston has been saving for two years for their first ziyarat to Karbala. The parents, the grandmother and two adult children will travel together, and the decision is the biggest the family will make all year — which Shaban or Ramzan group, which hotel, how far the walk to the Haram will be for the grandmother, and whether the price they are quoted today will still be the price when they pay. They search \"Karbala ziyarat from Houston\" and find big aggregator sites, one operator whose website lists no trips at all, and a Facebook page last updated nine months ago. Nobody answers their message that evening. They give up and ask at the masjid instead. The small licensed operator three streets away that could have helped them never knew the family existed — because the family could not find it.",
+      "The arithmetic makes the invisibility expensive. About 22 million pilgrims travelled to Karbala for Arbaeen 2026 — up from about 21.1 million in 2025 — with about 5 million foreign pilgrims from 172 countries, and Iraq's tourism revenue rose 25% in 2024 to $5.7 billion. A single group trip is worth about $26,000 in ground-package revenue — 40 adults at about $650 each, before airfare — so one extra filled group repays a whole year of a marketing retainer several times over. And the timing is unforgiving: Shaban groups depart in early January 2027 and the Ramzan trip runs from late February, with families booking months ahead. Yet most small ziyarat operators still run on referrals and masjid announcements, with no trip-specific pages on Google and no specialist marketing agency serving them at all. So the gap stays open, in every city where Shia families are searching for their next ziyarat."
+    ],
+    "process": [
+      {
+        "text": "We search the way a Shia family searches — \"Karbala ziyarat from [your city]\", \"Najaf ziyarat packages\" — and report what they find: your profile, your reviews, and the operators Google shows instead of you.",
+        "title": "Ziyarat visibility audit"
+      },
+      {
+        "text": "Profile, local pages, a landing page for every group trip, the WhatsApp inquiry funnel and trust-building videos, built with your approved wording and your real prices with a price-check date. We never claim shrine footage and never guarantee a visa, a price or safety.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Enquiries arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own groups filling up — especially as the Shaban and Ramzan booking windows open.",
+        "title": "Families reach you, you fill the group"
+      }
+    ],
+    "proof": "The demand is the proof: about 22 million pilgrims at Arbaeen 2026, about 5 million of them foreign — up from 4.1 million in 2025 — Iraq's tourism revenue up 25% in a year to $5.7 billion, and the government earmarking about $620 million for Karbala and Najaf infrastructure. Small operators already prove the group model works: KBM Tours of Richmond Hill, New York, has run more than 2,000 pilgrims over ten years and is now on its 45th and 46th groups. Against a $499 to $799 monthly retainer, one extra filled group — about $26,000 in ground-package revenue — repays the whole year several times over. We start with a free ziyarat visibility audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "umrah-booking-funnel",
+      "halal-local-seo"
+    ],
+    "short": "Done-for-you group-booking funnel for small and mid-size Shia ziyarat tour operators — local SEO, Google Business Profile, a landing page for every group trip and a WhatsApp inquiry funnel that turns searches into filled Karbala and Najaf groups.",
+    "slug": "ziyarat-group-booking-funnel"
   }
 ];
 
