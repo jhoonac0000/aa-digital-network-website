@@ -123,6 +123,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/ai-receptionist-setup`, lastModified: "2026-11-29", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-small-businesses-stop-missing-calls-with-an-ai-receptionist`, lastModified: "2026-11-29", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/ziyarat-group-booking-funnel`, lastModified: "2026-11-30", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-ziyarat-tour-operators-fill-every-group`, lastModified: "2026-11-30", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-ziyarat-tour-operators-fill-every-group`, lastModified: "2026-11-30", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/nusuk-hajj-readiness-funnel`, lastModified: "2026-12-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-hajj-travel-agencies-fill-their-groups`, lastModified: "2026-12-01", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

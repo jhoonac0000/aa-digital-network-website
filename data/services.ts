@@ -4377,6 +4377,91 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you group-booking funnel for small and mid-size Shia ziyarat tour operators — local SEO, Google Business Profile, a landing page for every group trip and a WhatsApp inquiry funnel that turns searches into filled Karbala and Najaf groups.",
     "slug": "ziyarat-group-booking-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Licensed Hajj travel agencies in the US, UK and Canada working with Saudi Nusuk operators",
+      "Family-run Hajj agencies whose bookings still come only from masjid announcements and referrals",
+      "Agencies whose pilgrims are confused by Nusuk verification, package phases, the e-wallet and package tiers",
+      "Agency owners who are organisers first and marketers second"
+    ],
+    "deliverables": [
+      "Pre-registration waitlist capture: the family that gives you their details first is the family you guide first — before the quota fills",
+      "Nusuk step-by-step guidance pages — account, verification, package phases, e-wallet and visa — in plain words pilgrims and their children can follow",
+      "Package-tier comparison pages — Economy, Mid and Premium — with hotel distance from the Haram, Mina camp details and group flights, so a family can compare without calling five agencies",
+      "Local SEO pages for your city — \"Hajj packages from [your city]\" — plus Google Business Profile optimisation, so the search finds you first",
+      "A WhatsApp inquiry and callback funnel, so an elderly pilgrim or their son who messages in the evening reaches a real person fast",
+      "Trust-building short videos — pre-departure seminar clips, group-leader and imam introductions, past pilgrims' written reviews on screen — never claiming Haram footage or a real trip",
+      "A free Hajj 2027 readiness audit first: what a family finds when it searches for Hajj packages in your city today, plus a short monthly report of enquiries and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "Muslim family with two children sitting together at a dining table at home in the evening, parents looking at a laptop showing pilgrimage travel packages",
+        "caption": "One search, one family decision. The agency that appears with a complete profile, clear guidance pages and a working inquiry is the one the family trusts in that moment.",
+        "src": "/images/services/nusuk-hajj-readiness-funnel-search.jpg"
+      },
+      {
+        "after": "deliverables",
+        "alt": "Smartphone on a wooden desk showing a friendly chat conversation with a travel agency about Hajj trip dates, a passport and printed itinerary beside it",
+        "caption": "The booking is won in the reply, not in the advert: a family that gets a clear answer in minutes stops calling other agencies.",
+        "src": "/images/services/nusuk-hajj-readiness-funnel-whatsapp.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are not a travel agency, not a visa agent, and not a Nusuk operator. We build the funnel that brings you qualified pre-registrations and inquiries. The travel itself, the visa, the Nusuk booking and the hotels stay entirely with you as the licensed agency working with your Saudi Nusuk operator.",
+        "q": "Are you a Hajj travel agency?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Hajj places are quota-limited and set by the Saudi Ministry, booking happens only on Nusuk Hajj, and prices change. What we promise is the work that earns pre-registrations: guidance pages families trust, a profile they can find, and replies that arrive fast.",
+        "q": "Can you guarantee us a Hajj place, a visa or a price?"
+      },
+      {
+        "a": "No — we never claim Haram footage, never present a stock clip as a real trip, and never use a past pilgrim's words without permission. The videos show your operation, your group leader, your seminars and written reviews on screen. Trust is the whole business here, and a funnel that fakes it is not a funnel.",
+        "q": "Do your videos show the Haram or real pilgrims?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer for the December to May Hajj season. We start with a free Hajj 2027 readiness audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Nusuk Hajj Readiness Funnel cost?"
+      },
+      {
+        "a": "Yes — a small family-run agency is a common starting point. The funnel is built around your real capacity: the waitlist, the guidance pages and the WhatsApp flow all work whether you run one group a year or ten. A small agency that answers fast beats a large agency that does not answer at all.",
+        "q": "We are a small family-run agency. Can this still work?"
+      }
+    ],
+    "image": "/images/services/nusuk-hajj-readiness-funnel-hero.jpg",
+    "imageAlt": "Warm modern travel agency office interior with a consultant desk, Hajj travel brochures, a large wall map of the Middle East and a framed certificate on the wall",
+    "imageCaption": "The first pre-registration is decided in a search, not in the office: a family that finds an agency that explains the Nusuk process plainly is a family that inquires.",
+    "isNew": true,
+    "name": "Nusuk Hajj Readiness Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer for the December to May Hajj season. Start with the free Hajj 2027 readiness audit, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A family in Houston has been saving for years for their first Hajj — the parents, the grandmother and two adult children travelling together. It is the biggest decision the family will make all year: which group, which hotel, how far the walk to the Haram will be for the grandmother, and whether the price they are quoted today will still be the price when they pay. Verification for Hajj 2027 opened on Nusuk on 9 November 2026, and the family searches \"Hajj packages from Houston\" — and finds big aggregator sites, one agency whose website lists no groups at all, and a Facebook page last updated months ago. Nobody answers their message that evening. They give up and ask at the masjid instead. The small licensed agency three streets away that could have guided them never knew the family existed — because the family could not find it.",
+      "The arithmetic makes the invisibility expensive. In 2023 more than 40,000 Americans applied for Hajj and only about 4,000 performed it, and in 2024 to 2026 only about 8,000 US pilgrims a year made the journey. In the UK, all 3,500 slots for Hajj 2025 filled within two hours, and Hajj 2026 sold out at record speed. A single extra pilgrim is worth thousands of dollars to an agency — US packages run from about $9,000 to $12,000, with premium tiers at $15,000 to $25,000 — so one or two extra pilgrims repay a whole year of a $399 to $699 monthly retainer. And the window is unforgiving: verification is already open, package sales open in early 2027, and the Day of Arafah falls around 15 May 2027. Yet most small Hajj agencies still run on referrals and masjid announcements, with no pre-registration page on Google and no specialist marketing serving them at all. So the gap stays open, in every city where families are searching for their next Hajj."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — \"Hajj packages from [your city]\", \"Nusuk Hajj verification\" — and report what they find: your profile, your pages, and the agencies Google shows instead of you.",
+        "title": "Hajj 2027 readiness audit"
+      },
+      {
+        "text": "Pre-registration waitlist, Nusuk guidance pages, tier-comparison pages, the WhatsApp inquiry funnel and trust-building videos, built with your approved wording and your real package details with a price-check date. We never sell Hajj packages, never guarantee a Hajj place, a visa or a price — booking happens only on Nusuk Hajj, and the quota is set by the Saudi Ministry.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Pre-registrations arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own groups filling up — especially as package sales open in early 2027.",
+        "title": "Pilgrims reach you, you fill the group"
+      }
+    ],
+    "proof": "The demand is the proof: more than 40,000 US applicants in 2023 against about 4,000 places, about 8,000 US pilgrims a year since, the UK's 3,500 slots gone in two hours for Hajj 2025, and 1,673,230 pilgrims in total for Hajj 2025. Against a $399 to $699 monthly retainer, one extra pilgrim — a package worth $9,000 to $25,000 — repays the whole season several times over. Verification for Hajj 2027 opened on 9 November 2026, so the agencies that are findable now take the pre-registrations. We start with a free Hajj 2027 readiness audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "umrah-booking-funnel",
+      "halal-local-seo"
+    ],
+    "short": "Done-for-you Nusuk readiness funnel for US, UK and Canadian Hajj travel agencies — pre-registration waitlist, step-by-step Nusuk guidance pages, package-tier comparison and a WhatsApp inquiry funnel that turns confused pilgrims into filled Hajj 2027 groups.",
+    "slug": "nusuk-hajj-readiness-funnel"
   }
 ];
 

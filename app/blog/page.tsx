@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-hajj-travel-agencies-fill-their-groups">
+            <img className="card-img" src="/images/blog/how-hajj-travel-agencies-fill-their-groups.jpg" alt="Muslim family with suitcases and backpacks walking through a bright modern airport departure hall, parents and two children in modest dress" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-hajj-travel-agencies-fill-their-groups">How Hajj Travel Agencies Fill Their Groups</Link></h3>
+            <p>40,000+ Americans applied for Hajj in 2023 — only about 4,000 went. Here is the funnel that puts your agency first when families choose.</p>
+            <p className="small"><Link href="/services/nusuk-hajj-readiness-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-ziyarat-tour-operators-fill-every-group">
             <img className="card-img" src="/images/blog/how-ziyarat-tour-operators-fill-every-group.jpg" alt="Muslim family with suitcases and backpacks walking through a bright modern airport departure hall, parents and two children in modest dress" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-ziyarat-tour-operators-fill-every-group">How Ziyarat Tour Operators Fill Every Group</Link></h3>
