@@ -4462,6 +4462,91 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you Nusuk readiness funnel for US, UK and Canadian Hajj travel agencies — pre-registration waitlist, step-by-step Nusuk guidance pages, package-tier comparison and a WhatsApp inquiry funnel that turns confused pilgrims into filled Hajj 2027 groups.",
     "slug": "nusuk-hajj-readiness-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Women-only halal tour operators in the US, UK, Canada and Australia running ladies-only departures to Morocco, Turkey, Bosnia, Malaysia, Jordan and Uzbekistan",
+      "Muslim women's retreat companies whose trips sell out by word of mouth but whose next departure is invisible on Google",
+      "Founder-led operators of 2 to 10 people whose bookings still come only from Facebook groups and referrals",
+      "Operators who need a booking funnel that understands modesty, prayer timings, halal meals and female guides — not a generic travel template"
+    ],
+    "deliverables": [
+      "A page for every trip — dates, itinerary, hotel, halal meals, prayer timings, female guides, seats-left urgency and deposit amount — so a woman can decide without messaging five operators",
+      "Waitlist and deposit capture: the woman who leaves her details first is the woman you confirm first — before the 12 to 16 seats are gone",
+      "Local SEO pages for your city — \"women only halal tour from [your city]\" — plus Google Business Profile optimisation, so the search finds you first",
+      "A WhatsApp inquiry and callback funnel, so a woman who messages in the evening about dates, rooms or the deposit gets a clear answer fast",
+      "Trust-building short videos — destination scenery, your female guides, past travellers' written reviews on screen — never filming a traveller without written consent",
+      "A 2027 departure calendar across 2 to 3 trips per operator, so a seasonal April-to-October business still earns a year-round retainer",
+      "A free trip visibility audit first: what a woman finds when she searches for a women-only halal trip in your city today, plus a short monthly report of enquiries and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a wooden desk showing a women-only group trip booking page with travel dates and hotel options, a folded travel map and a passport beside it, a steaming cup of tea",
+        "caption": "One search, one decision. The operator that appears with a complete trip page, clear dates and a working inquiry is the one she trusts in that moment.",
+        "src": "/images/services/sisterhood-travel-booking-funnel-search.jpg"
+      },
+      {
+        "after": "deliverables",
+        "alt": "Close-up of a smartphone on a desk showing a friendly chat with a travel operator about a ladies-only Morocco trip, a blank notebook with a pen and a small potted plant beside it",
+        "caption": "The booking is won in the reply, not in the advert: a woman who gets a clear answer in minutes stops messaging other operators.",
+        "src": "/images/services/sisterhood-travel-booking-funnel-whatsapp.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are not a tour operator, not a travel agent, and not a visa handler. We build the funnel that brings you qualified booking inquiries and deposits. The travel itself, the hotels, the guides and the visas stay entirely with you as the licensed operator.",
+        "q": "Are you a tour operator?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. A departure holds 12 to 16 seats, prices change, and safety and visas are never ours to promise. What we promise is the work that earns bookings: trip pages women trust, a profile they can find, and replies that arrive fast.",
+        "q": "Can you guarantee our trips will sell out, or guarantee safety, visas or prices?"
+      },
+      {
+        "a": "Only with written consent — never otherwise. The videos show your destinations, your female guides and your operation, with past travellers' written reviews on screen. A funnel that films women without permission is not a funnel we will build, and trust is the whole business here.",
+        "q": "Do your videos show our travellers?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free trip visibility audit and a free demo page for your next departure, so you see what women find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Sisterhood Travel Booking Funnel cost?"
+      },
+      {
+        "a": "Yes — that is exactly why the funnel is built around a calendar, not a single trip. Most departures run April to October, so we plan 2 to 3 trips per operator across the year, keep the waitlist warm between departures, and report every month on enquiries, deposits and where they came from.",
+        "q": "Our trips are seasonal — April to October. Is a monthly retainer still worth it?"
+      }
+    ],
+    "image": "/images/services/sisterhood-travel-booking-funnel-hero.jpg",
+    "imageAlt": "Four Muslim women in hijab and modest dress walking through a Moroccan riad courtyard with carved arches, mosaic tiles and a fountain, seen from behind",
+    "imageCaption": "The booking is decided in a search, not in the office: a woman who finds a trip page with dates, halal meals and prayer timings is a woman who inquires.",
+    "isNew": true,
+    "name": "Sisterhood Travel Booking Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free trip visibility audit, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A mother in London has been saving for a trip with her sister — her first holiday in years where she will not have to explain herself. She wants a ladies-only group, halal food she does not have to negotiate, prayer times built into the itinerary, and a female guide. She searches \"women only halal tour from London\" in the evening — and finds generic women-only agencies whose Morocco trips cost $4,295 to $5,616 per person and serve alcohol, a Facebook group she cannot join without approval, and one operator whose website lists no 2027 dates at all. Nobody answers her message that evening. She closes the laptop and asks in a WhatsApp group instead. The small licensed operator in her own city that could have taken her booking never knew she existed — because she could not find it.",
+      "The arithmetic makes the invisibility expensive. A single departure holds only 12 to 16 seats, and one extra traveller is worth $1,285 to $2,699 to an operator — Morocco Sisters at $2,299 per person, Turkey Sisters at $2,699 — so two or three extra travellers repay a whole year of a $399 to $699 monthly retainer. The demand is proven, not promised: the UK's Muslim Women's Travel Group has 55,000 members, has taken more than 1,000 women to 36 destinations, runs 24 departures next year — nearly double — and every trip carries a waitlist, while Sakinah Retreats in Sydney has taken 2,000 women and sold out its 2026 retreats. Yet most small operators still run on word of mouth and Facebook groups, with no trip page on Google and no specialist marketing serving them at all. So the gap stays open, in every city where women are searching for their next trip."
+    ],
+    "process": [
+      {
+        "text": "We search the way a woman searches — \"women only halal tour from [your city]\", \"Muslim women's retreat\" — and report what she finds: your profile, your pages, and the operators Google shows instead of you.",
+        "title": "Trip visibility audit"
+      },
+      {
+        "text": "A page for every trip, the waitlist and deposit funnel, the WhatsApp inquiry funnel and trust-building videos, built with your approved wording and your real dates, hotels and prices with a price-check date. We never act as a tour operator, never guarantee a seat, a visa, a price or safety — and we never film a traveller without written consent.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Enquiries arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own departures filling up — especially as the April-to-October 2027 booking window opens.",
+        "title": "Travellers reach you, you fill the departure"
+      }
+    ],
+    "proof": "The demand is the proof: the UK's Muslim Women's Travel Group has 55,000 members, more than 1,000 women taken to 36 destinations, 24 departures planned next year and a waitlist on every trip; Sakinah Retreats has taken 2,000 women and sold out its 2026 retreats; and Mastercard-CrescentRating counts about 63 million Muslim women travellers spending about £75 billion in a year, with about 28% travelling solo. Against a $399 to $699 monthly retainer, two or three extra travellers — at $1,285 to $2,699 each — repay the whole year. The 2027 departures are already listed, so the operators that are findable now take the bookings. We start with a free trip visibility audit, so you see exactly what a woman finds today before deciding anything.",
+    "related": [
+      "umrah-booking-funnel",
+      "ziyarat-group-booking-funnel"
+    ],
+    "short": "Done-for-you booking funnel for women-only halal travel operators and Muslim women's retreat companies — a page for every trip, seats-left urgency, waitlist and deposit capture, and a WhatsApp reply funnel that turns waitlisted demand into filled 2027 departures.",
+    "slug": "sisterhood-travel-booking-funnel"
   }
 ];
 

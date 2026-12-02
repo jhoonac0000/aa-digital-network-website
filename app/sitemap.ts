@@ -125,6 +125,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/ziyarat-group-booking-funnel`, lastModified: "2026-11-30", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-ziyarat-tour-operators-fill-every-group`, lastModified: "2026-11-30", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/nusuk-hajj-readiness-funnel`, lastModified: "2026-12-01", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-hajj-travel-agencies-fill-their-groups`, lastModified: "2026-12-01", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-hajj-travel-agencies-fill-their-groups`, lastModified: "2026-12-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/sisterhood-travel-booking-funnel`, lastModified: "2026-12-02", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-women-only-halal-travel-operators-fill-every-departure`, lastModified: "2026-12-02", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

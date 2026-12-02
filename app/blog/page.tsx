@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-women-only-halal-travel-operators-fill-every-departure">
+            <img className="card-img" src="/images/blog/how-women-only-halal-travel-operators-fill-every-departure.jpg" alt="Four Muslim women in hijab and modest dress with backpacks looking over the blue city of Chefchaouen in Morocco at sunset, seen from behind" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-women-only-halal-travel-operators-fill-every-departure">How Women-Only Halal Travel Operators Fill Every Departure</Link></h3>
+            <p>Every trip is waitlisted — yet most women-only halal operators are invisible on Google. Here is the funnel that fills their 2027 departures.</p>
+            <p className="small"><Link href="/services/sisterhood-travel-booking-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-hajj-travel-agencies-fill-their-groups">
             <img className="card-img" src="/images/blog/how-hajj-travel-agencies-fill-their-groups.jpg" alt="Muslim family with suitcases and backpacks walking through a bright modern airport departure hall, parents and two children in modest dress" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-hajj-travel-agencies-fill-their-groups">How Hajj Travel Agencies Fill Their Groups</Link></h3>

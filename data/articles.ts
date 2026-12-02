@@ -6216,6 +6216,131 @@ export const ARTICLES: Article[] = [
     "service": "nusuk-hajj-readiness-funnel",
     "slug": "how-hajj-travel-agencies-fill-their-groups",
     "title": "How Hajj Travel Agencies Fill Their Groups"
+  }  ,
+  {
+    "excerpt": "Every trip is waitlisted — yet most women-only halal operators are invisible on Google. Here is the funnel that fills their 2027 departures.",
+    "extraImages": [
+      {
+        "after": "The evening search: where the decision is made",
+        "alt": "A Muslim woman in hijab and modest dress sitting at home in the evening looking at a laptop showing colourful travel photographs of Morocco, seen from behind, a cup of tea on the table",
+        "caption": "The decision is made at home, in the evening, with a cup of tea. If your pages have no clear trip details and no easy way to inquire, that evening belongs to another operator.",
+        "src": "/images/blog/how-women-only-halal-travel-operators-fill-every-departure-2.jpg"
+      },
+      {
+        "after": "The WhatsApp reply that wins the booking",
+        "alt": "A smartphone on a wooden desk next to travel brochures showing Moroccan desert and blue-city photographs, a passport and a small notebook with a pen beside it",
+        "caption": "A booking is won in the reply, not in the advert: a woman who gets a clear answer in minutes stops messaging other operators.",
+        "src": "/images/blog/how-women-only-halal-travel-operators-fill-every-departure-3.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free trip visibility audit and a free demo page for your next departure, so you see what women find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Sisterhood Travel Booking Funnel cost?"
+      },
+      {
+        "a": "No — never. We are not a tour operator, not a travel agent, and not a visa handler. We build the funnel that brings you qualified booking inquiries and deposits. The travel, the hotels, the guides and the visas stay entirely with you as the licensed operator.",
+        "q": "Are you a travel agency?"
+      },
+      {
+        "a": "Only with written consent — never otherwise. The videos we make for you show your destinations, your female guides and your operation, with past travellers' written reviews on screen. A funnel that films women without permission is not a funnel we will build.",
+        "q": "Will you film our travellers?"
+      },
+      {
+        "a": "A waitlist inside a private Facebook group is not a funnel — it is a queue nobody new can join. The woman searching Google for a women-only halal trip tonight cannot see your group, your dates or your deposit. The funnel puts your trips where she is already searching, so the waitlist grows from strangers, not only from friends of friends.",
+        "q": "Our trips already have waitlists — why do we need a funnel?"
+      },
+      {
+        "a": "Yes — that is exactly why the funnel is built around a calendar, not a single trip. Most departures run April to October, so we plan 2 to 3 trips per operator across the year, keep the waitlist warm between departures, and report every month on enquiries, deposits and where they came from.",
+        "q": "What if our departures are seasonal?"
+      }
+    ],
+    "image": "/images/blog/how-women-only-halal-travel-operators-fill-every-departure.jpg",
+    "imageAlt": "Four Muslim women in hijab and modest dress with backpacks looking over the blue city of Chefchaouen in Morocco at sunset, seen from behind",
+    "imageCaption": "The first booking is decided in a search, not in a Facebook group: a woman who finds an operator that explains its trips plainly is a woman who inquires.",
+    "related": [
+      {
+        "slug": "how-umrah-travel-agencies-win-more-bookings",
+        "title": "How Umrah Travel Agencies Win More Bookings"
+      },
+      {
+        "slug": "how-ziyarat-tour-operators-fill-every-group",
+        "title": "How Ziyarat Tour Operators Fill Every Group"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "If you run women-only halal trips, your problem is not demand. Your trips already have waitlists. Your problem is that the woman searching Google tonight for a ladies-only trip cannot find you — she finds generic women-only agencies whose trips are not halal, or a Facebook group she cannot join without approval, or a website with no 2027 dates at all. We fix that. We build you a booking funnel: a page for every trip with dates, itinerary, hotel, halal meals, prayer timings and female guides, seats-left urgency, a waitlist and deposit capture, and a WhatsApp reply funnel that answers her the same evening. One departure holds 12 to 16 seats, one extra traveller is worth $1,285 to $2,699 to you, and two or three extra travellers repay a whole year of our $399 to $699 monthly retainer.",
+          "We are AA Digital Network, and this is the service we offer women-only halal travel operators and Muslim women's retreat companies in the US, UK, Canada and Australia. We are not a tour operator, not a travel agent, and not a visa handler — we build the funnel that brings you qualified booking inquiries and deposits, and the travel stays entirely with you. This article explains exactly what we build for you, what it costs, and what it will never do — so you can decide with the facts in front of you. We start every engagement the same way: a free trip visibility audit, and a free demo page for your next departure, before you commit to anything."
+        ]
+      },
+      {
+        "heading": "The waitlisted trip nobody can find",
+        "paragraphs": [
+          "Here is the strange shape of this market. The demand is proven, not promised. The Muslim Women's Travel Group in the UK has more than 55,000 members in its private Facebook group, has taken more than 1,000 women to 36 destinations, and is running 24 departures next year — nearly double the year before — with a waitlist on every single trip. Sakinah Retreats in Sydney has taken more than 2,000 women on retreats since January 2024, and its 2026 retreats — Mornington Peninsula, Lombok, New Zealand, Cappadocia, Bosnia — sold out. Mastercard and CrescentRating count about 63 million Muslim women travellers spending about £75 billion in a year, with about 28% of those trips taken solo. This is the fastest-growing part of the halal travel economy, and the operators serving it are booked out.",
+          "And yet the operators themselves are almost invisible. They are founder-led teams of two to ten people, women who started by taking friends on trips and grew by word of mouth. They market the way they always have: a Facebook group, an Instagram account, a WhatsApp broadcast list. That works until it does not — because the woman who has never heard of you, searching tonight for a women-only halal trip from her city, cannot find a private group, cannot see your dates, and cannot leave a deposit. Your waitlist is full of people who already know you. The funnel is how strangers become travellers.",
+          "That is the gap we build for. Generic travel-marketing agencies chase big brands; a ten-person halal operator is too small for them to bother with. Generic women-only travel agencies exist — WanderTours, Canyon Calling, Harriet Adventures — but their Morocco trips run $4,295 to $5,616 per person and are not halal: alcohol, mixed dining, no prayer timings. A Muslim woman does not book those. And travel-marketing agencies hear Muslim travel and think only of Umrah and Hajj. Muslim women's leisure and retreat travel is not even on their radar. So the operators who need a funnel most have never been offered one — and that is exactly the opening we work in."
+        ]
+      },
+      {
+        "heading": "What women actually search for",
+        "paragraphs": [
+          "Before we build anything for you, we search the way your traveller searches. She does not search for your brand — she does not know it yet. She searches for the trip she wants, in the words she would use, from the city she lives in. The searches we build your pages around are the ones your future travellers are already typing: women only halal tour, Muslim women's retreat, ladies-only Morocco trip, halal Turkey tour for sisters, women-only group travel from London, from Toronto, from Houston, from Sydney. Each of those searches is a woman with a card in her hand and a question she needs answered before she will message anyone.",
+          "What she needs to see, in the first ten seconds, is specific — and most operator websites fail all of it. She needs the dates, not a season. She needs the itinerary, day by day, not a paragraph of adjectives. She needs the hotel, the halal meals, the prayer timings built into the day, and the name of the female guide. She needs the price per person and the deposit, and how many seats are left. A page that says beautiful Morocco awaits is a page she leaves. A page that says Morocco Sisters, 24 April to 2 May 2027, nine days, $2,299 per person, $300 deposit, 4 seats left, female guide, alcohol-free riad, prayer times in the itinerary — that is a page she inquires on. So that is what we build for you, trip by trip.",
+          "The pages we build for you answer four questions before she has to ask them:"
+        ],
+        "bullets": [
+          "Is this trip really women-only, with female guides and no male staff on the group? We state it plainly, with your own wording, on every trip page.",
+          "Is the food halal and is prayer part of the day? We list the halal meals and show prayer timings built into the itinerary, not buried in a FAQ.",
+          "What does it cost, and what do I pay now? We show the per-person price, the deposit amount, and what the deposit secures — with a price-check date, so nobody is misled.",
+          "How many seats are left, and what happens if I wait? We show honest seats-left urgency, and a waitlist that captures her details even when a departure is full."
+        ]
+      },
+      {
+        "heading": "The evening search: where the decision is made",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a phone or a laptop. She has talked about the trip with her sister or her friend. She has checked the dates against work and school holidays. She opens Google and searches, and in that moment there are only two outcomes: she finds an operator whose trip page answers her questions and lets her inquire in one tap, or she finds nothing useful and asks in a WhatsApp group instead. The operator who wins is rarely the cheapest or the biggest. It is the one who was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free trip visibility audit, not with a sales call. We search your city the way she searches, and we show you what she finds: your profile, your pages, and the operators Google shows instead of you. Most operators we audit have the same three problems: no page for the next departure at all, a Facebook page as their only presence, and no way for a stranger to leave her details. The audit is free because the facts do the persuading — once you see what she finds tonight, the decision makes itself. And the free demo page we build for your next departure shows you the standard before you pay for it: your real dates, your real hotel, your real price.",
+          "The evening search is also where the modesty rule matters most. She is choosing who her daughter or her sister will travel with, and trust is everything. A funnel full of traveller photos taken without permission destroys that trust in a second. So the pages and videos we build for you show your destinations, your female guides and your operation, with past travellers' written reviews on screen — never a traveller's face or footage without her written consent. Scenery and honest words do the work, and they do it better, because they never make a woman wonder whether she will be filmed on her own holiday."
+        ]
+      },
+      {
+        "heading": "One page per trip: the change that fills seats",
+        "paragraphs": [
+          "The single biggest change we make for you is also the simplest: one page per trip. Most operators have one page for the whole business, with a list of destinations and a contact form. That page cannot rank for Morocco Sisters April 2027, cannot show seats left for Turkey Sisters, and cannot carry a deposit button for Bosnia. So we build a page for every departure — Morocco Sisters, Turkey Sisters, Bosnia retreat, Malaysia, Jordan, Uzbekistan — each with its own dates, itinerary, hotel, halal meals, prayer timings, female guide, price, deposit and seats-left count. Each page ranks for its own searches, each page answers its own questions, and each page turns a searcher into an inquiry without a phone call.",
+          "The second change is the waitlist and deposit funnel. A departure holds 12 to 16 seats, and a full departure is a good problem — unless the women who missed out simply disappear. Every trip page carries a waitlist that captures her name, her city and the departure she wants, so the next departure starts with buyers instead of strangers. And the deposit step is built in: a clear deposit amount, what it secures, and what happens if plans change, in your own wording. The woman who leaves a deposit is a traveller, not a lead, and the operator who confirms her first is the operator who keeps her. We also build the calendar across 2 to 3 trips per operator, because departures run April to October and a funnel built around one trip goes quiet for half the year.",
+          "The third change is the local search work that makes the pages findable at all. We build local SEO pages for your city — women only halal tour from London, from Toronto, from Houston, from Sydney — and we optimise your Google Business Profile, so the search finds you first instead of a generic agency. None of this is magic, and none of it is a trick. It is the unglamorous work of being present, clear and quick in the exact moment a woman is deciding — repeated for every departure, every season, and reported to you every month with the numbers: enquiries, deposits, and where they came from."
+        ]
+      },
+      {
+        "heading": "The WhatsApp reply that wins the booking",
+        "paragraphs": [
+          "Here is the part most operators get wrong, and it costs them more bookings than any missing web page. She messages in the evening — after work, after the children are in bed — and asks about dates, rooms, the deposit, or whether her sister can share a room. If the reply comes tomorrow afternoon, she has already messaged two other operators. If the reply comes in ten minutes, with the dates, the price and the deposit in plain words, she stops searching. The booking is won in the reply, not in the advert, and the funnel we build for you is designed around that fact.",
+          "So we build you a WhatsApp inquiry and callback funnel, not just a contact form. Her message reaches a real person fast, with the trip details already in front of them: which departure she asked about, how many seats are left, what the deposit is. We set up the reply templates with you — the answers to the five questions every woman asks — so nobody on your small team has to write the same answer from scratch at 10 p.m. And we build the follow-up into the funnel: the woman who asked and went quiet gets a gentle reminder, not a chase, and the woman on the waitlist hears first when a seat opens or a new departure is announced. A small team of two to ten people cannot be online all day. The funnel makes sure the evening message still gets a fast, warm, accurate answer.",
+          "The videos we make for you work the same way: they answer before she asks. Destination scenery, your female guides introducing the trip, past travellers' written reviews on screen — short, honest, and never pretending to be something they are not. We never show a real trip we did not film, never present a stock clip as your group, and never use a traveller's words without her permission. Trust is the whole business here, and a funnel that fakes it is not a funnel. The operators who grow fastest in this market are not the loudest. They are the ones whose replies are fastest, whose pages are clearest, and whose travellers come home and tell their sisters."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for women-only halal travel has lines we do not cross, and we put them in writing before we build anything. We are not a tour operator, not a travel agent, and not a visa handler — we build the funnel that brings you qualified booking inquiries and deposits, and the travel, the hotels, the guides and the visas stay entirely with you as the licensed operator. We never guarantee that a trip will sell out, never guarantee safety, a visa or a price, and never present a price without a price-check date. A departure holds 12 to 16 seats and prices change; any agency that guarantees you a full departure is selling you a story, not a funnel.",
+          "We never film or photograph a traveller without her written consent — not on the trip, not in a testimonial, not in a background shot. The videos show your destinations, your female guides and your operation, with past travellers' written reviews on screen. We never show a shrine, a religious claim, or a stock clip presented as your real group. We never invent reviews, never invent a waitlist, and never show seats-left urgency that is not real. A fake countdown fills one departure and empties your reputation for the next three. And we never write religious rulings or claim that a trip is suitable for everyone — your own wording about your trips is the only wording we use, and your operator's own reviews and hotel details are the only ones we show.",
+          "We also stay honest about the limits of this market, because you should hear them from us before you pay us. These are small teams, and a retainer is a real commitment for a founder-led operator — so we confirm your exact figure before you commit, and we start with a free audit and a free demo page so you can judge the work first. Some trips are seasonal, April to October, so a year-round retainer only makes sense with a calendar of 2 to 3 trips — which is why we build the calendar with you. And if your cash flow cannot carry a retainer yet, we will tell you that too, and start with the single trip page that earns its own keep. A funnel that only works when it is honest is the only funnel worth building."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. That covers a page for every trip, the waitlist and deposit funnel, the local search pages and Google Business Profile work, the WhatsApp inquiry funnel, the trust-building videos, and the departure calendar — plus a short monthly report of enquiries, deposits and where they came from, so you can judge the funnel on your own departures filling up. We start with a free trip visibility audit and a free demo page for your next departure, and we confirm your exact figure before you commit. Against a $399 to $699 monthly retainer, two or three extra travellers — at $1,285 to $2,699 each — repay the whole year, and one full departure is 12 to 16 travellers. The timing is on your side: the 2027 departures are already listed, Morocco Sisters and Turkey Sisters running April, May, September and October 2027, and the operators that are findable now take the bookings while the window is open.",
+          "What nobody can promise you is a full departure, a fixed price, a visa, or a safe trip — and we will never promise you those things. What we promise is the work: trip pages women trust, a profile they can find, replies that arrive fast, and a monthly report that shows what came in and where it came from. The demand is already there — 55,000 members in one group, 24 departures next year, waitlists on every trip, 2,000 women taken by one retreat company alone. The funnel is how that demand finds you instead of passing you by. If you run women-only halal trips or Muslim women's retreats, message us on WhatsApp and ask for the free trip visibility audit. We will show you what a woman finds when she searches for your trips tonight — and then we will build you the funnel that makes sure she finds you."
+        ]
+      }
+    ],
+    "service": "sisterhood-travel-booking-funnel",
+    "slug": "how-women-only-halal-travel-operators-fill-every-departure",
+    "title": "How Women-Only Halal Travel Operators Fill Every Departure"
   }
 ];
 
