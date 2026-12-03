@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-caterers-and-meal-prep-kitchens-win-more-orders">
+            <img className="card-img" src="/images/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders.jpg" alt="Neatly packed halal meal-prep boxes with grilled chicken, rice, roasted vegetables and dates, arranged in rows on a kitchen counter" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders">How Halal Caterers and Meal-Prep Kitchens Win More Orders</Link></h3>
+            <p>Families search for a halal caterer once — and order from whoever quotes first. Here is the funnel that wins the quote, the event and the weekly subscriber.</p>
+            <p className="small"><Link href="/services/halal-catering-meal-prep-order-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-women-only-halal-travel-operators-fill-every-departure">
             <img className="card-img" src="/images/blog/how-women-only-halal-travel-operators-fill-every-departure.jpg" alt="Four Muslim women in hijab and modest dress with backpacks looking over the blue city of Chefchaouen in Morocco at sunset, seen from behind" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-women-only-halal-travel-operators-fill-every-departure">How Women-Only Halal Travel Operators Fill Every Departure</Link></h3>

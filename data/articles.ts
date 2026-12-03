@@ -6341,6 +6341,137 @@ export const ARTICLES: Article[] = [
     "service": "sisterhood-travel-booking-funnel",
     "slug": "how-women-only-halal-travel-operators-fill-every-departure",
     "title": "How Women-Only Halal Travel Operators Fill Every Departure"
+  }  ,
+  {
+    "excerpt": "Families search for a halal caterer once — and order from whoever quotes first. Here is the funnel that wins the quote, the event and the weekly subscriber.",
+    "extraImages": [
+      {
+        "after": "What families actually search for",
+        "alt": "Gloved hands packing iftar boxes with dates, rice and chickpeas in a bright professional kitchen, stacks of ready boxes beside them",
+        "caption": "The food is the proof. A family that sees real dishes, packed and ready, trusts the caterer before a single message is sent.",
+        "src": "/images/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders-2.jpg"
+      },
+      {
+        "after": "The WhatsApp reply that wins the order",
+        "alt": "Hands plating grilled kebabs and saffron rice onto a large serving dish in a professional kitchen, steam rising",
+        "caption": "The reply is the sale. A family that gets a clear quote in minutes stops asking other caterers.",
+        "src": "/images/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders-3.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free catering visibility audit and a free demo menu page for your next event, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Catering & Meal-Prep Order Funnel cost?"
+      },
+      {
+        "a": "No — never. We do not cook, pack or deliver a single dish, and we do not certify anything halal. We build the funnel that brings you qualified quote requests and orders. The cooking, the delivery, the food safety and the halal certification stay entirely with you as the licensed caterer.",
+        "q": "Do you cook the food or deliver it?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Guest counts change, dates change, and taste is never ours to promise. What we promise is the work that earns orders: event pages families trust, a profile they can find, quotes that arrive fast, and a monthly report of every enquiry and where it came from.",
+        "q": "Can you guarantee our events will book out, or guarantee taste?"
+      },
+      {
+        "a": "WhatsApp groups reach the people who already know you — they never reach the family that moved to your city last month and is searching Google tonight. The funnel puts your menu in front of that family, answers its quote in minutes, and keeps the weekly subscribers ordering long after the group chat has gone quiet.",
+        "q": "Our orders already come from WhatsApp groups — why do we need a funnel?"
+      },
+      {
+        "a": "That is exactly who the funnel is built for. A small kitchen does not need a Western agency's rates — it needs an offshore-priced funnel that pays for itself with one extra event or two or three new weekly subscribers. The free audit and demo menu page come first, and we confirm your exact figure before you commit to anything.",
+        "q": "We are a small kitchen — can we afford a monthly retainer?"
+      }
+    ],
+    "image": "/images/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders.jpg",
+    "imageAlt": "Neatly packed halal meal-prep boxes with grilled chicken, rice, roasted vegetables and dates, arranged in rows on a kitchen counter",
+    "imageCaption": "One subscriber, every week. A meal-prep box that arrives on time is worth more than a hundred adverts — and the funnel is what keeps the orders coming.",
+    "related": [
+      {
+        "slug": "how-halal-caterers-win-more-event-bookings",
+        "title": "How Halal Caterers Win More Event Bookings"
+      },
+      {
+        "slug": "how-halal-meal-prep-brands-win-weekly-subscribers",
+        "title": "How Halal Meal-Prep Brands Win Weekly Subscribers"
+      }
+    ],
+    "sections": [
+      {
+        "bullets": [],
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A family looking for a halal caterer decides in a single evening search. It types \"halal caterer near me\", opens the two or three results that look like real businesses, and orders from the one that answers three questions fast: what is on the menu, what does it cost per head, and can you do our date. The caterer that answers all three first wins the event — and the caterer that never appears in the search never gets asked at all.",
+          "That is the whole funnel, and it is what we build for halal caterers and meal-prep kitchens: a page for every event type with a real menu, per-head prices, a minimum order and a delivery area; an instant-quote and WhatsApp order funnel that answers in minutes, not days; food-first videos that show the dishes instead of asking families to take your word for them; and a weekly subscription funnel so one subscriber keeps ordering every week. The cooking, the delivery and the halal certification stay entirely with you — we build the funnel that brings you the orders."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The quote that never arrives",
+        "paragraphs": [
+          "A mother in Dearborn is planning her daughter's walima for 200 guests. She needs a halal caterer she can trust with her family's most important evening — zabiha-certified, on time, and honest about the per-head price. She searches \"halal caterer near me\" in the evening and finds a WhatsApp group invite, a blurry masjid-flyer photo, and one caterer whose page lists no menu, no price and no minimum order. She messages three caterers. One replies two days later, after the family has already paid a deposit to the caterer who quoted first.",
+          "She is not unusual — she is the normal customer. Families ask two or three caterers in the same week, and the first clear quote usually wins, because the family is not comparing chefs: it is comparing answers. A caterer whose marketing runs on WhatsApp groups and masjid flyers reaches only the people who already know it. The family that moved to the city last month, the masjid committee planning its first big iftar, the office manager ordering a corporate lunch — none of them are in the group, and none of them will ever see the flyer.",
+          "The arithmetic makes the invisibility expensive. One iftar or walima event for 100 guests at $15 to $25 per head is $1,500 to $2,500 of revenue for a caterer, so a single extra event repays a whole year of a $399 to $699 monthly retainer. A weekly meal-prep subscriber at $100 to $150 a week is worth more than $5,000 a year, so two or three new subscribers do the same. The demand is proven, not promised: prepared-meal delivery is growing from $17.49 billion in 2025 to $38.18 billion by 2030, and the North America halal food market is heading from about $100 billion toward $226 billion by 2033. The orders exist. The only question is whether the family can find you when it searches."
+        ]
+      },
+      {
+        "bullets": [
+          "The menu — what dishes you actually serve, with photos of your own food, not stock images",
+          "The per-head price — the number every family needs before it will message you at all",
+          "The minimum order — so a 60-guest family does not waste an evening asking a 200-guest caterer",
+          "The delivery area and the date — whether you serve their neighbourhood, and whether their date is still open",
+          "The deposit — how much holds the date, and how it is paid"
+        ],
+        "heading": "What families actually search for",
+        "paragraphs": [
+          "Families do not search for \"catering\" in the abstract. They search for their own event: \"halal caterer near me\", \"halal meal prep [city]\", \"iftar catering\", \"walima catering 200 guests\", \"halal corporate lunch\". Every one of those searches is a family with a date, a guest count and a budget — and every one of them is decided on the page that answers first.",
+          "A page that wins the quote answers five things before the family has to ask. The menu, with photos of the caterer's own dishes. The per-head price, stated plainly. The minimum order, so nobody wastes an evening. The delivery area and the date, so the family knows whether its event is even possible. And the deposit, so the family knows what holds the date. A page that hides the price behind a form is a page the family closes — it has two other caterers to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the caterer is in the kitchen and cannot answer. That is why the funnel matters more than the advert: the page answers while you cook, the quote form collects the date and guest count while you serve, and the WhatsApp reply lands the next morning with the numbers already in front of you. The caterer that is findable at 9pm takes the booking that the caterer who replies at noon has already lost."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The Ramadan calendar: why December decides the year",
+        "paragraphs": [
+          "Ramadan 2027 begins around 8 February 2027, and its catering is booked now. Families and masajid take their iftar catering bookings in December and January — the committee that feeds 300 people a night for a month does not choose its caterer in February, when every kitchen in the city is already full. The caterer whose iftar and suhoor bundle pages are live in December takes the season; the caterer that starts advertising in February takes the leftovers.",
+          "The calendar does not stop at Ramadan. Eid pre-orders follow the month, then the wedding season, then the summer of corporate lunches and family events. And the quiet months in between are carried by the weekly meal-prep subscriptions — the same kitchen, the same customers, ordering every week instead of once a year. A funnel that only chases events starves in the quiet months; a funnel that builds subscriptions eats all year.",
+          "The timing is why this funnel is being built today, on 3 December, at the very start of the booking window. The prepared-meal market is growing at 16.9% a year, the meal-kit market from $39.4 billion to $45.3 billion in a single year, and the late-night suhoor festivals that once drew a few thousand people now draw tens of thousands. Demand spikes every Ramadan — but only the caterers who are findable before the spike ever see it."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "One page per event: the change that wins the quote",
+        "paragraphs": [
+          "A single generic \"catering\" page answers nobody, because a walima for 200 guests and a corporate lunch for 40 are different jobs with different menus, different prices and different worries. The funnel gives each event its own page: nikah and walima catering, corporate lunch, masjid iftar, and the weekly meal-prep subscription — each written in the language of the person booking it, each carrying its own menu, per-head price, minimum order and delivery area.",
+          "Trust is built into every page the same way: the caterer's own halal certification in its own wording, real photographs of real dishes, and a price-check date so the family knows the numbers are current. No borrowed claims, no stock photos of food the kitchen has never cooked, and no prices from last year. A family that is about to trust a stranger with its wedding dinner reads the page the way it would read a contract — and a page that is honest about what it is gets the call.",
+          "We prove it before you pay for it. The funnel starts with a free demo menu page for your next event — your dishes, your prices, your delivery area — so you can see what a family finds before you decide anything. If the page does not look like your kitchen, it does not go live."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The WhatsApp reply that wins the order",
+        "paragraphs": [
+          "The quote form collects the order. The reply closes it. A family that messages three caterers in one evening will book the one that answers first with a clear number — the date, the per-head price, the minimum, the deposit — while the caterer that replies two days later is replying to a family that has already paid someone else. Speed is not rudeness; it is respect for a family that is planning the biggest evening of its year.",
+          "So the funnel is built around the reply. The WhatsApp order funnel carries the date, the guest count and the event type straight from the form, so the caterer answers with numbers instead of questions. Follow-up is handled for you — the family that asked on Tuesday gets its answer and its reminder without the caterer leaving the kitchen. And every month's report shows what came in and where it came from, so the caterer can judge the funnel on its own calendar filling up."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for food carries a boundary that never moves. We do not cook, pack or deliver a single dish, and we do not certify anything halal — the cooking, the delivery, the food safety and the certification stay entirely with the licensed caterer, and only the caterer's own certification wording ever appears on the pages. We promise no taste, no quality and no number of events or subscribers, because taste is the kitchen's and the calendar is the season's.",
+          "The same boundary covers people. Nobody is filmed without written consent — not kitchen staff, not guests, not a single child at a family event. The videos show the food: dish close-ups, the kitchen at work, family-box unboxing. Showing the food is the whole point, and it needs nobody's face. A funnel that films people without permission is not a funnel we will build, and a caterer whose trust is its business cannot afford one."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. It starts with a free catering visibility audit — what a family finds when it searches for a halal caterer in your city today — and a free demo menu page for your next event. We confirm your exact figure before you commit to anything, and the monthly report shows every enquiry and where it came from, so you can judge the work on your own orders.",
+          "The arithmetic is the honest pitch. One extra 100-guest event at $15 to $25 per head is $1,500 to $2,500 — a whole year of retainer from a single evening. Two or three new weekly subscribers at $100 to $150 a week do the same, every year they stay. What nobody can promise is the event itself: guest counts change, dates change, and seasons turn. The funnel earns orders — it never guarantees them. But the caterer that is findable in December, with a real menu and a fast quote, is the caterer the family orders from in February."
+        ]
+      }
+    ],
+    "service": "halal-catering-meal-prep-order-funnel",
+    "slug": "how-halal-caterers-and-meal-prep-kitchens-win-more-orders",
+    "title": "How Halal Caterers and Meal-Prep Kitchens Win More Orders"
   }
 ];
 
