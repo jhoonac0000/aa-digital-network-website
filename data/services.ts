@@ -4632,6 +4632,85 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you order funnel for halal caterers and meal-prep kitchens — a page for every event, menu with per-head prices, an instant-quote and WhatsApp order funnel, and food-first videos that turn searches into booked events and weekly subscribers.",
     "slug": "halal-catering-meal-prep-order-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Modest bridal boutiques in the US, UK and Canada selling long-sleeve, high-neck, hijab-friendly gowns to Muslim brides",
+      "Nikkah-dress ateliers and small bridal designers whose appointments still come only from Instagram DMs and referrals",
+      "Founder-led boutiques of 2 to 10 people with beautiful gowns and no page a bride can find on Google",
+      "Boutiques that need a funnel that understands women-only appointments, female stylists, private fitting rooms and hijab-friendly styling — not a mainstream bridal template"
+    ],
+    "deliverables": [
+      "Privacy-first appointment pages — women-only appointments, female stylists, private fitting rooms and hijab-friendly styling, written in the bride's own language, so she books without having to ask whether she will be comfortable",
+      "A page for every collection — nikkah dresses, modest gowns, bridesmaid dresses and alterations — each with real photos of your own gowns, prices and appointment slots, so a bride can decide before she messages you",
+      "Local SEO pages for your city — \"modest bridal boutique near me\", \"Muslim wedding dress [your city]\", \"nikkah dress [your city]\" — plus Google Business Profile optimisation, so the search finds you first",
+      "An appointment-booking and WhatsApp inquiry funnel: the boutique that answers first and books the fitting first is the boutique that makes the sale — brides visit three or four boutiques in a single week",
+      "Dignified short videos — gown showcases on mannequins, boutique tours, styling close-ups — the dresses are the star, and a fitting room is never filmed",
+      "An engagement-season calendar plan — November to February is proposal season and brides buy 9 to 12 months before the wedding, so the 2027 bookings are taken now, not in spring",
+      "A free bridal visibility audit first: what a bride finds when she searches for a modest bridal boutique in your city today, plus a short monthly report of appointments and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a wooden desk showing a bridal boutique appointment page with modest ivory gowns and a booking calendar, a blank notebook and a cup of tea beside it",
+        "caption": "One search, one decision. The boutique that appears with real gowns, clear prices and a working appointment calendar is the boutique the bride contacts first.",
+        "src": "/images/services/modest-bridal-appointment-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not sell a single dress, run a fitting, or take a bride's measurements. We build the funnel that brings you qualified appointment bookings. The gowns, the fittings, the alterations and the sale stay entirely with you as the licensed boutique, and only your own gowns and prices ever appear on the pages.",
+        "q": "Do you sell the dresses or run the fittings?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Brides change their minds, dates change, and a sale is never ours to promise. What we promise is the work that earns appointments: pages brides trust, a profile they can find, replies that arrive fast, and a monthly report of every appointment and where it came from.",
+        "q": "Can you guarantee appointments, sales or a full appointment book?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free bridal visibility audit and a free 30-second showcase Reel of one of your own gowns, so you see what brides find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Modest Bridal Appointment Funnel cost?"
+      },
+      {
+        "a": "Instagram reaches the brides who already follow you — it never reaches the bride who moved to your city last month and is searching Google tonight for a modest bridal boutique near her. The funnel puts your gowns in front of that bride, answers her appointment request in minutes, and keeps the bookings coming long after the post has stopped reaching anyone.",
+        "q": "Our appointments already come from Instagram — why do we need a funnel?"
+      },
+      {
+        "a": "Only with written consent — never otherwise. The videos show your gowns: showcases on mannequins, boutique tours, styling close-ups. A fitting room is never filmed, and no bride is ever shown trying on a dress without her written permission. A funnel that films brides without consent is not a funnel we will build.",
+        "q": "Will your videos show our brides?"
+      }
+    ],
+    "image": "/images/services/modest-bridal-appointment-funnel-hero.jpg",
+    "imageAlt": "Four long-sleeve, high-neck ivory bridal gowns with lace on mannequins and a clothing rail in a bright boutique, with a chair, a round mirror and fresh flowers",
+    "imageCaption": "The appointment is decided in a search, not in the shop: a bride who finds a boutique page with real gowns, women-only appointments and a working calendar is a bride who books.",
+    "isNew": true,
+    "name": "Modest Bridal Appointment Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free bridal visibility audit, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A bride in Dearborn is getting married next summer. She wants a modest gown — long sleeves, a high neck, a dress she can wear with hijab — and a boutique where she can try it on in a private fitting room with a female stylist, without a man walking past the curtain. She searches \"modest bridal boutique near me\" in the evening and finds a mainstream salon's strapless-gown page, an Instagram account with no address, and one boutique whose page lists no gowns, no prices and no way to book an appointment. She messages three boutiques. One replies two days later. The appointment goes to the boutique that answered first — not the best designer in the city, because the best designer never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. The average wedding dress costs $2,100, and alterations add $700 to $1,000 more — so one extra sale is worth about $2,800 to $3,100 to a boutique, which repays a whole year of a $399 to $699 monthly retainer. The demand is proven, not promised: engagement season runs November to February, brides buy their dress 9 to 12 months before the wedding, and \"modest Muslim wedding dresses\" search interest spiked to 97 in February 2026 after sitting at zero through 2025. The Islamic clothing market is heading from $300 billion in 2024 toward $500 billion by 2033, and bridal wear from $15.6 billion toward $24 billion by 2035 — yet no specialist agency serves modest boutiques at all. The brides are searching now. The only question is whether they can find you."
+    ],
+    "process": [
+      {
+        "text": "We search the way a bride searches — \"modest bridal boutique near me\", \"Muslim wedding dress [your city]\", \"nikkah dress [your city]\" — and report what she finds: your profile, your pages, and the boutiques Google shows instead of you.",
+        "title": "Bridal visibility audit"
+      },
+      {
+        "text": "Privacy-first appointment pages for every collection, the booking and WhatsApp inquiry funnel, the local search pages and Google Business Profile work, and dignified gown-showcase videos, built with your approved wording and your real gowns and prices with a price-check date. We never sell a dress, never guarantee a sale or an appointment, and never film a fitting room or a bride without written consent.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Appointment requests arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own appointment book filling up — especially as the engagement-season bookings for 2027 are taken now.",
+        "title": "Appointments reach you, you dress the bride"
+      }
+    ],
+    "proof": "The demand is the proof: the average wedding dress is $2,100 and alterations add $700 to $1,000, so one extra sale — about $2,800 to $3,100 — repays a whole year of a $399 to $699 monthly retainer. Engagement season runs November to February, brides buy 9 to 12 months before the wedding, and \"modest Muslim wedding dresses\" search interest spiked to 97 in February 2026 after sitting at zero through 2025. The Islamic clothing market grows from $300 billion in 2024 toward $500 billion by 2033, and bridal wear from $15.6 billion toward $24 billion by 2035, in a market so fragmented that the top 20 brands hold under 30% of it. The 2027 appointments are being booked now, so the boutiques that are findable now take them. We start with a free bridal visibility audit, so you see exactly what a bride finds today before deciding anything.",
+    "related": [
+      "halal-wedding-booking",
+      "modest-salon-booking-funnel"
+    ],
+    "short": "Done-for-you appointment funnel for modest bridal boutiques and nikkah-dress ateliers — local SEO and Google Business Profile, privacy-first appointment pages, and a WhatsApp reply funnel that turns evening searches into booked fittings.",
+    "slug": "modest-bridal-appointment-funnel"
   }
 ];
 

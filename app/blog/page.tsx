@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-modest-bridal-boutiques-win-more-appointments">
+            <img className="card-img" src="/images/blog/how-modest-bridal-boutiques-win-more-appointments.jpg" alt="Modest long-sleeve bridal gowns in ivory and blush on a brass rail and a mannequin with a draped headscarf in a bright boutique" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-modest-bridal-boutiques-win-more-appointments">How Modest Bridal Boutiques Win More Appointments</Link></h3>
+            <p>Brides search for a modest gown once — and book with the boutique that answers first. Here is the funnel that wins the appointment, the fitting and the sale.</p>
+            <p className="small"><Link href="/services/modest-bridal-appointment-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-caterers-and-meal-prep-kitchens-win-more-orders">
             <img className="card-img" src="/images/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders.jpg" alt="Neatly packed halal meal-prep boxes with grilled chicken, rice, roasted vegetables and dates, arranged in rows on a kitchen counter" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-caterers-and-meal-prep-kitchens-win-more-orders">How Halal Caterers and Meal-Prep Kitchens Win More Orders</Link></h3>
