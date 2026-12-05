@@ -6597,6 +6597,131 @@ export const ARTICLES: Article[] = [
     "service": "modest-bridal-appointment-funnel",
     "slug": "how-modest-bridal-boutiques-win-more-appointments",
     "title": "How Modest Bridal Boutiques Win More Appointments"
+  }  ,
+  {
+    "excerpt": "Buyers search for halal vitamins once — and order from the brand that proves its halal story first. Here is the funnel that wins the order and the refill.",
+    "extraImages": [
+      {
+        "after": "The WhatsApp reply that wins the order",
+        "alt": "A smartphone on a desk showing a blurred messaging chat, a blank notebook with a pen and a small potted plant beside it",
+        "caption": "The order is won in the reply, not in the advert: a buyer who gets a clear certification answer in minutes stops asking other brands.",
+        "src": "/images/blog/how-halal-supplement-brands-win-more-orders-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free supplement visibility audit and a free 30-second demo Reel of your hero product, so you see what buyers find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Supplement Sales Funnel cost?"
+      },
+      {
+        "a": "No — never. We do not make, sell or ship a single bottle, and we never write a health claim, a cure or a results promise. We build the funnel that brings you qualified orders and subscribers. The products, the formulation, the certification and the sale stay entirely with you as the licensed brand, and only your own certification wording and approved claims ever appear on the pages.",
+        "q": "Do you sell the supplements or make health claims?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Buyers change their minds, platforms change their rules, and a subscription is never ours to promise. What we promise is the work that earns orders: pages buyers trust, a profile they can find, creator content that explains the product honestly, and a monthly report of every order and where it came from.",
+        "q": "Can you guarantee orders, subscribers or a sold-out launch?"
+      },
+      {
+        "a": "Amazon and TikTok reach the buyers who already found you — they never reach the buyer who moved to your city last month and is searching Google tonight for halal vitamins she can trust. The funnel puts your certification story in front of that buyer, answers her question in minutes, and keeps the orders and refills coming long after the listing has stopped ranking.",
+        "q": "Our sales already come from Amazon and TikTok Shop — why do we need a funnel?"
+      },
+      {
+        "a": "Never. The videos show the product and the label: ingredient explainers, \"what is inside this capsule\" walkthroughs, founder stories and customer reviews on screen. No dosage advice, no treatment claim, no before-and-after, and no claim your certifier has not approved. A funnel that risks your TikTok Shop or Amazon account with a wrong claim is not a funnel we will build.",
+        "q": "Will your videos make medical claims about our products?"
+      }
+    ],
+    "image": "/images/blog/how-halal-supplement-brands-win-more-orders.jpg",
+    "imageAlt": "White supplement jars with blank labels, amber glass bottles with wooden caps, capsules and golden softgels in a ceramic dish, a bowl of black seeds and a green sprig on light linen",
+    "imageCaption": "One order, one subscriber. A brand whose products a buyer can find, trust and reorder is the brand she buys from again — and again.",
+    "related": [
+      {
+        "slug": "how-halal-supplement-brands-win-subscribe-and-save-customers",
+        "title": "How Halal Supplement Brands Win Subscribe-and-Save Customers"
+      },
+      {
+        "slug": "how-halal-beauty-brands-get-more-sales",
+        "title": "How Halal Beauty Brands Get More Sales"
+      }
+    ],
+    "sections": [
+      {
+        "bullets": [],
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A buyer looking for halal supplements decides in a single evening search. She types \"halal vitamins\" or \"halal collagen\" or \"halal supplements near me\", opens the two or three results that look like real brands, and orders from the one that answers three questions fast: who certified this as halal, what is the capsule actually made of, and can I subscribe so I never run out. The brand that answers all three first wins the order — and the brand that never appears in the search never gets asked at all.",
+          "That is the whole funnel, and it is what we build for small halal supplement and vitamin brands: certification-story product pages that say plainly who certified the product and what is inside it, local search pages and Google Business Profile work so the search finds you first, a subscription and refill funnel that turns a one-time buyer into a subscriber, TikTok Shop creator content that explains the product honestly, and 12 Shorts a month that keep the brand in front of buyers. The products, the formulation and the sale stay entirely with you — we build the funnel that brings you the orders."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The evening search: where the order is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a phone or a laptop. She has been thinking about it for days — a vitamin D3 for the children, a collagen for herself, a black seed oil her mother recommended. She knows ordinary vitamins can hide pork gelatin capsules and D3 made from lanolin, so she is not shopping on price. She is shopping on trust. She opens Google and searches, and in that moment there are only two outcomes: she finds a brand whose page answers her halal questions and lets her order or subscribe in one tap, or she finds nothing useful and asks in a WhatsApp group instead. The brand that wins is rarely the cheapest or the biggest. It is the one that was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free supplement visibility audit, not with a sales call. We search your city the way she searches, and we show you what she finds: your listings, your pages, and the brands Google and TikTok show instead of you. Most small halal brands we audit have the same three problems: no product page that tells the certification story at all, an Amazon or Shopify listing as their only presence, and no way for a stranger to subscribe without hunting through a checkout she does not trust. The audit is free because the facts do the persuading — once you see what she finds tonight, the decision makes itself. And the free 30-second demo Reel we make of your hero product shows you the standard before you pay for it: your real bottle, your real label, your real story.",
+          "The evening search is also where halal literacy matters most. A secular agency cannot write this copy, because it does not know what the buyer is actually checking: HPMC capsules instead of pork gelatin, pectin gummies instead of gelatin gummies, lichen D3 instead of lanolin D3, zabiha or marine collagen instead of ordinary bovine collagen, and a named certifier — IFANCA, ISNA, ISA or HMC — behind the claim. A page that says all of that plainly, in the brand's own approved wording, wins a buyer who has been burned before. A page that says nothing about it loses her to the brand that does — even when your formula is the better one."
+        ]
+      },
+      {
+        "bullets": [
+          "The certification — who certified this as halal, named plainly, with the certifier's own wording and nothing borrowed",
+          "What is inside — the capsule source, the collagen source, the ingredients, told the way a careful buyer wants to hear them",
+          "The price and the subscription — the bottle price, the subscribe-and-save price, and what the refill reminder looks like",
+          "The proof — creator videos, customer reviews on screen, and a founder who shows her face and her own product",
+          "The answer — a WhatsApp reply in minutes when she asks the one question that decides the order"
+        ],
+        "heading": "What buyers actually search for",
+        "paragraphs": [
+          "Buyers do not search for \"supplements\" in the abstract. They search for their own need: \"halal vitamins for kids\", \"halal collagen powder\", \"halal vitamin D3\", \"black seed oil capsules\", \"halal omega 3\". Every one of those searches is a buyer with a bottle already half-chosen in her mind — and every one of them is decided on the page that answers first.",
+          "A page that wins the order answers five things before the buyer has to ask. The certification, named plainly. What is inside, including the capsule and the collagen source. The price and the subscription, stated plainly with the saving shown. The proof, through creator videos and reviews on screen. And the answer — a WhatsApp reply in minutes when she asks the question that decides it. A page that hides the certification behind a form is a page the buyer closes — she has two other brands to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the brand's founder is packing orders and cannot answer. That is why the funnel matters more than the advert: the page answers while you are packing, the subscription form collects the refill while you sleep, and the WhatsApp reply lands the next morning with the product and the question already in front of you. The brand that is findable at 9pm takes the order that the brand that replies at noon has already lost."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The January and Ramadan calendar: why December decides 2027",
+        "paragraphs": [
+          "January is the biggest buying season a supplement brand will ever see. New Year health resolutions send millions of buyers searching for vitamins, collagen and wellness products in the first three weeks of the year — and this year Ramadan 2027 begins around 8 February, right behind it, with its own \"Ramadan-ready health\" wave. A brand whose product pages, subscription funnel and creator content are live in December takes both seasons. A brand that starts advertising in mid-January takes the leftovers, because the buyers have already subscribed somewhere else.",
+          "The numbers behind the seasons are not a guess. The halal nutritional supplements market grows from about $6.25 billion in 2025 toward $11.03 billion by 2032, at 8.45% a year, and the wider halal nutraceuticals market from about $42 billion toward $78 billion over the same period. Collagen alone, the hottest segment of all, grows from $12 to $13 billion toward $30 billion by 2034. This is a rising market with room for small brands — if buyers can find them.",
+          "The proof that small halal brands can already sell at scale is on TikTok Shop, not in a forecast. A German black seed oil sold about €1.9 million through some 1,800 creators, and a UK halal collagen bundle sold £764,300 through 885 creators. Those are founder-run brands selling through creators, not through ad budgets — and they are the reason the funnel puts creator content at the centre. The timing is why this funnel is being built today, on 5 December, at the very start of the buying window. The brands that are findable before the January spike ever see it — the rest never know the spike happened."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "One page per product: the change that wins the order",
+        "paragraphs": [
+          "A single generic \"shop\" page answers nobody, because a halal collagen and a kids gummy are different jobs with different buyers, different worries and different prices. The funnel gives each product its own page: multivitamins, halal collagen, black seed oil, omega-3, vitamin D3 and kids gummies — each written in the language of the buyer ordering it, each carrying its own certification story, capsule source, price and subscription offer.",
+          "Trust is built into every page the same way: the brand's own certification in its own wording, real photographs of the brand's own bottles and labels, and a price-check date so the buyer knows the numbers are current. No borrowed claims, no stock photos of bottles the brand has never sold, and no prices from last year. A buyer who is about to put something inside her body reads the page the way she would read a label — and a page that is honest about what it is gets the order.",
+          "We prove it before you pay for it. The funnel starts with a free demo product page for your hero product — your bottle, your certification, your prices, your subscription offer — so you can see what a buyer finds before you decide anything. If the page does not look like your brand, it does not go live."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "The WhatsApp reply that wins the order",
+        "paragraphs": [
+          "The product page collects the order. The reply closes it. A buyer who messages three brands in one evening will order from the one that answers first with a clear answer — the certifier, the capsule source, the price, the subscription — while the brand that replies two days later is replying to a buyer who has already paid someone else. Speed is not rudeness; it is respect for a buyer who is deciding what to put inside her body.",
+          "So the funnel is built around the reply. The WhatsApp inquiry funnel carries the product and the buyer's question straight from the page, so the brand answers with facts instead of questions. Follow-up is handled for you — the buyer who asked on Tuesday gets her answer and her refill reminder without the founder leaving the packing table. And every month's report shows what came in and where it came from, so the brand can judge the funnel on its own orders growing."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for supplements carries a boundary that never moves. We do not make, sell or ship a single bottle, and we never write a health claim, a cure, a treatment promise or a results guarantee — the formulation, the certification and the sale stay entirely with the licensed brand, and only the brand's own certification wording and approved claims ever appear on the pages. We give no dosage advice and no medical advice, because a funnel that risks your TikTok Shop or Amazon account with a wrong claim is not a funnel we will build, and a brand whose trust is its business cannot afford one.",
+          "The same boundary covers people. Nobody is filmed without written consent — not a customer, not a child, not a single reviewer. The videos show the product and the label: ingredient explainers, \"what is inside this capsule\" walkthroughs, founder stories and customer reviews on screen. Showing the product is the whole point, and it needs nobody's face. A funnel that films people without permission is not a funnel we will build."
+        ]
+      },
+      {
+        "bullets": [],
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. It starts with a free supplement visibility audit — what a buyer finds when she searches for your product today — and a free 30-second demo Reel of your hero product. We confirm your exact figure before you commit to anything, and the monthly report shows every order and subscriber and where they came from, so you can judge the work on your own sales.",
+          "The arithmetic is the honest pitch. One bottle at $25 to $35 a month, kept for 6 to 12 months, is $150 to $420 per subscriber — so 8 to 10 new subscribers a month repay a whole year of retainer, and every product launch after that is repeat work on a funnel that already exists. What nobody can promise is the order itself: buyers change their minds, platforms change their rules, and seasons turn. The funnel earns orders — it never guarantees them. But the brand that is findable in December, with a real certification story and a fast reply, is the brand the buyer orders from in January."
+        ]
+      }
+    ],
+    "service": "halal-supplement-sales-funnel",
+    "slug": "how-halal-supplement-brands-win-more-orders",
+    "title": "How Halal Supplement Brands Win More Orders"
   }
 ];
 

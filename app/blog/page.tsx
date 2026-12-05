@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-supplement-brands-win-more-orders">
+            <img className="card-img" src="/images/blog/how-halal-supplement-brands-win-more-orders.jpg" alt="White supplement jars with blank labels, amber glass bottles with wooden caps, capsules and golden softgels in a ceramic dish, a bowl of black seeds and a green sprig on light linen" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-supplement-brands-win-more-orders">How Halal Supplement Brands Win More Orders</Link></h3>
+            <p>Buyers search for halal vitamins once — and order from the brand that proves its halal story first. Here is the funnel that wins the order and the refill.</p>
+            <p className="small"><Link href="/services/halal-supplement-sales-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-modest-bridal-boutiques-win-more-appointments">
             <img className="card-img" src="/images/blog/how-modest-bridal-boutiques-win-more-appointments.jpg" alt="Modest long-sleeve bridal gowns in ivory and blush on a brass rail and a mannequin with a draped headscarf in a bright boutique" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-modest-bridal-boutiques-win-more-appointments">How Modest Bridal Boutiques Win More Appointments</Link></h3>

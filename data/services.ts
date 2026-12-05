@@ -4711,6 +4711,85 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you appointment funnel for modest bridal boutiques and nikkah-dress ateliers — local SEO and Google Business Profile, privacy-first appointment pages, and a WhatsApp reply funnel that turns evening searches into booked fittings.",
     "slug": "modest-bridal-appointment-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Small Muslim-owned halal supplement brands in the US, UK, Canada and Australia selling multivitamins, collagen, black seed oil, omega-3, vitamin D3 and kids gummies on Shopify, Amazon or TikTok Shop",
+      "Founder-led brands of 2 to 10 people whose listings sell on referrals while the halal story — the certifier, the capsule source, the ingredients — is nowhere a buyer can find it",
+      "Brands already selling $2,000 to $10,000 a month that are too small for the big Muslim-marketing agencies and too halal for a generic supplement agency",
+      "Brands that need a funnel that understands HPMC capsules, pectin gummies, lichen D3 and zabiha or marine collagen — and the platform rules that punish a single wrong health claim"
+    ],
+    "deliverables": [
+      "Certification-story product pages — every product gets a page that says plainly who certified it, what the capsules are made of and where the collagen comes from, in the brand's own approved wording, so a buyer trusts the bottle before she buys it",
+      "Local and product SEO pages — \"halal vitamins\", \"halal collagen\", \"halal supplements near me\" and a page for every product, plus Google Business Profile work, so the search finds your brand first",
+      "A subscription and refill funnel — subscribe and save, refill reminders and review requests that turn a one-time buyer into a 6 to 12 month subscriber, because repeat purchase is the whole business",
+      "TikTok Shop creator content — short label walkthroughs, ingredient explainers and founder stories made for the creators who sell your product, with approved claims only and the category documents checked first",
+      "12 Shorts and Reels a month — \"what is inside this capsule\" explainers, founder stories and customer reviews on screen, product and label only, never a medical claim",
+      "An order and WhatsApp inquiry funnel — the brand that answers a certification question in minutes is the brand the buyer orders from, while the brand that replies two days later has already lost her",
+      "A free supplement visibility audit first: what a buyer finds when she searches for your product today, plus a free 30-second demo Reel of your hero product, and a short monthly report of orders and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk showing a blurred supplement shop page with plain product bottles, a blank open notebook and a cup of green tea beside it",
+        "caption": "One search, one decision. The brand that appears with a clear halal story, real prices and a working subscription is the brand the buyer orders from.",
+        "src": "/images/services/halal-supplement-sales-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not make, sell or ship a single bottle, and we never write a health claim, a cure or a results promise. We build the funnel that brings you qualified orders and subscribers. The products, the formulation, the certification and the sale stay entirely with you as the licensed brand, and only your own certification wording and approved claims ever appear on the pages.",
+        "q": "Do you sell the supplements or make health claims?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Buyers change their minds, platforms change their rules, and a subscription is never ours to promise. What we promise is the work that earns orders: pages buyers trust, a profile they can find, creator content that explains the product honestly, and a monthly report of every order and where it came from.",
+        "q": "Can you guarantee orders, subscribers or a sold-out launch?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free supplement visibility audit and a free 30-second demo Reel of your hero product, so you see what buyers find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Supplement Sales Funnel cost?"
+      },
+      {
+        "a": "Amazon and TikTok reach the buyers who already found you — they never reach the buyer who moved to your city last month and is searching Google tonight for halal vitamins she can trust. The funnel puts your certification story in front of that buyer, answers her question in minutes, and keeps the orders and refills coming long after the listing has stopped ranking.",
+        "q": "Our sales already come from Amazon and TikTok Shop — why do we need a funnel?"
+      },
+      {
+        "a": "Never. The videos show the product and the label: ingredient explainers, \"what is inside this capsule\" walkthroughs, founder stories and customer reviews on screen. No dosage advice, no treatment claim, no before-and-after, and no claim your certifier has not approved. A funnel that risks your TikTok Shop or Amazon account with a wrong claim is not a funnel we will build.",
+        "q": "Will your videos make medical claims about our products?"
+      }
+    ],
+    "image": "/images/services/halal-supplement-sales-funnel-hero.jpg",
+    "imageAlt": "Amber glass supplement bottles and white jars with blank cream labels, golden softgel capsules and white capsules in a ceramic dish, and a small wooden bowl of black seeds on a light oak table",
+    "imageCaption": "The order is decided in a search, not on the shelf: a buyer who finds a product page with the certification story, the capsule source and a working subscription is a buyer who orders.",
+    "isNew": true,
+    "name": "Halal Supplement Sales Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free supplement visibility audit and a free 30-second demo Reel of your hero product, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A mother in Toronto is looking for a halal vitamin D3 for her children and a halal collagen for herself. She knows ordinary vitamins can hide pork gelatin capsules and D3 made from lanolin, so she searches \"halal vitamins for kids\" and \"halal collagen\" in the evening and finds a big generic brand, an Amazon listing with no certification story, and one small halal brand whose page lists no certifier, no capsule source and no subscription. She messages two brands with one question — who certified this, and what is the capsule made of? One answers the same evening. The order goes to the brand that answered first — not the best formula in the market, because the best formula never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. One supplement bottle sells for about $25 to $35 a month, and a subscriber stays 6 to 12 months — so a single new subscriber is worth roughly $150 to $420 to a brand, and 8 to 10 new subscribers a month repay a whole year of a $399 to $699 monthly retainer. The demand is proven, not promised: the halal nutritional supplements market grows from about $6.25 billion in 2025 toward $11.03 billion by 2032, collagen alone from $12 to $13 billion toward $30 billion by 2034, and on TikTok Shop a German black seed oil sold about €1.9 million through some 1,800 creators while a UK halal collagen bundle sold £764,300 through 885 creators. January brings the New Year health-resolutions wave and Ramadan 2027 begins around 8 February 2027 — the brands that are findable in December take both seasons."
+    ],
+    "process": [
+      {
+        "text": "We search the way a buyer searches — \"halal vitamins\", \"halal collagen\", \"halal supplements near me\" — and report what she finds: your listings, your pages, and the brands Google and TikTok show instead of you.",
+        "title": "Supplement visibility audit"
+      },
+      {
+        "text": "Certification-story product pages for every product, the subscription and refill funnel, the local search pages and Google Business Profile work, and the first month of Shorts, built with your approved wording, your real certification documents and your real prices with a price-check date. We never sell a supplement, never make a health claim, and never give dosage or medical advice.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Order and subscription requests arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own orders growing — especially as the January resolutions wave and Ramadan 2027 arrive.",
+        "title": "Orders reach you, you ship the bottles"
+      }
+    ],
+    "proof": "The demand is the proof: the halal nutritional supplements market grows from about $6.25 billion in 2025 toward $11.03 billion by 2032 at 8.45% a year, and collagen alone from $12 to $13 billion toward $30 billion by 2034. On TikTok Shop, a German black seed oil sold about €1.9 million through some 1,800 creators and a UK halal collagen bundle sold £764,300 through 885 creators — small halal brands selling through creators, not ad budgets. Against a $399 to $699 monthly retainer, one bottle at $25 to $35 a month kept for 6 to 12 months is $150 to $420 per subscriber, so 8 to 10 new subscribers a month repay the whole year. January brings the resolutions wave and Ramadan 2027 begins around 8 February 2027, so the brands that are findable in December take both seasons. We start with a free supplement visibility audit, so you see exactly what a buyer finds today before deciding anything.",
+    "related": [
+      "halal-supplements-funnel",
+      "halal-beauty-sales-funnel"
+    ],
+    "short": "Done-for-you sales funnel for small halal supplement and vitamin brands — certification-story product pages, local SEO, a subscription and refill funnel, TikTok Shop creator content and 12 Shorts a month that turn searches into orders and one-time buyers into subscribers.",
+    "slug": "halal-supplement-sales-funnel"
   }
 ];
 
