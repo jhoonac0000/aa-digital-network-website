@@ -4790,6 +4790,85 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you sales funnel for small halal supplement and vitamin brands — certification-story product pages, local SEO, a subscription and refill funnel, TikTok Shop creator content and 12 Shorts a month that turn searches into orders and one-time buyers into subscribers.",
     "slug": "halal-supplement-sales-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Muslim-friendly Airbnb and Vrbo hosts with 1 to 10 properties in the US, UK, Canada, Australia, Turkey, Malaysia and the UAE",
+      "Small property-management teams whose listings depend entirely on Airbnb or Vrbo and pay 15.5% on every single booking",
+      "Hosts whose guests keep asking the same questions — prayer mat, Qibla direction, halal kitchen, no-pork and no-alcohol rules — and get no clear answer anywhere on the listing",
+      "Hosts planning their 2027 season now who want repeat guests they can reach directly, instead of renting them back from a platform every time"
+    ],
+    "deliverables": [
+      "A direct-booking website of your own — your properties, your prices, your house rules, built to take inquiries and bookings beside your Airbnb listing, never instead of it",
+      "A landing page for every property — the prayer mat and Qibla direction, the halal kitchen utensils, the no-pork and no-alcohol house rules, the distance to the nearest masjid, and the family-privacy features, in the host's own words",
+      "Local search pages and Google Business Profile work — \"Muslim friendly stay [your city]\", \"halal Airbnb [your city]\", \"prayer-friendly apartment near [masjid]\" — so the search finds your properties first",
+      "A WhatsApp inquiry and direct-booking funnel — the family that messages three hosts books with the one that answers first with a clear price, the dates and the prayer-space answer",
+      "A repeat-guest email list — Airbnb never gives you the guest's contact, so your own list is the only way a happy family books again at zero acquisition cost",
+      "Property-tour short videos — the rooms, the kitchen, the prayer corner, filmed with the property empty, so a family can see the stay before she books it",
+      "A free direct-booking audit first: what a family finds when she searches for a Muslim-friendly stay in your city today, plus a free demo booking page for one property, and a short monthly report of inquiries and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk showing a blurred holiday-rental booking page, a blank open notebook with a pen, a folded prayer mat and a small potted plant beside it",
+        "caption": "One search, one decision. The host who appears with clear Muslim-friendly features, real prices and a working booking page is the host the family books with.",
+        "src": "/images/services/halal-stay-direct-booking-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not manage a property, take a booking or touch a payment. We build the funnel that brings you qualified direct inquiries and bookings. The property, the calendar, the house rules, the payments and the guest stay entirely with you as the host, and only your own prices, policies and house rules ever appear on the pages.",
+        "q": "Do you manage the property or handle bookings and payments?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Guests change their minds, seasons turn, and a booking is never ours to promise. We also never call a stay \"halal certified\" — we show only your own Muslim-friendly features: the prayer mat, the Qibla direction, the halal utensils and the no-pork and no-alcohol rules, in your own words.",
+        "q": "Can you guarantee bookings or call our stays halal certified?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,500, plus a $299 to $499 monthly retainer. We start with a free direct-booking audit and a free demo booking page for one of your properties, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Stay Direct-Booking Funnel cost?"
+      },
+      {
+        "a": "Airbnb reaches the guests who found you — it never reaches the family who moved to your city last month and is searching Google tonight for a Muslim-friendly stay she can trust. The funnel puts your properties in front of that family, answers her prayer-space question in minutes, and keeps direct bookings and repeat guests coming long after the listing has stopped ranking. Every direct booking saves the 15.5% fee.",
+        "q": "We already list on Airbnb — why do we need a direct-booking funnel?"
+      },
+      {
+        "a": "Never. The videos show the property empty: the rooms, the kitchen, the prayer corner, the street outside. No guest is ever filmed or photographed, and no family is ever named. A funnel that films guests without permission is not a funnel we will build, and a host whose trust is her business cannot afford one.",
+        "q": "Will you film our guests?"
+      }
+    ],
+    "image": "/images/services/halal-stay-direct-booking-funnel-hero.jpg",
+    "imageAlt": "A bright short-term rental apartment living room with a cream sofa, a folded patterned prayer mat and a small brass Qibla compass on a wooden side table, and greenery by large windows",
+    "imageCaption": "The booking is decided in a search, not on the platform: a family who finds a property page with the prayer mat, the Qibla direction and a working booking button is a family who books direct.",
+    "isNew": true,
+    "name": "Halal Stay Direct-Booking Funnel",
+    "priceLabel": "$750–$1,500 build + $299–$499/mo",
+    "priceNote": "The one-time funnel build is $750–$1,500, plus a $299–$499 monthly retainer. Start with the free direct-booking audit and a free demo booking page for one of your properties, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A Muslim family in London is planning a week in Toronto with two children. She wants a place where the children can pray, a kitchen where no pork has ever been cooked, and a host who answers before the flight is booked. She searches \"Muslim friendly stay Toronto\" and \"halal Airbnb Toronto\" in the evening and finds a dozen generic listings, a platform page with no prayer information at all, and one host whose page mentions a prayer mat but lists no prices and no way to book direct. She messages three hosts. One replies the same evening with the price, the dates and the prayer-space answer. The booking goes to the host who answered first — not the nicest apartment in the city, because the nicest apartment never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. A $600 three-night booking costs the host about $93 in Airbnb fees at 15.5% — and Booking.com takes up to 23% while Vrbo moved to 12% in late 2026 — so 3 to 4 direct bookings a month repay a whole year of a $299 to $499 monthly retainer, and the host keeps the saving on every booking after that. The demand is proven, not promised: the halal tourism market grows from $232.91 billion in 2025 toward $249.21 billion in 2026 and $336.99 billion by 2031, direct bookings rose 90% year on year, and shifting just 20% of bookings direct saves over $1,800 a year on a $60,000 portfolio. December is when hosts plan the 2027 season. The hosts who are findable now take it."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — \"Muslim friendly stay [your city]\", \"halal Airbnb [your city]\", \"prayer-friendly apartment near [masjid]\" — and report what she finds: your listings, your pages, and the hosts Google shows instead of you.",
+        "title": "Direct-booking audit"
+      },
+      {
+        "text": "Your own direct-booking website, a landing page for every property, the local search pages and Google Business Profile work, and the first property-tour videos, built with your approved wording, your real house rules and your real prices with a price-check date. We never manage a property, never handle a booking or a payment, and never call a stay halal certified.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Direct inquiries arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own calendar filling up — especially as the 2027 season is planned now, in December.",
+        "title": "Bookings reach you, you host the family"
+      }
+    ],
+    "proof": "The demand is the proof: the halal tourism market grows from $232.91 billion in 2025 toward $249.21 billion in 2026 and $336.99 billion by 2031, and \"vacation rentals with prayer facilities\" is a named segment inside it. HalalBooking alone did $89 million of gross booking value in 2025, up 23%, across 13,176 properties in 98 countries — and Muslim-friendly Airbnb listings in Tokyo, Manila and Malaysia already advertise prayer mats, Qibla compasses and halal utensils, some charging a halal set as a paid add-on. Against a $299 to $499 monthly retainer, one $600 three-night booking kept direct saves about $93 in Airbnb fees, so 3 to 4 direct bookings a month repay the whole year — and hosts report saving $500 to $2,000 per property a year. December is when hosts plan the 2027 season, so the hosts who are findable now take it. We start with a free direct-booking audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "halal-direct-booking-funnel",
+      "sisterhood-travel-booking-funnel"
+    ],
+    "short": "Done-for-you direct-booking funnel for Muslim-friendly short-term rental hosts and small property managers — your own booking website, local SEO, property pages that show the prayer mat, Qibla direction and halal kitchen, and a WhatsApp reply funnel that turns evening searches into direct bookings without the 15.5% platform fee.",
+    "slug": "halal-stay-direct-booking-funnel"
   }
 ];
 

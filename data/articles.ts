@@ -6722,6 +6722,124 @@ export const ARTICLES: Article[] = [
     "service": "halal-supplement-sales-funnel",
     "slug": "how-halal-supplement-brands-win-more-orders",
     "title": "How Halal Supplement Brands Win More Orders"
+  }  ,
+  {
+    "excerpt": "Families search for a Muslim-friendly stay once — and book with the host who answers first. Here is the funnel that wins the direct booking.",
+    "extraImages": [
+      {
+        "after": "The WhatsApp reply that wins the booking",
+        "alt": "A smartphone on a bedside table showing a blurred messaging chat, a folded patterned prayer mat, fresh white towels and a small potted plant in a bright guest bedroom",
+        "caption": "The booking is won in the reply, not in the advert: a family who gets a clear price, the dates and the prayer-space answer in minutes stops asking other hosts.",
+        "src": "/images/blog/how-muslim-families-find-a-halal-stay-they-trust-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "The one-time funnel build is $750 to $1,500, plus a $299 to $499 monthly retainer. We start with a free direct-booking audit and a free demo booking page for one of your properties, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Stay Direct-Booking Funnel cost?"
+      },
+      {
+        "a": "No — never. We do not manage a property, take a booking or touch a payment. We build the funnel that brings you qualified direct inquiries and bookings. The property, the calendar, the house rules, the payments and the guest stay entirely with you as the host, and only your own prices, policies and house rules ever appear on the pages.",
+        "q": "Do you manage the property or handle bookings and payments?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Guests change their minds, seasons turn, and a booking is never ours to promise. We also never call a stay \"halal certified\" — we show only your own Muslim-friendly features: the prayer mat, the Qibla direction, the halal utensils and the no-pork and no-alcohol rules, in your own words.",
+        "q": "Can you guarantee bookings or call our stays halal certified?"
+      },
+      {
+        "a": "Airbnb reaches the guests who already found you — it never reaches the family who moved to your city last month and is searching Google tonight for a Muslim-friendly stay she can trust. The funnel puts your properties in front of that family, answers her prayer-space question in minutes, and keeps the direct bookings and repeat guests coming long after the listing has stopped ranking.",
+        "q": "We already list on Airbnb — why do we need a direct-booking funnel?"
+      },
+      {
+        "a": "Never. The videos show the property empty: the rooms, the kitchen, the prayer corner, the street outside. No guest is ever filmed or photographed, and no family is ever named. A funnel that films guests without permission is not a funnel we will build, and a host whose trust is her business cannot afford one.",
+        "q": "Will your videos film our guests?"
+      }
+    ],
+    "image": "/images/blog/how-muslim-families-find-a-halal-stay-they-trust.jpg",
+    "imageAlt": "Muslim family in modest dress with suitcases walking toward the bright entrance of a modern apartment building at sunset, seen from behind",
+    "imageCaption": "One stay, one repeat guest. A family whose host answers the prayer-space question before she asks it is a family who books direct — and books again.",
+    "related": [
+      {
+        "slug": "how-muslim-friendly-hotels-win-direct-bookings",
+        "title": "How Muslim-Friendly Hotels Win Direct Bookings"
+      },
+      {
+        "slug": "how-women-only-halal-travel-operators-fill-every-departure",
+        "title": "How Women-Only Halal Travel Operators Fill Every Departure"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A family looking for a Muslim-friendly stay decides in a single evening search. She types \"Muslim friendly stay [city]\" or \"halal Airbnb [city]\" or \"prayer-friendly apartment near [masjid]\", opens the two or three results that look like real homes, and books with the host who answers three questions fast: is there a prayer mat and a Qibla direction, is the kitchen really halal, and can I book direct without paying a platform fee. The host who answers all three first wins the booking — and the host who never appears in the search never gets asked at all.",
+          "That is the whole funnel, and it is what we build for Muslim-friendly short-term rental hosts and small property managers: your own direct-booking website, a landing page for every property that shows the prayer space and the house rules plainly, local search pages and Google Business Profile work so the search finds you first, a WhatsApp inquiry funnel that answers in minutes, a repeat-guest email list that Airbnb can never give you, and property-tour videos of the empty home. The property, the calendar and the guest stay entirely with you — we build the funnel that brings you the bookings."
+        ]
+      },
+      {
+        "heading": "The evening search: where the booking is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a phone or a laptop. She has been thinking about it for days — a week in Toronto with two children, a weekend in London for a wedding, a family holiday in Kuala Lumpur. She is not shopping on price alone. She is shopping on trust: will the children have somewhere clean to pray, will the kitchen have halal utensils and no trace of pork or alcohol, will the host understand why she is asking. She opens Google and searches, and in that moment there are only two outcomes: she finds a host whose page answers her questions and lets her book direct in one tap, or she finds nothing useful and asks in a WhatsApp group instead. The host who wins is rarely the cheapest or the biggest. She is the one who was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free direct-booking audit, not with a sales call. We search your city the way she searches, and we show you what she finds: your listings, your pages, and the hosts Google shows instead of you. Most Muslim-friendly hosts we audit have the same three problems: no page anywhere that says the prayer mat and Qibla direction exist, an Airbnb listing as their only presence, and no way for a stranger to book direct without paying the platform's fee. The audit is free because the facts do the persuading — once you see what she finds tonight, the decision makes itself. And the free demo booking page we make for one of your properties shows you the standard before you pay for it: your real home, your real house rules, your real prices.",
+          "The evening search is also where faith literacy matters most. A secular agency cannot write this copy, because it does not know what the family is actually checking: a prayer mat in the room and not in a cupboard, the Qibla direction marked plainly, halal kitchen utensils kept separate, a no-pork and no-alcohol house rule stated as a fact and not as a slogan, the distance to the nearest masjid, and family privacy — a home where the family can live as a family. A page that says all of that plainly, in the host's own words, wins a family who has been burned before. A page that says nothing about it loses her to the host who does — even when your home is the better one."
+        ]
+      },
+      {
+        "bullets": [
+          "The prayer space — a prayer mat in the room, the Qibla direction marked, and a clean, quiet corner to pray in",
+          "The kitchen — halal utensils kept separate, and a no-pork and no-alcohol house rule stated plainly",
+          "The masjid — how far it is, and whether the family can walk there for Fajr",
+          "The price and the booking — the nightly rate, the cleaning fee, and a direct-booking button that works",
+          "The answer — a WhatsApp reply in minutes when she asks the one question that decides the booking"
+        ],
+        "heading": "What families actually search for",
+        "paragraphs": [
+          "Families do not search for \"short-term rentals\" in the abstract. They search for their own trip: \"Muslim friendly stay London\", \"halal Airbnb Toronto\", \"prayer-friendly apartment near masjid\", \"family stay Kuala Lumpur halal\". Every one of those searches is a family with a home already half-chosen in her mind — and every one of them is decided on the page that answers first.",
+          "A page that wins the booking answers five things before the family has to ask. The prayer space, shown and not promised. The kitchen, with the halal utensils and the house rules stated plainly. The masjid, with a real walking distance. The price and the booking, stated plainly with the saving shown. And the answer — a WhatsApp reply in minutes when she asks the question that decides it. A page that hides the house rules behind a form is a page the family closes — she has two other hosts to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the host is cleaning a checkout and cannot answer. That is why the funnel matters more than the advert: the page answers while you are cleaning, the booking form collects the dates and the guest count while you sleep, and the WhatsApp reply lands the next morning with the property and the question already in front of you. The host who is findable at 9pm takes the booking that the host who replies at noon has already lost."
+        ]
+      },
+      {
+        "heading": "The 15.5% fee: why December decides 2027",
+        "paragraphs": [
+          "Late 2025 changed the maths for every host. Airbnb made its 15.5% host fee mandatory, Booking.com takes up to 23%, and Vrbo moved to 12% in October 2026. On a $600 three-night booking, Airbnb alone takes about $93 — money the host earned and never sees. Direct bookings rose 90% year on year, direct stays run 45.2% longer with 51.3% longer booking windows, and shifting just 20% of bookings direct saves over $1,800 a year on a $60,000 portfolio. Hosts report saving $500 to $2,000 per property a year. The platforms are not the enemy — they are the discovery channel. The mistake is letting them keep the guest as well as the fee.",
+          "The numbers behind the demand are not a guess. The halal tourism market grows from $232.91 billion in 2025 toward $249.21 billion in 2026 and $336.99 billion by 2031, and \"vacation rentals with prayer facilities\" is a named segment inside it. HalalBooking alone did $89 million of gross booking value in 2025, up 23%, across 13,176 properties in 98 countries. And the listings are already live: Muslim-friendly Airbnb stays in Tokyo, Manila and Malaysia advertise prayer mats, Qibla compasses and halal utensils in the listing itself, and some hosts charge a halal set as a paid add-on. This is a rising market with room for small hosts — if families can find them.",
+          "The calendar does not stop at one season. A family who stays once and is happy books again next year, and sends her sister, her cousin and her friend to the same host. A funnel that only chases one summer starves in the quiet months; a funnel that builds direct bookings and a repeat-guest list eats all year. The timing is why this funnel is being built today, on 6 December, at the very start of the planning window — December is when hosts plan the 2027 season. The hosts who are findable before the summer spike ever see it — the rest never know the spike happened."
+        ]
+      },
+      {
+        "heading": "One page per property: the change that wins the booking",
+        "paragraphs": [
+          "A single generic \"our stays\" page answers nobody, because a two-bedroom flat near the masjid and a four-bedroom house with a garden are different jobs with different families, different prices and different worries. The funnel gives each property its own page: the rooms, the kitchen, the prayer corner, the masjid distance, the house rules — each written in the language of the family booking it, each carrying its own photos, price and booking button.",
+          "Trust is built into every page the same way: the host's own property in its own photographs, real prices with a price-check date, and the Muslim-friendly features stated plainly — prayer mat, Qibla direction, halal utensils, no-pork and no-alcohol rules, family privacy. No borrowed claims, no stock photos of a home the host has never owned, and no prices from last year. A mother who is about to trust a stranger with her family's week reads the page the way she would read a contract — and a page that is honest about what it is gets the booking.",
+          "We prove it before you pay for it. The funnel starts with a free demo booking page for one of your properties — your home, your house rules, your prices, your booking button — so you can see what a family finds before you decide anything. If the page does not look like your home, it does not go live."
+        ]
+      },
+      {
+        "heading": "The WhatsApp reply that wins the booking",
+        "paragraphs": [
+          "The property page collects the inquiry. The reply closes it. A family who messages three hosts in one evening will book with the one that answers first with a clear answer — the price, the dates, the prayer mat, the Qibla direction, the masjid distance — while the host who replies two days later is replying to a family who has already paid someone else. Speed is not rudeness; it is respect for a mother who is planning her family's week.",
+          "So the funnel is built around the reply. The WhatsApp inquiry funnel carries the property, the dates and the guest count straight from the page, so the host answers with facts instead of questions. Follow-up is handled for you — the family who asked on Tuesday gets her answer and her reminder without the host leaving the checkout clean. And every month's report shows what came in and where it came from, so the host can judge the funnel on her own calendar filling up."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for stays carries a boundary that never moves. We do not manage a property, take a booking or touch a payment — the property, the calendar, the house rules, the payments and the guest stay entirely with you as the host, and only your own prices, policies and house rules ever appear on the pages. We never call a stay \"halal certified\", because no certifier certifies a living room — we show only your own Muslim-friendly features, in your own words. We promise no booking, no occupancy rate and no full calendar, because a family's decision is hers and the season is the season's.",
+          "The same boundary covers people. Nobody is filmed without written consent — not a guest, not a child, not a single family at check-in. The videos show the property empty: the rooms, the kitchen, the prayer corner, the street outside. Showing the home is the whole point, and it needs nobody's face. A funnel that films guests without permission is not a funnel we will build, and a host whose trust is her business cannot afford one."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $750 to $1,500, plus a $299 to $499 monthly retainer. It starts with a free direct-booking audit — what a family finds when she searches for a Muslim-friendly stay in your city today — and a free demo booking page for one of your properties. We confirm your exact figure before you commit to anything, and the monthly report shows every inquiry and direct booking and where they came from, so you can judge the work on your own calendar.",
+          "The arithmetic is the honest pitch. One $600 three-night booking kept direct saves about $93 in Airbnb fees — so 3 to 4 direct bookings a month repay a whole year of retainer, and every booking after that is pure saving, plus a repeat guest who costs nothing to reach again. What nobody can promise is the booking itself: families change their minds, dates change, and seasons turn. The funnel earns bookings — it never guarantees them. But the host who is findable in December, with a real prayer space and a fast reply, is the host the family books with in the summer."
+        ]
+      }
+    ],
+    "service": "halal-stay-direct-booking-funnel",
+    "slug": "how-muslim-families-find-a-halal-stay-they-trust",
+    "title": "How Muslim Families Find a Halal Stay They Can Trust"
   }
 ];
 

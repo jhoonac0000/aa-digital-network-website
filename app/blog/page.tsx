@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-families-find-a-halal-stay-they-trust">
+            <img className="card-img" src="/images/blog/how-muslim-families-find-a-halal-stay-they-trust.jpg" alt="Muslim family in modest dress with suitcases walking toward the bright entrance of a modern apartment building at sunset, seen from behind" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-families-find-a-halal-stay-they-trust">How Muslim Families Find a Halal Stay They Can Trust</Link></h3>
+            <p>Families search for a Muslim-friendly stay once — and book with the host who answers first. Here is the funnel that wins the direct booking.</p>
+            <p className="small"><Link href="/services/halal-stay-direct-booking-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-supplement-brands-win-more-orders">
             <img className="card-img" src="/images/blog/how-halal-supplement-brands-win-more-orders.jpg" alt="White supplement jars with blank labels, amber glass bottles with wooden caps, capsules and golden softgels in a ceramic dish, a bowl of black seeds and a green sprig on light linen" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-supplement-brands-win-more-orders">How Halal Supplement Brands Win More Orders</Link></h3>
