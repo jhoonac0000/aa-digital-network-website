@@ -135,6 +135,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/halal-supplement-sales-funnel`, lastModified: "2026-12-05", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-halal-supplement-brands-win-more-orders`, lastModified: "2026-12-05", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/halal-stay-direct-booking-funnel`, lastModified: "2026-12-06", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-muslim-families-find-a-halal-stay-they-trust`, lastModified: "2026-12-06", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-muslim-families-find-a-halal-stay-they-trust`, lastModified: "2026-12-06", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/halal-pharmacy-transfer-funnel`, lastModified: "2026-12-07", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-muslim-pharmacies-win-patients-who-transfer`, lastModified: "2026-12-07", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

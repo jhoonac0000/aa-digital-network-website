@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-pharmacies-win-patients-who-transfer">
+            <img className="card-img" src="/images/blog/how-muslim-pharmacies-win-patients-who-transfer.jpg" alt="A pharmacist in a white coat and modest hijab seen from behind, handing a plain white paper pharmacy bag across a wooden counter, with shelves of medicine boxes softly blurred behind her" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-pharmacies-win-patients-who-transfer">How Muslim Pharmacies Win Patients Who Transfer</Link></h3>
+            <p>Her pharmacy closed — and 3,000 patients are searching for a new one tonight. Here is the funnel that wins the transfer.</p>
+            <p className="small"><Link href="/services/halal-pharmacy-transfer-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-families-find-a-halal-stay-they-trust">
             <img className="card-img" src="/images/blog/how-muslim-families-find-a-halal-stay-they-trust.jpg" alt="Muslim family in modest dress with suitcases walking toward the bright entrance of a modern apartment building at sunset, seen from behind" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-families-find-a-halal-stay-they-trust">How Muslim Families Find a Halal Stay They Can Trust</Link></h3>

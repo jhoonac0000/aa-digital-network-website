@@ -4869,6 +4869,85 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you direct-booking funnel for Muslim-friendly short-term rental hosts and small property managers — your own booking website, local SEO, property pages that show the prayer mat, Qibla direction and halal kitchen, and a WhatsApp reply funnel that turns evening searches into direct bookings without the 15.5% platform fee.",
     "slug": "halal-stay-direct-booking-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Muslim-owned independent pharmacies in the US, UK and Canada — retail and compounding, in Dearborn, Houston, New Jersey, New York, Chicago, London and Toronto",
+      "Pharmacies sitting near a closed chain location, watching thousands of displaced patients search for a new pharmacy and finding a chain instead",
+      "Pharmacies with Arabic or Urdu-speaking pharmacists whose community cannot find them on Google, because nothing on their page says so",
+      "Pharmacies offering free delivery, vaccines, clinic services or compounding whose services are invisible online — patients ask for them in person, never in a search"
+    ],
+    "deliverables": [
+      "A 2-minute prescription-transfer landing page — the patient gives her name and her old pharmacy only, and the transfer is done by your pharmacy, so she never has to phone the old one herself",
+      "Local search pages and Google Business Profile work — \"pharmacy near me\", \"Muslim pharmacy near me\" and \"halal pharmacy near me\" — so the search finds your pharmacy first",
+      "Free-delivery, vaccine and clinic-service pages — every service you offer gets its own page with real hours, real prices and a working transfer button",
+      "Halal-medication pages in your own approved wording — pork-gelatin capsules, alcohol-based syrups, halal-certified vitamins and Ramadan fasting with medication timing, answered the way a careful family wants to hear them",
+      "An Arabic and Urdu-speaking pharmacist angle — pages and videos that say plainly that patients can ask in their own language, because trust starts in the language she thinks in",
+      "Trust-building short videos — a pharmacist introduction and a \"how the transfer works\" explainer, filmed at the counter and the shelves, never a patient and never a prescription",
+      "A free transfer visibility audit first: what a patient finds when she searches for a pharmacy in your area today, plus a free demo transfer page for your pharmacy, and a short monthly report of transfers and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk showing a blurred pharmacy search page, a blank open notebook with a pen, a small plain white medicine bottle and a cup of tea beside it",
+        "caption": "One search, one decision. The pharmacy who appears with a clear halal-medication story, free delivery and a working transfer page is the pharmacy the patient transfers to.",
+        "src": "/images/services/halal-pharmacy-transfer-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not dispense medicine, sell a single tablet or give medical advice of any kind. We build the funnel that brings you qualified transfer inquiries. The dispensing, the counselling, the vaccines and the sale stay entirely with you as the licensed pharmacy, and only your own approved wording ever appears on the pages. We also never collect patient health information in a form.",
+        "q": "Do you dispense medicine or give medical advice?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Patients change their minds, insurance plans change, and a transfer is never ours to promise. What we promise is the work that earns transfers: pages patients trust, a profile they can find, a transfer form that takes two minutes, and a monthly report of every inquiry and where it came from.",
+        "q": "Can you guarantee transferred patients or a full prescription book?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free transfer visibility audit and a free demo transfer page for your pharmacy, so you see what patients find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Halal Pharmacy Transfer Funnel cost?"
+      },
+      {
+        "a": "Referrals reach the people who already know you — they never reach the family who moved to your city last month, whose chain pharmacy just closed, and who is searching Google tonight for a Muslim pharmacy she can trust. The funnel puts your pharmacy in front of that family, answers her halal-medication question in minutes, and keeps the transfers coming long after the referral has stopped.",
+        "q": "Our patients come from referrals and walk-ins — why do we need a funnel?"
+      },
+      {
+        "a": "Never. The videos show your pharmacist and your pharmacy: a pharmacist introduction, a transfer explainer, the counter and the shelves — never a patient, never a prescription, and never a face that has not given written consent. A funnel that films patients without permission is not a funnel we will build, and a pharmacy whose trust is its business cannot afford one.",
+        "q": "Will your videos film our patients?"
+      }
+    ],
+    "image": "/images/services/halal-pharmacy-transfer-funnel-hero.jpg",
+    "imageAlt": "A pharmacist in a white coat and modest hijab seen from behind at a wooden pharmacy counter, arranging plain white medicine boxes, with shelves of blank-labelled bottles and boxes behind her",
+    "imageCaption": "The transfer is decided in a search, not at the counter: a patient who finds a pharmacy page that answers the halal-medication question and offers a 2-minute transfer is a patient who transfers.",
+    "isNew": true,
+    "name": "Halal Pharmacy Transfer Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free transfer visibility audit and a free demo transfer page for your pharmacy, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A mother in Dearborn has filled her family's prescriptions at the same chain pharmacy for six years. One morning the doors are locked for good — the chain has closed, and the nearest branch is twenty minutes away with a queue out of the door. That evening she searches \"pharmacy near me\" and \"Muslim pharmacy near me\" and finds a dozen generic listings, a chain page with no transfer information at all, and one small independent pharmacy whose page says nothing about halal medication, nothing about delivery, and no way to transfer in two minutes. She messages two pharmacies with one question — can you move my prescriptions, and do you understand what is in them? One replies the same evening. The transfer goes to the pharmacy that answered first — not the best pharmacy in the city, because the best pharmacy never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. One closed pharmacy leaves about 3,000 patients and about 35,000 prescriptions looking for a new home, and in 2025 alone more than 2,000 pharmacies closed — closures rose from 1,764 in 2021 to 3,929 in 2025. The patients did not disappear: prescriptions per surviving store rose from about 70,000 in 2023 to about 78,000 in 2026, up 11.3%. A regular patient with a chronic condition fills 12 or more prescriptions a year and stays for years, so 5 to 10 new transferred patients a month repay a whole year of a $399 to $699 monthly retainer — and every refill after that is repeat business on a funnel that already exists."
+    ],
+    "process": [
+      {
+        "text": "We search the way a patient searches — \"pharmacy near me\", \"Muslim pharmacy near me\", \"halal pharmacy near me\" — and report what she finds: your pharmacy, your pages, and the pharmacies Google shows instead of you, including which closed chain nearby is sending patients your way.",
+        "title": "Transfer visibility audit"
+      },
+      {
+        "text": "The 2-minute transfer page, the local search pages and Google Business Profile work, the free-delivery and vaccine service pages, the halal-medication pages and the first trust videos, built with your approved wording, your real services and your real hours. We never dispense medicine, never give medical advice, and never collect patient health information in a form. Paid pharmacy ads need LegitScript certification, so our angle is organic and local — which is why this funnel fits our no-paid-ads rule exactly.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Transfer requests arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own prescription book growing — especially as the December to January flu, vaccine and deductible-reset window brings patients who are switching anyway.",
+        "title": "Transfers reach you, you dispense"
+      }
+    ],
+    "proof": "The demand is the proof: Rite Aid closed all of its locations after its May 2025 Chapter 11 filing, more than 2,000 pharmacies closed in 2025, and closures rose from 1,764 in 2021 to 3,929 in 2025 (IQVIA, July 2026). Each closed pharmacy leaves about 3,000 patients and about 35,000 prescriptions looking for a new home, and prescriptions per surviving store rose from about 70,000 in 2023 to about 78,000 in 2026, up 11.3%. Congress passed the CAA 2026 in February 2026 — the largest pharmacy benefit manager reform in US history — easing the reimbursement pressure on independents. There are 18,960 independent pharmacies in a $103 billion combined marketplace (NCPA 2025 Digest), and Muslim-owned examples are already there — Palm, SaveMax and MedGo in Dearborn, Altera Pharmacy in Houston for retail, specialty and compounding, Alsedra Pharmacy in Houston serving the Arabic community in Arabic and English — yet no Muslim-specific pharmacy-marketing specialist exists. Generic pharmacy agencies charge $600 to $2,500 a month and never mention halal medication. December to January is flu and vaccine season with new-year insurance and deductible resets — the window when patients switch pharmacies every year. We start with a free transfer visibility audit, so you see exactly what a patient finds today before deciding anything.",
+    "related": [
+      "halal-supplements-funnel",
+      "clinic-shorts-retainer"
+    ],
+    "short": "Done-for-you patient-transfer funnel for Muslim-owned independent pharmacies — local SEO and Google Business Profile, a 2-minute prescription-transfer page, free-delivery and vaccine service pages, and trust videos that turn a closed chain pharmacy into your new patients.",
+    "slug": "halal-pharmacy-transfer-funnel"
   }
 ];
 
