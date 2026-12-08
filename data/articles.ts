@@ -6958,6 +6958,124 @@ export const ARTICLES: Article[] = [
     "service": "halal-pharmacy-transfer-funnel",
     "slug": "how-muslim-pharmacies-win-patients-who-transfer",
     "title": "How Muslim Pharmacies Win Patients Who Transfer"
+  }  ,
+  {
+    "excerpt": "One child pays about $3,000 a year — and parents try two or three academies in a month. Here is the funnel that wins the trial booking.",
+    "extraImages": [
+      {
+        "after": "The WhatsApp reply that wins the trial",
+        "alt": "A wooden cricket bat, a red leather cricket ball and three wooden stumps resting on green grass next to a plain dark kit bag in warm sunlight",
+        "caption": "The trial is won in the reply, not in the advert: a parent who gets a clear answer about the trial class and the timings in minutes stops asking other academies.",
+        "src": "/images/blog/how-muslim-cricket-academies-win-more-enrollments-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not coach a single child, run a session or pick a team. We build the funnel that brings you qualified trial bookings and enrollments. The coaching, the selection, the camps and the care of the children stay entirely with you and your coaches, and only your own approved wording ever appears on the pages.",
+        "q": "Do you coach cricket or run the academy?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Parents change their minds, children change their minds, and a selection or a professional contract is never ours to promise. What we promise is the work that earns enrollments: pages parents trust, a profile they can find, a trial form that takes two minutes, and a monthly report of every booking and where it came from.",
+        "q": "Can you guarantee enrollments or a professional contract for my child?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free enrollment visibility audit and a free demo trial page for your academy, so you see what parents find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Cricket Enrollment Funnel cost?"
+      },
+      {
+        "a": "Word of mouth reaches the families who already know you — it never reaches the father who moved to your city last month and is searching Google tonight for an academy he can trust with his child. The funnel puts your academy in front of that father, answers his faith-aware questions in minutes, and keeps the trial bookings coming long after the referral has stopped.",
+        "q": "Our enrollments come from WhatsApp groups and word of mouth — why do we need a funnel?"
+      },
+      {
+        "a": "Never without written parental consent. The videos show your coaches, your nets and your ground: a coach introduction, a drill explainer, a trial-day clip — and a child appears only with written consent from a parent. A funnel that films children without permission is not a funnel we will build, and an academy whose trust is its business cannot afford one.",
+        "q": "Will your videos film our children?"
+      }
+    ],
+    "image": "/images/blog/how-muslim-cricket-academies-win-more-enrollments.jpg",
+    "imageAlt": "Children in white cricket kit and modest dress carrying kit bags walking toward cricket nets seen from behind, with a coach greeting them at the gate on a sunny morning",
+    "imageCaption": "One trial, one child for years. A family whose academy answers the trial, timing and faith-aware questions before they ask is a family who enrolls — and stays.",
+    "related": [
+      {
+        "slug": "how-islamic-summer-camps-fill-every-seat",
+        "title": "How Islamic Summer Camps Fill Every Seat"
+      },
+      {
+        "slug": "how-muslim-tutoring-centers-win-more-students",
+        "title": "How Muslim Tutoring Centers Win More Students"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A parent looking for a cricket academy for her child decides in a single evening search. She types \"cricket academy near me\" or \"youth cricket coaching [city]\" or \"girls cricket academy near me\", opens the two or three results that look like real academies, and books a trial with the one that answers four questions fast: can my child try a class this weekend, what does it cost, when are the sessions, and does the academy understand what matters to our family — prayer breaks, Ramadan timings, modest kit, a female coach for the girls' batch. The academy that answers all four first wins the trial — and the academy that never appears in the search never gets asked at all.",
+          "That is the whole funnel, and it is what we build for Muslim-run youth cricket academies: a free-trial-class booking page where the parent books in two minutes, local search pages and Google Business Profile work so the search finds you first, faith-aware landing pages that say plainly what the academy offers, season and camp pages with real dates and real fees, and coaching videos of your coaches at the nets — never a child on camera without written parental consent. The coaching, the selection and the camps stay entirely with you — we build the funnel that brings you the trial bookings. This is different from the enrollment funnel we run for summer camps and from the one we run for tutoring centres: those are seasonal and academic, while this one is a year-round academy and a monthly enrollment, and the client is a coach, not a camp director or a tutor."
+        ]
+      },
+      {
+        "heading": "The evening search: where the enrollment is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a phone or a laptop. He has been thinking about it for days — his ten-year-old will not stop talking about cricket, the boy's friends already play at the weekend, and the father wants a coach he can trust with his child. He is not shopping on price. He is shopping on trust: will this academy look after my son, will it respect prayer times, will my daughter have a girls' batch with a female coach and a modest kit, will anyone answer me tonight. He opens Google and searches, and in that moment there are only two outcomes: he finds an academy whose page answers his questions and lets him book a trial in two minutes, or he finds nothing useful and asks in a WhatsApp group instead. The academy that wins is rarely the biggest or the most expensive. It is the one that was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free enrollment visibility audit, not with a sales call. We search your area the way he searches, and we show you what he finds: your academy, your pages, and the academies Google shows instead of you — including which franchise academy is taking the trials in your city right now. Most Muslim-run academies we audit have the same three problems: no page anywhere that says there is a free trial class, a Google Business Profile with no services listed and no reviews answered, and no way for a stranger to book without phoning three times and waiting for a call back. The audit is free because the facts do the persuading — once you see what he finds tonight, the decision makes itself. And the free demo trial page we make for your academy shows you the standard before you pay for it: your real coaches, your real fees, your real timings, your real trial form.",
+          "The evening search is also where the faith-aware angle matters most. A secular agency cannot write this copy, because it does not know what the parent is actually checking: prayer breaks during a long session, Ramadan-adjusted timings so a fasting child is not training at midday, a modest kit that a girl can actually play in, a female coach for the girls' batch, and halal snacks at the camps. A page that says all of that plainly, in the academy's own approved wording, wins a parent who has been burned before — a mother who enrolled her daughter somewhere that promised a girls' batch and then put her in with the boys. A page that says nothing about it loses her to the academy that does, even when your coaching is the better one."
+        ]
+      },
+      {
+        "bullets": [
+          "The trial — can my child try a class this weekend, and what should he bring",
+          "The price — what does a month cost, and is there a sibling discount",
+          "The timing — weekend or after-school, and what happens in Ramadan",
+          "The faith-aware offer — prayer breaks, modest kit, a female coach for the girls' batch",
+          "The answer — a WhatsApp reply in minutes when he asks the one question that decides the trial"
+        ],
+        "heading": "What parents actually search for",
+        "paragraphs": [
+          "Parents do not search for \"youth sports marketing\" in the abstract. They search for their own need: \"cricket academy near me\", \"youth cricket coaching Dallas\", \"girls cricket academy Houston\", \"cricket summer camp for kids near me\", \"cricket coach for beginners [city]\". Every one of those searches is a parent with a child already half-enrolled in his mind — and every one of them is decided on the page that answers first.",
+          "A page that wins the trial answers five things before the parent has to ask. The trial, explained in one line: this Saturday, this time, this age group, bring trainers and water. The price, with the monthly fee and the sibling discount shown instead of hidden behind a phone call. The timing, with weekend and after-school sessions listed and Ramadan timings named. The faith-aware offer, with prayer breaks, modest kit and female coaches stated plainly. And the answer — a WhatsApp reply in minutes when he asks the question that decides it. A page that hides the price behind a form is a page the parent closes — he has two other academies to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the coach is running the last session of the day and cannot answer. That is why the funnel matters more than the advert: the page answers while you are coaching, the trial form collects the name, the age and the batch while you sleep, and the WhatsApp reply lands the next morning with the parent and the question already in front of you. The academy that is findable at 9pm takes the trial that the academy that replies at noon has already lost."
+        ]
+      },
+      {
+        "heading": "The boom nobody planned for: why December decides 2027",
+        "paragraphs": [
+          "Youth cricket in the US is exploding right now. Dallas–Fort Worth had 3 dedicated cricket academies in 2022 and has 19 today, with about 1,400 children enrolled; the Bay Area has about 1,800 children, at fees of $400 or more a month (Cricbuzz, 2026). The founder of Major League Cricket says youth academies have grown \"1,000 percent\" in recent years (D Magazine, 2026), and the country now has about 200,000 players and more than 400 leagues, with participation up about 40% since 2018. The demand is not a forecast — it is already enrolled, already paying, and already searching for the next academy.",
+          "The big money is arriving, too. About $850 million is flowing into US cricket leagues (CNBC), and IPL franchises are building academies here — Chennai Super Kings at 6 locations, Delhi Capitals at 2, and LA Knight Riders launching a nationwide academy network with CricMax in April 2026. Cricket returns to the Olympics at LA 2028, and the US qualified for the 2026 T20 World Cup — every tournament lifts parents' searches, because every tournament is a child asking his father to play. The academies that are findable when the searches spike take the children; the ones that are not findable never know the spike happened.",
+          "The calendar makes December the month that decides it. Parents plan the spring season now — the winter break is when families choose the academy for January, and the new year brings the next season's registrations in every diaspora city at the same time. An academy whose trial page, local pages and Google Business Profile are live in December takes the parents who are choosing now. An academy that starts in February takes the leftovers, because the parents have already booked a trial somewhere else — and a child who enrolls in January is a child who pays every month of the year. The timing is why this funnel is being built today, on 8 December, at the very start of the choosing window. The academies that are findable before the January registrations ever see them — the rest never know the registrations happened."
+        ]
+      },
+      {
+        "heading": "One page per batch: the change that wins the trial",
+        "paragraphs": [
+          "A single generic \"programs\" page answers nobody, because a weekend under-10s batch, a girls' batch, an after-school advanced group and a summer camp are different products with different parents, different worries and different prices. The funnel gives each batch its own page: the under-10s page, the girls' batch page, the after-school page, the summer camp page — each written in the language of the parent using it, each carrying its own days, fees and trial button.",
+          "Trust is built into every page the same way: the academy's own coaches in its own wording, real photographs of the academy's own nets and ground, and a fee-check date so the parent knows the numbers are current. No borrowed claims, no stock photos of an academy the owner has never stood in, and no prices from last year. A father who is about to trust a stranger with his child reads the page the way he would read a safeguarding policy — and a page that is honest about what it is gets the trial. The faith-aware pages carry the academy's own approved wording and nothing borrowed, because a promise about prayer breaks or a girls' batch is a promise the academy must be able to keep.",
+          "We prove it before you pay for it. The funnel starts with a free demo trial page for your academy — your coaches, your timings, your fees, your trial form — so you can see what a parent finds before you decide anything. If the page does not look like your academy, it does not go live. And the foot-in-door is deliberately small: the free enrollment visibility audit tells you exactly which franchise academy nearby is taking the trials in your city and what Google shows parents instead of you — the facts, before any commitment."
+        ]
+      },
+      {
+        "heading": "The WhatsApp reply that wins the trial",
+        "paragraphs": [
+          "The trial page collects the inquiry. The reply closes it. A parent who messages three academies in one evening will book the trial with the one that answers first with a clear answer — yes, Saturday at 10, under-10s, bring trainers and water, and here is the address — while the academy that replies two days later is replying to a parent whose child has already tried somewhere else. Speed is not rudeness; it is respect for a father who is deciding who to trust with his child.",
+          "So the funnel is built around the reply. The WhatsApp inquiry funnel carries the parent, the child's age and the batch straight from the page, so the coach answers with facts instead of questions. Follow-up is handled for you — the parent who asked on Tuesday gets his answer and his trial time without the coach leaving the nets. And every month's report shows what came in and where it came from, so the academy can judge the funnel on its own enrollment book growing."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for a children's academy carries a boundary that never moves. We do not coach a child, run a session or pick a team — the coaching, the selection and the care of the children stay entirely with you and your coaches, and only your own approved wording ever appears on the pages. We make no selection promise and no professional-contract promise, because a funnel that sells a child's future to his parents is not a funnel we will build, and an academy whose trust is its business cannot afford one. We never film a child without written parental consent — not in a drill, not on a trial day, not in a single frame. The videos show your coaches, your nets and your ground. Showing the academy is the whole point, and it needs nobody's face.",
+          "The same boundary covers advertising and money. Our angle is organic and local — local search, Google Business Profile, batch pages and coaching videos — which is why this funnel fits our no-paid-ads rule exactly. The generic agencies sell paid ads at $3,150 a month to $8,000–$12,000 a month plus ad spend, which a small independent academy cannot afford and should not be sold. And nobody is ever filmed without written consent — not a child, not a parent, not a single person at the ground. A funnel that films children without permission is not a funnel we will build."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. It starts with a free enrollment visibility audit — what a parent finds when she searches for a cricket academy in your area today — and a free demo trial page for your academy. We confirm your exact figure before you commit to anything, and the monthly report shows every trial booking and where it came from, so you can judge the work on your own enrollment book. Against the generic agencies at $3,150 to $12,000 a month, with no cricket angle and no Muslim-specific angle at all, the arithmetic is plain.",
+          "The honest pitch is the arithmetic. One child pays about $250 a month — roughly $3,000 a year — so 1 to 2 new enrollments repay a whole year of retainer, and every month after that is repeat business on a funnel that already exists. Every new season, camp or age group you add is repeat work on the same funnel. What nobody can promise is the enrollment itself: parents change their minds, children change their minds, and seasons turn. The funnel earns enrollments — it never guarantees them. But the academy that is findable in December, with a real trial offer, real fees and a fast reply, is the academy the parent books with in January."
+        ]
+      }
+    ],
+    "service": "cricket-enrollment-funnel",
+    "slug": "how-muslim-cricket-academies-win-more-enrollments",
+    "title": "How Muslim Cricket Academies Win More Enrollments"
   }
 ];
 

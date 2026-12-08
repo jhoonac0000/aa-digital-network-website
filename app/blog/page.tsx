@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-cricket-academies-win-more-enrollments">
+            <img className="card-img" src="/images/blog/how-muslim-cricket-academies-win-more-enrollments.jpg" alt="Children in white cricket kit and modest dress carrying kit bags walking toward cricket nets seen from behind, with a coach greeting them at the gate on a sunny morning" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-cricket-academies-win-more-enrollments">How Muslim Cricket Academies Win More Enrollments</Link></h3>
+            <p>One child pays about $3,000 a year — and parents try two or three academies in a month. Here is the funnel that wins the trial booking.</p>
+            <p className="small"><Link href="/services/cricket-enrollment-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-pharmacies-win-patients-who-transfer">
             <img className="card-img" src="/images/blog/how-muslim-pharmacies-win-patients-who-transfer.jpg" alt="A pharmacist in a white coat and modest hijab seen from behind, handing a plain white paper pharmacy bag across a wooden counter, with shelves of medicine boxes softly blurred behind her" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-pharmacies-win-patients-who-transfer">How Muslim Pharmacies Win Patients Who Transfer</Link></h3>

@@ -4948,6 +4948,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you patient-transfer funnel for Muslim-owned independent pharmacies — local SEO and Google Business Profile, a 2-minute prescription-transfer page, free-delivery and vaccine service pages, and trust videos that turn a closed chain pharmacy into your new patients.",
     "slug": "halal-pharmacy-transfer-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Muslim-run youth cricket academies in the US, UK and Canada — weekend and after-school coaching, summer camps and girls' batches, in Dallas, Houston, New Jersey, New York, Chicago, the Bay Area, Seattle, Toronto and London",
+      "Academies run by ex-players and coaches whose marketing is still WhatsApp groups and word of mouth, while the parents they need are searching Google",
+      "Academies with girls' batches, modest kit and female coaches whose faith-aware offer is invisible online — parents cannot find what the academy never says",
+      "Academies opening a new season, camp or age group that need enrollments before the first session, not after it"
+    ],
+    "deliverables": [
+      "A free-trial-class booking funnel — the parent books a trial in two minutes, with the day, the time and the age group already chosen, and the academy answers first",
+      "Local search pages and Google Business Profile work — \"cricket academy near me\", \"youth cricket coaching [city]\" and \"girls cricket academy near me\" — so the search finds your academy first",
+      "Faith-aware landing pages — prayer breaks, Ramadan-adjusted timings, modest kit and female coaches for girls' batches, and halal snacks at camps, written plainly so a parent knows before she asks",
+      "Season and camp pages — every season, camp and age group gets its own page with real dates, real fees and a working trial button",
+      "Coaching short videos — drills, trial-day clips and a coach introduction, filmed at the nets and the ground, never a child without written parental consent",
+      "A free enrollment visibility audit first: what a parent finds when she searches for a cricket academy in your area today, plus a free demo trial page for your academy, and a short monthly report of trial bookings and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk showing a blurred cricket academy search page, a blank open notebook with a pen, a red leather cricket ball and a cup of tea beside it",
+        "caption": "One search, one decision. The academy who appears with a clear trial offer, real fees and a working booking page is the academy the parent books with.",
+        "src": "/images/services/cricket-enrollment-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not coach a single child, run a session or pick a team. We build the funnel that brings you qualified trial bookings and enrollments. The coaching, the selection, the camps and the care of the children stay entirely with you and your coaches, and only your own approved wording ever appears on the pages.",
+        "q": "Do you coach cricket or run the academy?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. Parents change their minds, children change their minds, and a selection or a professional contract is never ours to promise. What we promise is the work that earns enrollments: pages parents trust, a profile they can find, a trial form that takes two minutes, and a monthly report of every booking and where it came from.",
+        "q": "Can you guarantee enrollments or a professional contract for my child?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free enrollment visibility audit and a free demo trial page for your academy, so you see what parents find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Cricket Enrollment Funnel cost?"
+      },
+      {
+        "a": "Word of mouth reaches the families who already know you — it never reaches the father who moved to your city last month and is searching Google tonight for an academy he can trust with his child. The funnel puts your academy in front of that father, answers his faith-aware questions in minutes, and keeps the trial bookings coming long after the referral has stopped.",
+        "q": "Our enrollments come from WhatsApp groups and word of mouth — why do we need a funnel?"
+      },
+      {
+        "a": "Never without written parental consent. The videos show your coaches, your nets and your ground: a coach introduction, a drill explainer, a trial-day clip — and a child appears only with written consent from a parent. A funnel that films children without permission is not a funnel we will build, and an academy whose trust is its business cannot afford one.",
+        "q": "Will your videos film our children?"
+      }
+    ],
+    "image": "/images/services/cricket-enrollment-funnel-hero.jpg",
+    "imageAlt": "A cricket coach demonstrating a batting stance to children in white cricket kit and modest dress seen from behind, with cricket nets and stumps on a sunny green field",
+    "imageCaption": "The enrollment is decided in a search, not at the ground: a parent who finds an academy page that answers the trial, timing and faith-aware questions is a parent who books the trial.",
+    "isNew": true,
+    "name": "Cricket Enrollment Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free enrollment visibility audit and a free demo trial page for your academy, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A father in Dallas has a ten-year-old who will not stop talking about cricket. On a Sunday evening he searches \"cricket academy near me\" and \"youth cricket coaching Dallas\" and finds a dozen listings: a big franchise academy with a slick page and a price he cannot see without phoning, three generic sports academies that mention cricket as one line among ten sports, and one small Muslim-run academy whose page says nothing about trial classes, nothing about prayer breaks, nothing about girls' batches — and no way to book anything at all. He messages two academies with one question: can my son try a class this weekend, and is there a girls' batch for my daughter? One replies the same evening with a time, a place and a booking link. The trial goes to the academy that answered first — not the best academy in the city, because the best academy never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. One child pays about $250 a month in fees — roughly $3,000 a year — so one or two new enrollments repay a whole year of a $399 to $699 monthly retainer, and every month after that is repeat business on a funnel that already exists. Parents try two or three academies in a single month before they commit, so the academy that is findable, clear and quick to reply takes the child — and the academy that runs on WhatsApp groups and word of mouth never even gets the message. Dallas–Fort Worth had 3 dedicated cricket academies in 2022 and has 19 today with about 1,400 children enrolled, and the Bay Area has about 1,800 children at fees of $400 or more a month. The demand is already there, searching tonight."
+    ],
+    "process": [
+      {
+        "text": "We search the way a parent searches — \"cricket academy near me\", \"youth cricket coaching [city]\", \"girls cricket academy near me\" — and report what she finds: your academy, your pages, and the academies Google shows instead of you, including which franchise academy is taking the trials in your city right now.",
+        "title": "Enrollment visibility audit"
+      },
+      {
+        "text": "The free-trial booking page, the local search pages and Google Business Profile work, the faith-aware pages and the season and camp pages, and the first coaching videos, built with your approved wording, your real coaches, your real fees and your real timings. We never coach a child, never promise a selection or a professional contract, and never film a child without written parental consent. Our angle is organic and local — which is why this funnel fits our no-paid-ads rule exactly.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Trial bookings arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own enrollment book growing — especially as every new season and camp brings another round of parents searching at the same time.",
+        "title": "Trial bookings reach you, you coach"
+      }
+    ],
+    "proof": "The demand is the proof: Dallas–Fort Worth had 3 dedicated cricket academies in 2022 and has 19 today with about 1,400 children enrolled, and the Bay Area has about 1,800 children at fees of $400 or more a month (Cricbuzz, 2026). The founder of Major League Cricket says youth academies have grown \"1,000 percent\" in recent years (D Magazine, 2026); the US has about 200,000 players and more than 400 leagues, with participation up about 40% since 2018. About $850 million is flowing into US cricket leagues (CNBC), and IPL franchises are building academies here — Chennai Super Kings at 6 locations, Delhi Capitals at 2, and LA Knight Riders launching a nationwide academy network with CricMax in April 2026. Cricket returns to the Olympics at LA 2028, and the US qualified for the 2026 T20 World Cup — every tournament lifts parents' searches. One child pays about $250 a month, roughly $3,000 a year, so 1 to 2 new enrollments repay a whole year of retainer. Generic sports-academy agencies charge $3,150 a month (9xNine) to $8,000–$12,000 a month plus ad spend, and none of them is cricket-specific or Muslim-specific. We start with a free enrollment visibility audit, so you see exactly what a parent finds today before deciding anything.",
+    "related": [
+      "camp-enrollment-funnel",
+      "tutoring-enrollment-funnel"
+    ],
+    "short": "Done-for-you enrollment funnel for Muslim-run youth cricket academies — local SEO and Google Business Profile, a free-trial-class booking page, faith-aware landing pages, and coaching videos that turn a parent's evening search into a trial booking.",
+    "slug": "cricket-enrollment-funnel"
   }
 ];
 
