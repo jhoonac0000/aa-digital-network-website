@@ -139,6 +139,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/halal-pharmacy-transfer-funnel`, lastModified: "2026-12-07", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-muslim-pharmacies-win-patients-who-transfer`, lastModified: "2026-12-07", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/cricket-enrollment-funnel`, lastModified: "2026-12-08", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-muslim-cricket-academies-win-more-enrollments`, lastModified: "2026-12-08", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-muslim-cricket-academies-win-more-enrollments`, lastModified: "2026-12-08", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/faith-aware-dream-home-funnel`, lastModified: "2026-12-09", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-muslim-families-find-a-custom-home-builder-they-trust`, lastModified: "2026-12-09", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

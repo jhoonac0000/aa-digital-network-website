@@ -5026,6 +5026,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you enrollment funnel for Muslim-run youth cricket academies — local SEO and Google Business Profile, a free-trial-class booking page, faith-aware landing pages, and coaching videos that turn a parent's evening search into a trial booking.",
     "slug": "cricket-enrollment-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Small and mid-size custom home builders and design-build remodelers in the US, UK and Canada — in Houston, Dearborn, Dallas, New Jersey, New York, Chicago, London, Toronto, Sydney and Melbourne",
+      "Builders whose marketing is still referrals, Houzz and word of mouth, while the families they need are searching Google",
+      "Builders whose faith-aware design work — prayer rooms, wudu stations, in-law suites and multigenerational layouts — is invisible online, so families cannot find what the builder never says",
+      "Builders who take one or two custom projects a year and need the next one in the pipeline before the current one finishes, not after it"
+    ],
+    "deliverables": [
+      "A consultation-booking funnel — the family books a site visit or a design consultation in two minutes, with the day, the time and the project type already chosen, and the builder answers first",
+      "Local search pages and Google Business Profile work — \"custom home builder near me\", \"Muslim friendly home builder [city]\" and \"design build remodeler [city]\" — so the search finds your firm first",
+      "Faith-aware landing pages — a dedicated prayer room with qibla direction, a wudu station in the bathroom design, a separate guest and majlis entertaining space, an in-law suite or ADU for multigenerational living, a halal-kitchen layout and modest privacy through frosted glass and courtyard-facing windows, written in your own approved wording",
+      "The \"7 Features Every Muslim Family Home Needs\" lead-magnet guide — the download that starts the 6 to 18 month conversation with a family who is not ready to build today but will be ready next year",
+      "Project walkthrough videos — completed builds, 3D design tours and before-and-after remodels, filmed at real projects, never a family's private spaces without written consent",
+      "A free builder visibility audit first: what a family finds when she searches for a custom home builder in your area today, plus a free demo faith-aware page for your firm, and a short monthly report of consultations and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk showing a blurred home builder search page, a blank open notebook with a pen, a small set of house keys and a cup of tea beside it",
+        "caption": "One search, one decision. The builder who appears with a clear consultation offer, real projects and a working booking page is the builder the family books with.",
+        "src": "/images/services/faith-aware-dream-home-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not build a single wall, pour a foundation or swing a hammer. We build the funnel that brings you qualified consultation bookings from Muslim families who want a custom home or a remodel. The design, the build, the permits and the craft stay entirely with you and your architects, and only your own approved wording ever appears on the pages.",
+        "q": "Do you build houses or remodel homes?"
+      },
+      {
+        "a": "No, and you should distrust any agency that does. A custom build takes 6 to 18 months from first call to signed contract, costs vary by site, materials and permits, and no timeline is ours to promise. What we promise is the work that earns consultations: pages families trust, a profile they can find, a booking form that takes two minutes, and a monthly report of every consultation.",
+        "q": "Can you guarantee a signed project, a cost or a timeline?"
+      },
+      {
+        "a": "The one-time funnel build is $1,500 to $2,500, plus a $699 to $999 monthly retainer. We start with a free builder visibility audit and a free demo faith-aware page for your firm, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does a Faith-Aware Dream Home Funnel cost?"
+      },
+      {
+        "a": "Referrals reach the families who already know you — they never reach the family who moved to your city last month and is searching Google tonight for a builder who understands a prayer room, a wudu station and an in-law suite. The funnel puts your firm in front of that family, answers their faith-aware questions in minutes, and keeps the consultations coming long after the referral has stopped.",
+        "q": "Our projects come from referrals and Houzz — why do we need a funnel?"
+      },
+      {
+        "a": "Never without written consent. The videos show your completed builds, your 3D design tours and your before-and-after work: an empty-property tour, a walkthrough of a finished prayer room, a design tour narrated by you — and a family's private spaces appear only with their written consent. A funnel that films a family's home without permission is not a funnel we will build, and no builder can afford one.",
+        "q": "Will your videos film our clients' homes or families?"
+      }
+    ],
+    "image": "/images/services/faith-aware-dream-home-funnel-hero.jpg",
+    "imageAlt": "A Muslim family in modest dress seen from behind walking toward the front door of a beautiful modern custom-built home with warm brick and timber facade and large windows at golden hour",
+    "imageCaption": "The project is decided in a search, not at the site: a family who finds a builder page that answers the prayer room, wudu station and in-law suite questions is a family who books the consultation.",
+    "isNew": true,
+    "name": "Faith-Aware Dream Home Funnel",
+    "priceLabel": "$1,500–$2,500 build + $699–$999/mo",
+    "priceNote": "The one-time funnel build is $1,500–$2,500, plus a $699–$999 monthly retainer. Start with the free builder visibility audit and a free demo faith-aware page for your firm, see where you stand, and decide with the facts in front of you.",
+    "problem": [
+      "A family in Houston has been saving for five years to build their own home. On a Sunday evening they search \"custom home builder near me\" and \"Muslim friendly home builder Houston\" and find a dozen firms: three volume builders with slick pages and prices that start at a number nobody can afford, four generic custom builders whose sites say \"luxury finishes\" and \"open concept\" and nothing else, and one small design-build firm whose page says nothing about a prayer room, nothing about a wudu station, nothing about an in-law suite for the grandmother — and no way to book anything at all. They message two builders with one question: can we sit down this week and talk about a home with a prayer room and a suite for my mother? One replies the same evening with a time, a place and a booking link. The project goes to the builder who answered first — not the best builder in the city, because the best builder never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. One signed custom build is a $400,000 to $1,000,000-plus project — an estimate, because every builder's margin is different and nobody can guarantee a figure — so a single signed project repays years of a $699 to $999 monthly retainer, and every month after that is repeat business on a funnel that already exists. A custom build takes 6 to 18 months from first call to signed contract, so the pipeline must always be full: the builder who waits until the current project finishes before looking for the next one has already lost six months. Multigenerational living is at a record level — Pew finds 22% of Americans now live with more than one adult generation, up from 13% in 1970, more than 60 million people — and the National Association of Realtors found 17% of 2025 homebuyers bought for multigenerational use, a share that rises to 26% among foreign-born Americans against 17% for US-born. The families are already there, searching tonight."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — \"custom home builder near me\", \"Muslim friendly home builder [city]\", \"design build remodeler [city]\" — and report what she finds: your firm, your pages, and the builders Google shows instead of you, including which volume builder is taking the consultations in your city right now.",
+        "title": "Builder visibility audit"
+      },
+      {
+        "text": "The consultation-booking page, the local search pages and Google Business Profile work, the faith-aware pages and the lead-magnet guide, and the first project walkthrough videos, built with your approved wording, your real projects, your real process and your real timings. We never build a house, never promise a cost or a timeline, and never film a family's private spaces without written consent. Design advice stays yours and your architect's — we only present the faith-aware features in the family's own language.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Consultation bookings arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own pipeline growing — especially as every completed build becomes the next walkthrough video and the next case study.",
+        "title": "Consultations reach you, you build"
+      }
+    ],
+    "proof": "The demand is the proof. The custom home market was about $1.25 trillion in 2025 and is forecast to reach about $1.85 trillion by 2032, at about 5.85% a year (PW Consulting), and whole-house customization is heading from $53 billion in 2025 to $106 billion by 2032, at 10.48% a year. US home-improvement spend is projected at about $526 billion by the first quarter of 2026 (Joint Center for Housing Studies) — remodel-driven demand, because high rates are pushing families to improve the home they have instead of relocating. ADU and in-law-suite laws are relaxing across US states, with streamlined permitting and tax exemptions making multigenerational additions easier. Multigenerational living is at a record level: Pew finds 22% of Americans now live with more than one adult generation, up from 13% in 1970, more than 60 million people; the National Association of Realtors found 17% of 2025 homebuyers bought for multigenerational use, rising to 26% among foreign-born Americans. One signed custom build is a $400,000 to $1,000,000-plus project — an estimate, because every builder's margin is different and no figure can be guaranteed — so one project repays years of retainer. Generic builder-marketing agencies chase the volume builders — D.R. Horton, Lennar, Toll Brothers — and cannot write faith-aware copy at all. We start with a free builder visibility audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "halal-homebuyer-funnel",
+      "trusted-tradesman-funnel"
+    ],
+    "short": "Done-for-you consultation funnel for Muslim-friendly custom home builders and design-build remodelers — local SEO and Google Business Profile, faith-aware landing pages, a lead-magnet guide and project walkthrough videos that turn a family's evening search into a booked site visit.",
+    "slug": "faith-aware-dream-home-funnel"
   }
 ];
 

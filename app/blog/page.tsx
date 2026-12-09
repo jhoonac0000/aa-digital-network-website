@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-families-find-a-custom-home-builder-they-trust">
+            <img className="card-img" src="/images/blog/how-muslim-families-find-a-custom-home-builder-they-trust.jpg" alt="A Muslim family in modest dress seen from behind standing on a quiet suburban street looking up at a newly built two-storey custom home with a pitched roof and large windows in bright morning light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-families-find-a-custom-home-builder-they-trust">How Muslim Families Find a Custom Home Builder They Trust</Link></h3>
+            <p>One signed custom build is a $400k–$1M+ project — and families decide in a single evening search. Here is the funnel that wins the site visit.</p>
+            <p className="small"><Link href="/services/faith-aware-dream-home-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-cricket-academies-win-more-enrollments">
             <img className="card-img" src="/images/blog/how-muslim-cricket-academies-win-more-enrollments.jpg" alt="Children in white cricket kit and modest dress carrying kit bags walking toward cricket nets seen from behind, with a coach greeting them at the gate on a sunny morning" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-cricket-academies-win-more-enrollments">How Muslim Cricket Academies Win More Enrollments</Link></h3>
