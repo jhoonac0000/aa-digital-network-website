@@ -7194,6 +7194,124 @@ export const ARTICLES: Article[] = [
     "service": "faith-aware-dream-home-funnel",
     "slug": "how-muslim-families-find-a-custom-home-builder-they-trust",
     "title": "How Muslim Families Find a Custom Home Builder They Trust"
+  }  ,
+  {
+    "excerpt": "Tax season 2027 opens in late January — and Ramadan falls right in the middle of it. Here is the funnel that fills a CPA's calendar first.",
+    "extraImages": [
+      {
+        "after": "One page per service: the change that wins the appointment",
+        "alt": "A blank wall calendar and an open desk planner with blank pages on a CPA office desk, a laptop showing a blurred appointment calendar, a cup of tea and plain papers with no readable text",
+        "caption": "The calendar fills in December and January — or it fills with someone else's clients. The season is won before the IRS opens, not after.",
+        "src": "/images/blog/how-muslim-cpas-fill-their-tax-season-calendar-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are a marketing service, not an accounting firm. We never give tax advice, never prepare a return and never represent anyone before the IRS. We only bring qualified appointment bookings to licensed CPAs and Enrolled Agents, and every claim on your pages is written in your own wording, respecting CPA advertising rules throughout.",
+        "q": "Do you give tax advice or prepare tax returns?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly retainer through the January to April peak season, then a $199 to $299 monthly bookkeeping retainer off-season. We start with a free tax-season visibility audit, so you see what clients find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does the Tax-Season Client Funnel cost?"
+      },
+      {
+        "a": "December is exactly right. The IRS has opened every filing season since 2022 on the last Monday of January, and firms sign their season clients between November and January. Starting now puts you in front of clients while they are choosing. Starting in February means competing after most of them have already booked an appointment somewhere else.",
+        "q": "When should our firm start — is December too early?"
+      },
+      {
+        "a": "That funnel is the year-round one: bookkeeping, S-corp and LLC setup and the zakat-aware year-end review, all year. This one is built around the season calendar itself — a peak-season retainer from January to April, Ramadan-adjusted hours in the middle of the season, and a document-upload rush — then the off-season bookkeeping retainer. Firms that want the season itself take this one.",
+        "q": "How is this different from your Halal Tax & Bookkeeping Funnel?"
+      },
+      {
+        "a": "Never. Documents go only to your firm's own secure portal — we never see, store or handle a single W-2, 1099 or bank statement. The booking funnel only collects a name, a contact and an appointment type. If a client ever sends documents to us by mistake, we delete them and direct them to your portal the same day.",
+        "q": "Will you handle our clients' financial documents?"
+      }
+    ],
+    "image": "/images/blog/how-muslim-cpas-fill-their-tax-season-calendar.jpg",
+    "imageAlt": "A Muslim CPA in a hijab seen from behind explaining a plain tax document to a client couple seen from behind across a desk in a bright modern office, a laptop with a blurred screen and warm natural window light",
+    "imageCaption": "One appointment, one return — and often a client for years. A CPA whose page answers the zakat question before the client asks is the CPA the client books with.",
+    "related": [
+      {
+        "slug": "how-muslim-cpas-win-clients-before-tax-season",
+        "title": "How Muslim CPAs Win Clients Before Tax Season"
+      },
+      {
+        "slug": "how-muslim-financial-advisors-reach-halal-investors",
+        "title": "How Muslim Financial Advisors Reach Halal Investors"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A Muslim CPA firm fills its tax-season calendar before the IRS opens — not during the April rush — by being findable in January, answering the zakat question plainly, and letting the client book an appointment and upload documents in two minutes. The client tries two or three firms in a single week in January, and the firm that answers first with a clear appointment link wins the return — and often the client for years. That is the whole funnel, and it is what we build for Muslim CPAs, Enrolled Agents and small tax-prep firms: local search and Google Business Profile built around \"Muslim CPA near me\" and \"halal tax preparer [city]\", \"Tax Season 2027\" pages for individual returns, small-business returns, zakat-aware planning and bookkeeping plus IRS-notice help, a document-upload and appointment-booking funnel on the firm's own secure portal, and trust-building short videos — a CPA intro and a \"5 things before you file your return\" explainer, general education only, never personal tax advice and never a client's financial details.",
+          "This is different from the year-round funnel we run for the same firms — the Halal Tax & Bookkeeping Funnel, which covers bookkeeping, S-corp and LLC setup and the zakat-aware year-end review all year. This one is built around the season calendar itself: a peak-season retainer from January to April, Ramadan-adjusted hours right in the middle of the season, and an off-season bookkeeping retainer that keeps the relationship alive after 15 April. It is also different from the funnel we run for halal wealth advisors, where the client is an advisor and the product is investing: here the client is the CPA and the product is the return itself, repeated every single year, which is why the season is worth winning properly."
+        ]
+      },
+      {
+        "heading": "The January search: where the season is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a laptop. The W-2s have started arriving, Ramadan is a month away, and the small-business owner in Houston needs a CPA who understands both his return and his zakat — business zakah, halal retirement accounts, the questions a generic firm has never heard. He is not shopping on price. He is shopping on trust: will this CPA understand what my money has to do, will he answer when I ask about zakat and tax in the same sentence, will my documents go somewhere safe. He opens Google and searches, and in that moment there are only two outcomes: he finds a firm whose page answers his questions and lets him book an appointment in two minutes, or he finds nothing useful and asks in a WhatsApp group instead. The firm that wins is rarely the biggest or the cheapest. It is the one that was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free tax-season visibility audit, not with a sales call. We search your area the way the client searches, and we show you what they find: your firm, your pages, and the firms Google shows instead of you — including which firm in your city is taking the January appointments right now. Most small Muslim CPA firms we audit have the same three problems: no page anywhere that says they have filed for a Muslim family or business, a Google Business Profile with no services listed and no reviews answered, and no way for a stranger to book an appointment without phoning three times and waiting for a call back. The audit is free because the facts do the persuading — once you see what the client finds tonight, the decision makes itself. And the free demo season page we make for your firm shows you the standard before you pay for it: your real services, your real process, your real timings, your real appointment form.",
+          "The January search is also where the faith-aware angle matters most. A secular agency cannot write this copy, because it does not know what the client is actually checking: zakat-aware planning, business zakah, halal retirement accounts, Ramadan-adjusted hours, and an Urdu- or Arabic-speaking CPA who understands the question the first time. A page that says all of that plainly, in the firm's own approved wording, wins a client who has been burned before — a business owner who filed once already with a firm that had never heard of zakat and gave him advice he could not use. A page that says nothing about it loses him to the firm that does, even when your work is the better one."
+        ]
+      },
+      {
+        "bullets": [
+          "The proof — have you filed for a Muslim family or business before, and can we see it",
+          "The zakat question — zakat-aware planning, business zakah and halal retirement accounts, in plain language",
+          "The Ramadan question — hours and communication that respect the fast, in the middle of the season",
+          "The language question — an Urdu- or Arabic-speaking CPA who understands the question the first time",
+          "The upload question — a secure place to send documents, and a firm that never asks for them over WhatsApp"
+        ],
+        "heading": "What Muslim clients actually search for",
+        "paragraphs": [
+          "Clients do not search for \"CPA marketing\" in the abstract. They search for their own need: \"Muslim CPA near me\", \"halal tax preparer Houston\", \"zakat tax planning [city]\", \"Urdu speaking CPA near me\", \"Muslim accountant for small business [city]\". Every one of those searches is a client with a return already half-prepared in their mind — and every one of them is decided on the page that answers first.",
+          "A page that wins the appointment answers five things before the client has to ask. The proof, with the firm's own services and a CPA intro video a client can actually see. The zakat question, answered in plain language with the firm's own wording and nothing borrowed. The Ramadan question, with hours and communication that respect the fast, stated plainly on the page. The language question, with the firm's Urdu- or Arabic-speaking team named, not hidden. And the upload question — a secure portal on the firm's own site, so the client never has to send a W-2 over WhatsApp. A page that hides the process behind a form is a page the client closes — they have two other firms to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the CPA is with a client and cannot answer. That is why the funnel matters more than the advert: the page answers while you are filing, the appointment form collects the client and the return type while you sleep, and the reply lands the next morning with the client and the question already in front of you. The firm that is findable at 9pm takes the appointment that the firm that replies at noon has already lost."
+        ]
+      },
+      {
+        "heading": "The 2027 calendar: why December decides the season",
+        "paragraphs": [
+          "The calendar is the whole argument. Since 2022 the IRS has opened every filing season on the last Monday of January, between 23 and 29 January — the 2027 date has not been officially announced yet, so we say late January and never promise a day. W-2s are due to employees by 1 February 2027, and Tax Day is Thursday 15 April 2027. Firms sign their season clients between November and January, which means today, 10 December, is about six weeks before the e-file window opens — the exact moment firms are filling their January pipeline. A firm whose season pages, local pages and Google Business Profile are live in December takes the clients who are choosing now. A firm that starts in February takes the leftovers, because the clients have already booked an appointment somewhere else — and a client who signs in January is a client who comes back every year.",
+          "Ramadan makes this season different from every other. Ramadan 2027 begins around 8 February, right in the middle of tax season, which means the busiest weeks of the year land inside the fasting month. Clients need Ramadan-adjusted hours and communication, and firms need to say so plainly on the page — appointments before iftar, replies that respect the fast, a team that understands why a client cannot take a call at noon. Only a faith-aware funnel can say that credibly. A generic agency cannot write it, because it does not know what it means, and a firm whose page says nothing about Ramadan loses the client to the firm whose page does.",
+          "The money is moving the same way. The tax preparation market was about $34.9 billion in 2025 and is heading to about $49.73 billion by 2030, at about 7.7% a year (The Business Research Company), and the report names small and mid-size businesses as the driver of that growth. US CPA offices earned about $150.3 billion in 2024 across about 90,000 establishments (IBISWorld and SBA data) — the clients are out there in the thousands. And Muslim CPAs are already live and growing: DMP Accounting & Tax advertises tax services tailored to the Muslim community, Halal CPA Seattle serves all 50 states, the Muslim Accountants directory lists licensed and pre-screened firms across the US and Canada, and HalalWallet published a 2026 Halal Tax Strategy guide on zakat deductions, QBI, S-corps and halal retirement. The audience is already warm — only the funnel is missing."
+        ]
+      },
+      {
+        "heading": "One page per service: the change that wins the appointment",
+        "paragraphs": [
+          "A single generic \"tax services\" page answers nobody, because an individual return, a small-business return, zakat-aware planning and an IRS notice are different services with different clients, different worries and different documents. The funnel gives each service its own page: the individual returns page, the small-business returns page, the zakat-aware planning page, the bookkeeping and IRS-notice help page — each written in the language of the client using it, each carrying its own questions, its own explainer and its own appointment button.",
+          "Trust is built into every page the same way: the firm's own services in its own wording, real explainer videos from the firm's own CPA, and a process-check date so the client knows the numbers are current. No borrowed claims, no stock photos of an office the firm has never sat in, and no fees from last year. A client who is about to trust a stranger with their whole financial life reads the page the way they would read a contract — and a page that is honest about what it is gets the appointment. The zakat pages carry the firm's own approved wording and nothing borrowed, because a promise about zakat and tax is a promise the firm must be able to keep.",
+          "We prove it before you pay for it. The funnel starts with a free demo season page for your firm — your services, your process, your timings, your appointment form — so you can see what a client finds before you decide anything. If the page does not look like your firm, it does not go live. And the foot-in-door is deliberately small: the free tax-season visibility audit tells you exactly which firm nearby is taking the January appointments in your city and what Google shows clients instead of you — the facts, before any commitment. The appointment page does the long work after that: the client who books in January is the client who comes back for bookkeeping in July and for the return again next January."
+        ]
+      },
+      {
+        "heading": "The appointment that wins the return",
+        "paragraphs": [
+          "The appointment page collects the inquiry. The reply closes it. A client who messages three firms in one evening will book the appointment with the one that answers first with a clear answer — yes, Tuesday at 6, bring the W-2s and the 1099s, and here is the secure upload link — while the firm that replies two days later is replying to a client who has already sat down with another CPA. Speed is not rudeness; it is respect for a client who is deciding who to trust with their whole financial life.",
+          "So the funnel is built around the reply. The appointment funnel carries the client, the return type and the appointment time straight from the page, so the firm answers with facts instead of questions. Documents go only to the firm's own secure portal — never to us, never over WhatsApp, never over email. Follow-up is handled for you — the client who asked on Tuesday gets their answer and their appointment time without the CPA leaving the desk. And every month's report shows what came in and where it came from, so the firm can judge the funnel on its own calendar filling."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for a family's taxes carries a boundary that never moves. We do not give tax advice, prepare a return or represent anyone before the IRS — the filing, the advice and the representation stay entirely with the licensed CPA or Enrolled Agent, and only the firm's own approved wording ever appears on the pages. We make no refund promise and no tax-savings promise, because a funnel that sells a client a refund is not a funnel we will build, and a firm whose trust is its business cannot afford one. We never handle a client's financial documents — no W-2, no 1099, no bank statement ever passes through us. The booking funnel only collects a name, a contact and an appointment type, and the documents go only to the firm's own secure portal.",
+          "The same boundary covers advertising and money. Our angle is organic and local — local search, Google Business Profile, season pages, the appointment funnel and explainer videos — which is why this funnel fits our no-paid-ads rule exactly. The generic agencies sell paid ads to large firms at rates a small independent firm cannot afford and should not be sold. Every claim respects CPA advertising rules, and nobody is ever filmed without written consent — not a client, not a single person in an office. A funnel that films a client's financial life without permission is not a funnel we will build."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly retainer through the January to April peak season, then a $199 to $299 monthly bookkeeping retainer off-season. It starts with a free tax-season visibility audit — what a client finds when she searches for a CPA in your area today — and a free demo season page for your firm. We confirm your exact figure before you commit to anything, and the monthly report shows every appointment and where it came from, so you can judge the work on your own calendar.",
+          "The honest pitch is the arithmetic. An individual return runs about $200 to $500 and a small-business return about $800 to $2,500 in the US — estimates, because every firm's fees are different and no figure can be guaranteed — so two or three new business clients repay a whole year of retainer, and every client after that is repeat business on a funnel that already exists. Every client who books in January is repeat work on the same funnel: a bookkeeping client in July, a return again next January, a referral to a friend. What nobody can promise is the refund, the saving or the number of returns: the IRS sets the dates, the client's documents set the outcome, and no marketing funnel can promise either. But the firm that is findable in December, with a real appointment offer, real services and a fast reply, is the firm the client books with in January."
+        ]
+      }
+    ],
+    "service": "tax-season-client-funnel",
+    "slug": "how-muslim-cpas-fill-their-tax-season-calendar",
+    "title": "How Muslim CPAs Fill Their Tax-Season Calendar Before the IRS Opens"
   }
 ];
 

@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-cpas-fill-their-tax-season-calendar">
+            <img className="card-img" src="/images/blog/how-muslim-cpas-fill-their-tax-season-calendar.jpg" alt="A Muslim CPA in a hijab seen from behind explaining a plain tax document to a client couple seen from behind across a desk in a bright modern office, a laptop with a blurred screen and warm natural window light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-cpas-fill-their-tax-season-calendar">How Muslim CPAs Fill Their Tax-Season Calendar Before the IRS Opens</Link></h3>
+            <p>Tax season 2027 opens in late January — and Ramadan falls right in the middle of it. Here is the funnel that fills a CPA's calendar first.</p>
+            <p className="small"><Link href="/services/tax-season-client-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-families-find-a-custom-home-builder-they-trust">
             <img className="card-img" src="/images/blog/how-muslim-families-find-a-custom-home-builder-they-trust.jpg" alt="A Muslim family in modest dress seen from behind standing on a quiet suburban street looking up at a newly built two-storey custom home with a pitched roof and large windows in bright morning light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-families-find-a-custom-home-builder-they-trust">How Muslim Families Find a Custom Home Builder They Trust</Link></h3>
