@@ -7312,6 +7312,124 @@ export const ARTICLES: Article[] = [
     "service": "tax-season-client-funnel",
     "slug": "how-muslim-cpas-fill-their-tax-season-calendar",
     "title": "How Muslim CPAs Fill Their Tax-Season Calendar Before the IRS Opens"
+  }  ,
+  {
+    "excerpt": "Thousands of Muslim families want scholar-reviewed term life — and almost no agent is findable on Google. Here is the funnel that wins the consultation.",
+    "extraImages": [
+      {
+        "after": "One page per question: the change that wins the consultation",
+        "alt": "A blank wall calendar and an open desk planner with blank pages on a home office desk, a laptop showing a blurred family-protection checklist, a cup of tea and plain papers with no readable text",
+        "caption": "The consultation is booked in December and January — or it is booked with someone else. The year a family protects is the year the agent is findable.",
+        "src": "/images/blog/how-muslim-families-find-halal-life-protection-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are a marketing service, not an insurer or a scholar. We never sell a policy and we never issue a religious ruling — scholars differ on this question, and a fatwa is not ours to give. We only present your own Sharia board or scholar review, in your own wording, and bring qualified consultation bookings to you as a licensed agent.",
+        "q": "Do you sell life insurance or give a fatwa?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free protection visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does the Halal Life Protection Funnel cost?"
+      },
+      {
+        "a": "Scholars do differ — the AMJA position and other views are not the same — so we never take a side and never call anything halal ourselves. Your pages present only your own scholar review, in your own wording, and explain the product plainly: term only, protection only, no cash value and no riba-based investment.",
+        "q": "Is term life halal? Scholars disagree — how do you handle that?"
+      },
+      {
+        "a": "That funnel is for financial advisors, and the product is investing and retirement. This one is for life-insurance agents and brokers, and the product is family protection — term life. The client, the search, the pages and the consultation are all different, even though both serve Muslim families.",
+        "q": "How is this different from your Halal Wealth Funnel?"
+      },
+      {
+        "a": "Never. The booking funnel only collects a name, a contact and a consultation type. Health and financial details go only through your own secure process — we never see, store or handle them. If a family ever sends such details to us by mistake, we delete them and direct them to you the same day.",
+        "q": "Will you handle our clients' health or financial details?"
+      }
+    ],
+    "image": "/images/blog/how-muslim-families-find-halal-life-protection.jpg",
+    "imageAlt": "A Muslim family in modest dress seen from behind walking together in a bright modern city park in the morning, the father holding a small child's hand, soft golden light",
+    "imageCaption": "Protection is decided long before the policy: the family who finds an agent they trust books the consultation — the family who finds nothing asks in a WhatsApp group instead.",
+    "related": [
+      {
+        "slug": "how-muslim-financial-advisors-reach-halal-investors",
+        "title": "How Muslim Financial Advisors Reach Halal Investors"
+      },
+      {
+        "slug": "how-estate-attorneys-reach-muslim-families",
+        "title": "How Estate Attorneys Reach Muslim Families"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A Muslim life-insurance agent wins a family's policy before the family ever meets him — by being findable in the evening search, answering the Sharia-review question plainly, and letting the family book a free consultation in two minutes. The family tries two or three agents in a single week, and the agent who answers first with a clear consultation time wins the policy — and often the family's protection for years. That is the whole funnel, and it is what we build for Muslim life-insurance agents and independent brokers: local search and Google Business Profile built around \"halal life insurance near me\" and \"Sharia-compliant term life [city]\", faith-aware landing pages that tell the agent's own scholar-reviewed story, a free Family Protection Check lead magnet, a free-consultation booking funnel, and trust-building short videos — an agent intro and a \"how term life is scholar-reviewed\" explainer, the agent's own review in the agent's own wording, never a fatwa and never a claim we cannot support.",
+          "This is different from the funnel we run for halal wealth advisors, where the client is an advisor and the product is investing and retirement: here the client is the agent and the product is family protection — term life, repeated for every new family, every new child, every new home. It is also different from the funnel we run for Islamic wills attorneys, where the product is the will and the trust: here the product is the policy, and the client is a licensed agent or broker, not an attorney. The search, the pages and the consultation are all different — only the standard is the same: real work, plain pricing, and no fake promises."
+        ]
+      },
+      {
+        "heading": "The evening search: where the policy is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, usually with a cup of tea and a laptop. The second child has just been born, the mortgage has just been signed, and the young father in Dearborn needs to know one thing before anything else: is there a way to protect his children that his deen allows? He is not shopping on price. He is shopping on trust: will this agent understand what protection means to a Muslim family, will he answer the Sharia question honestly, will he explain the product in plain words instead of hiding behind jargon. He opens Google and searches, and in that moment there are only two outcomes: he finds an agent whose page answers his questions and lets him book a free consultation in two minutes, or he finds nothing useful and asks in a WhatsApp group instead. The agent who wins is rarely the biggest or the cheapest. It is the one that was findable, clear, and quick to reply. That is the whole funnel, and it is why we build it the way we do.",
+          "This is also why the funnel starts with a free protection visibility audit, not with a sales call. We search your area the way the family searches, and we show you what they find: your practice, your pages, and the agents Google shows instead of you — including which agent in your city is taking the consultations right now. Most small Muslim agents we audit have the same three problems: no page anywhere that says they sell scholar-reviewed term life, a Google Business Profile with no services listed and no reviews answered, and no way for a stranger to book a consultation without phoning three times and waiting for a call back. The audit is free because the facts do the persuading — once you see what the family finds tonight, the decision makes itself. And the free demo faith-aware page we make for your practice shows you the standard before you pay for it: your real services, your real process, your real timings, your real consultation form.",
+          "The evening search is also where the faith-aware angle matters most. A secular agency cannot write this copy, because it does not know what the family is actually checking: is this term life only, with no cash value and no riba-based investment, has a scholar reviewed it, and will the agent say so plainly instead of hiding behind fine print. A page that says all of that in the agent's own approved wording wins a family who has been putting this decision off for a year — a father who has already asked once in a masjid group and got three different answers. A page that says nothing about it loses him to the agent that does, even when your advice is the better one. And the page must never overclaim: scholars differ on this question, the AMJA position and other views are not the same, and no marketing page can settle a fiqh question — it can only present the agent's own scholar review, honestly, and let the family decide."
+        ]
+      },
+      {
+        "bullets": [
+          "The proof — have you protected a Muslim family before, and can we see how you work",
+          "The Sharia question — has a scholar reviewed this term life, and whose review is it",
+          "The term-only question — protection only, no cash value, no riba-based investment",
+          "The language question — an Urdu- or Arabic-speaking agent who understands the question the first time",
+          "The consultation question — a free consultation, booked in two minutes, with a clear time"
+        ],
+        "heading": "What Muslim families actually search for",
+        "paragraphs": [
+          "Families do not search for \"insurance marketing\" in the abstract. They search for their own need: \"halal life insurance near me\", \"Sharia-compliant term life Houston\", \"Muslim life insurance agent Dearborn\", \"term life halal [city]\", \"family protection Muslim [city]\". Every one of those searches is a family with a child already in their arms and a mortgage already signed — and every one of them is decided on the page that answers first.",
+          "A page that wins the consultation answers five things before the family has to ask. The proof, with the agent's own services and an intro video a family can actually see. The Sharia question, answered plainly with the agent's own scholar review and nothing borrowed. The term-only question, explained in plain words — protection only, no cash value, no riba-based investment — so the family knows exactly what the policy is and is not. The language question, with the agent's Urdu- or Arabic-speaking team named, not hidden. And the consultation question — a free consultation, booked in two minutes, with a clear time and a clear next step. A page that hides the process behind a form is a page the family closes — they have two other agents to ask.",
+          "Almost all of this searching happens on a phone, in the evening, after work — the same hour the agent is with a client and cannot answer. That is why the funnel matters more than the advert: the page answers while you are advising, the consultation form collects the family and the question while you sleep, and the reply lands the next morning with the family and the question already in front of you. The agent who is findable at 9pm takes the consultation that the agent who replies at noon has already lost."
+        ]
+      },
+      {
+        "heading": "The supply gap: why December decides 2027",
+        "paragraphs": [
+          "The demand is rising worldwide. The takaful market is heading from $36.5 billion in 2025 to $63.62 billion by 2030, at 11.7% a year (The Business Research Company), and Research and Markets calls family takaful the fastest-growing segment, at 18.6% a year. The demand for Sharia-compliant family protection is not a forecast — it is already searching, already asking in masjid groups, already deciding which agent to trust with the most serious question a young family faces.",
+          "In the United States, the demand is ahead of the supply. HalalWallet's October 2026 market audit found no state-licensed takaful life insurer in the country yet — only one Muslim-owned brokerage, Ikhlas Insurance Group of Westchester, Illinois, with about 77 licensed brokers across all 50 states, selling scholar-reviewed term life, and Sakinah in Dallas still on a \"launching soon\" interest list. That is the whole visible supply for thousands of Muslim families: a handful of agents, and new entrants still arriving. The families are already there, searching tonight, in Houston, Dearborn, Chicago, New York and New Jersey, Dallas, Atlanta, Seattle, London and Toronto — and the agent they find first is the agent they book with.",
+          "The money is moving the same way. The life-insurance broker services market is heading from $60.52 billion in 2025 to $93.1 billion by 2034, at 4.9% a year, and first-year commissions typically run 20 to 50% of the premium, with renewals at 2 to 8% — the agent's economics are strong, and a single term-life policy typically pays a first-year commission of $200 to $500 in the US, an estimate, because every premium and commission rate is different. The US life insurance market is about $3.8 trillion in 2026, growing at 6.4% a year (Morgan Reed Insights), and term life is the largest segment, at 46.4% — the very product most suited to a Sharia review. The calendar makes December the month that decides it: families plan protection when a child is born, a home is bought and a new year begins, and the agent whose consultation page, local pages and Google Business Profile are live in December takes the families who are choosing now. An agent who starts in March takes the leftovers, because the families have already booked a consultation somewhere else."
+        ]
+      },
+      {
+        "heading": "One page per question: the change that wins the consultation",
+        "paragraphs": [
+          "A single generic \"insurance services\" page answers nobody, because term life and the Sharia review, term-only versus cash-value, the Family Protection Check and the free consultation are different questions with different families, different worries and different answers. The funnel gives each question its own page: the Sharia-review page, the term-only page, the Family Protection Check page, the consultation page — each written in the language of the family asking it, each carrying its own explainer and its own booking button.",
+          "Trust is built into every page the same way: the agent's own services in the agent's own wording, real explainer videos from the agent, and a process-check date so the family knows the numbers are current. No borrowed claims, no stock photos of an office the agent has never sat in, and no premiums from last year. A family who is about to trust a stranger with their children's protection reads the page the way they would read a contract — and a page that is honest about what it is gets the consultation. The Sharia pages carry the agent's own scholar review and nothing borrowed, because a promise about a family's protection is a promise the agent must be able to keep — and a page that calls a policy \"takaful\" in the US, where no takaful life insurer exists yet, is a page we will never build.",
+          "We prove it before you pay for it. The funnel starts with a free demo faith-aware page for your practice — your services, your process, your timings, your consultation form — so you can see what a family finds before you decide anything. If the page does not look like your practice, it does not go live. And the foot-in-door is deliberately small: the free protection visibility audit tells you exactly which agent nearby is taking the consultations in your city and what Google shows families instead of you — the facts, before any commitment. The Family Protection Check does the long work after that: the coverage-gap estimate and term-length guide keep the conversation alive until the family is ready, so that when they are ready, the agent they call is you."
+        ]
+      },
+      {
+        "heading": "The consultation that wins the policy",
+        "paragraphs": [
+          "The consultation page collects the inquiry. The reply closes it. A family who messages three agents in one evening will book the free consultation with the one that answers first with a clear answer — yes, Thursday at 6, bring your questions, and here is what we will cover — while the agent who replies two days later is replying to a family who has already sat down with another agent. Speed is not rudeness; it is respect for a family who is deciding who to trust with their children's protection.",
+          "So the funnel is built around the reply. The consultation funnel carries the family and the question straight from the page, so the agent answers with facts instead of questions. Follow-up is handled for you — the family who asked on Tuesday gets their answer and their consultation time without the agent leaving the desk. And every month's report shows what came in and where it came from, so the agent can judge the funnel on his own pipeline growing."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for a family's protection carries a boundary that never moves. We do not sell insurance, give a fatwa, or recommend a policy — the advice, the policy and the sale stay entirely with the licensed agent, and only the agent's own approved wording ever appears on the pages. We make no premium promise and no approval promise, because a funnel that sells a family a premium is not a funnel we will build, and an agent whose trust is his business cannot afford one. We never handle a family's health or financial details — no medical history, no income figure, no bank statement ever passes through us. The booking funnel only collects a name, a contact and a consultation type, and the details go only through the agent's own secure process. And we never call a policy \"takaful\" in the United States, where no state-licensed takaful life insurer exists yet — only the agent's own scholar-reviewed term life, in the agent's own wording.",
+          "The same boundary covers advertising and money. Our angle is organic and local — local search, Google Business Profile, faith-aware pages, the Family Protection Check and explainer videos — which is why this funnel fits our no-paid-ads rule exactly. The generic agencies sell expensive leads at $25 to $100 or more each to agents who cannot afford them and should not be sold them. Every claim respects insurance advertising rules, and nobody is ever filmed without written consent — not a client, not a family, not a single person in an office. A funnel that films a family's protection decision without permission is not a funnel we will build."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. It starts with a free protection visibility audit — what a family finds when she searches for halal life protection in your area today — and a free demo faith-aware page for your practice. We confirm your exact figure before you commit to anything, and the monthly report shows every consultation and where it came from, so you can judge the work on your own pipeline.",
+          "The honest pitch is the arithmetic. A single term-life policy typically pays a first-year commission of $200 to $500 in the US — an estimate, because every premium and commission rate is different — so two or three new policies repay a whole year of retainer, and every policy after that is repeat business on a funnel that already exists. Every family who books a consultation is repeat work on the same funnel: a review next year, a referral to a friend, a new policy when the next child is born. What nobody can promise is the approval, the premium or the number of policies: the underwriter sets the premium, the family's health sets the outcome, and no marketing funnel can promise either. But the agent who is findable in December, with a real consultation offer, real services and a fast reply, is the agent the family books with in January."
+        ]
+      }
+    ],
+    "service": "halal-life-protection-funnel",
+    "slug": "how-muslim-families-find-halal-life-protection",
+    "title": "How Muslim Families Find Halal Life Protection They Trust"
   }
 ];
 

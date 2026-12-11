@@ -5182,6 +5182,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you tax-season client funnel for Muslim CPAs, Enrolled Agents and small tax-prep firms — local SEO and Google Business Profile, \"Tax Season 2027\" landing pages, a document-upload and appointment-booking funnel, and trust-building short videos that fill your calendar before the IRS opens.",
     "slug": "tax-season-client-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Muslim life-insurance agents and independent brokers in the US, UK and Canada — in Houston, Dearborn, New York and New Jersey, Chicago, Dallas, Atlanta, Seattle, London and Toronto",
+      "Agents whose clients still come from referrals and masjid word of mouth, while the families they need are searching Google tonight for halal protection for their children",
+      "Brokers who sell scholar-reviewed term life — protection only, no cash value, no riba-based investment — and need pages that tell that story in the agent's own scholar-reviewed wording",
+      "Small brokerages and solo agents who need a steady flow of qualified consultation bookings, not expensive leads sold by the dozen at $25 to $100 each"
+    ],
+    "deliverables": [
+      "Local search and Google Business Profile work — \"halal life insurance near me\", \"Sharia-compliant term life [city]\" and \"Muslim life insurance agent [city]\" — so the search finds your practice first",
+      "Faith-aware landing pages — one per question: term life and the Sharia review, term-only versus cash-value, the Family Protection Check, and the free consultation, each with its own booking button",
+      "A free \"Family Protection Check\" lead magnet — a coverage-gap estimate and a term-length guide, built with your approved wording, that turns a searcher into a consultation",
+      "A free-consultation booking funnel — the family books in two minutes, and the agent who answers first wins the policy, because families try two or three agents in a single week",
+      "Trust-building short videos — an agent intro and a \"how term life is scholar-reviewed\" explainer, your own scholar review in your own wording, never a fatwa and never a claim we cannot support",
+      "A free protection visibility audit first: what a Muslim family finds when she searches for halal life protection in your area today, plus a free demo faith-aware page for your practice, and a short monthly report of consultations booked and where they came from"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk at home in the evening showing a blurred life-insurance search page, a blank open notebook with a pen, a cup of tea and a small stack of plain envelopes beside it",
+        "caption": "One search, one decision. The family who tries two or three agents in a single week books the free consultation with the one that answers first with a clear time and a plain explanation.",
+        "src": "/images/services/halal-life-protection-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are a marketing service, not an insurer or a scholar. We never sell a policy and we never issue a religious ruling — scholars differ on this question, and a fatwa is not ours to give. We only present your own Sharia board or scholar review, in your own wording, and bring qualified consultation bookings to you as a licensed agent.",
+        "q": "Do you sell life insurance or give a fatwa?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $399 to $699 monthly retainer. We start with a free protection visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit.",
+        "q": "How much does the Halal Life Protection Funnel cost?"
+      },
+      {
+        "a": "Scholars do differ — the AMJA position and other views are not the same — so we never take a side and never call anything halal ourselves. Your pages present only your own scholar review, in your own wording, and explain the product plainly: term only, protection only, no cash value and no riba-based investment.",
+        "q": "Is term life halal? Scholars disagree — how do you handle that?"
+      },
+      {
+        "a": "That funnel is for financial advisors, and the product is investing and retirement. This one is for life-insurance agents and brokers, and the product is family protection — term life. The client, the search, the pages and the consultation are all different, even though both serve Muslim families.",
+        "q": "How is this different from your Halal Wealth Funnel?"
+      },
+      {
+        "a": "Never. The booking funnel only collects a name, a contact and a consultation type. Health and financial details go only through your own secure process — we never see, store or handle them. If a family ever sends such details to us by mistake, we delete them and direct them to you the same day.",
+        "q": "Will you handle our clients' health or financial details?"
+      }
+    ],
+    "image": "/images/services/halal-life-protection-funnel-hero.jpg",
+    "imageAlt": "A Muslim life-insurance agent in a hijab seen from behind at a tidy desk in a bright modern office, explaining a plain protection-plan document to a young Muslim family couple seen from behind, a laptop with a blurred screen, a small potted plant and warm natural window light",
+    "imageCaption": "The policy is decided in a search, not at the kitchen table: the agent whose page answers the Sharia-review question, shows the consultation link and replies first is the agent the family books with.",
+    "isNew": true,
+    "name": "Halal Life Protection Funnel",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $399–$699 monthly retainer. Start with the free protection visibility audit and decide with the facts in front of you.",
+    "problem": [
+      "A young father in Dearborn has just had his second child and just signed a mortgage. On a Sunday evening he searches \"halal life insurance near me\" and \"Sharia-compliant term life Dearborn\" and tries two or three agents in a single week, the way families always do when the question is their children's protection. One replies the same evening with a clear consultation time and a plain explanation of how the term life he sells is scholar-reviewed — protection only, no cash value, no riba-based investment. The policy goes to the agent who answered first — not the best agent in the city, because the best agent never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. A single term-life policy pays the agent a first-year commission typically of $200 to $500 in the US — an estimate, because every premium and commission rate is different — so two or three new policies repay a whole year of retainer, and every policy after that is repeat business on a funnel that already exists. And the demand repeats every year: new families, new children, new homes, new mortgages. The agent who waits until the referrals dry up before looking for the next family has already lost months, because the family searching tonight books with the agent they can find tonight."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — \"halal life insurance near me\", \"Sharia-compliant term life [city]\", \"Muslim life insurance agent [city]\" — and report what she finds: your practice, your pages, and the agents Google shows instead of you, including which agent in your city is taking the consultations right now.",
+        "title": "Free protection visibility audit"
+      },
+      {
+        "text": "The faith-aware pages, the local search pages and Google Business Profile work, the Family Protection Check lead magnet and the free-consultation booking flow, and the first explainer videos, built with your approved wording, your real services, your real process and your real timings. We never sell insurance, never give a fatwa, and never touch a family's health or financial details. Every claim is your own scholar review, in your own wording.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Consultation bookings arrive organised, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own pipeline growing — and every family you protect becomes the next referral, the next review and the next video.",
+        "title": "Consultations reach you, you advise"
+      }
+    ],
+    "proof": "The demand is the proof. The takaful market is heading from $36.5 billion in 2025 to $63.62 billion by 2030, at 11.7% a year (The Business Research Company), and Research and Markets calls family takaful the fastest-growing segment, at 18.6% a year — the demand for Sharia-compliant family protection is rising worldwide. In the US, demand is ahead of supply: HalalWallet's October 2026 market audit found no state-licensed takaful life insurer in the country yet — only one Muslim-owned brokerage, Ikhlas Insurance Group of Westchester, Illinois, with about 77 licensed brokers across all 50 states, selling scholar-reviewed term life, and Sakinah in Dallas still on a \"launching soon\" interest list — so thousands of Muslim families have only a handful of agents to find. The life-insurance broker services market is heading from $60.52 billion in 2025 to $93.1 billion by 2034, at 4.9% a year, and first-year commissions typically run 20 to 50% of the premium, with renewals at 2 to 8% — the agent's economics are strong. The US life insurance market is about $3.8 trillion in 2026, growing at 6.4% a year (Morgan Reed Insights), and term life is the largest segment, at 46.4% — the very product most suited to a Sharia review. Generic insurance-marketing agencies sell expensive leads at $25 to $100 or more each, with English-generic copy that cannot write \"halal\", \"Sharia-reviewed\" or \"term only, no cash value\" credibly. We never call a policy \"takaful\" in the US, because no takaful life insurer exists there yet — only the agent's own scholar-reviewed term life, in the agent's own wording. We start with a free protection visibility audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "halal-wealth-funnel",
+      "islamic-will-estate-funnel"
+    ],
+    "short": "Done-for-you client funnel for Muslim life-insurance agents and independent brokers — local SEO and Google Business Profile, faith-aware landing pages, a free Family Protection Check lead magnet, a free-consultation booking funnel, and trust-building short videos that turn a family's evening search into a booked consultation.",
+    "slug": "halal-life-protection-funnel"
   }
 ];
 

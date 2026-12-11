@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-families-find-halal-life-protection">
+            <img className="card-img" src="/images/blog/how-muslim-families-find-halal-life-protection.jpg" alt="A Muslim family in modest dress seen from behind walking together in a bright modern city park in the morning, the father holding a small child's hand, soft golden light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-families-find-halal-life-protection">How Muslim Families Find Halal Life Protection They Trust</Link></h3>
+            <p>Thousands of Muslim families want scholar-reviewed term life — and almost no agent is findable on Google. Here is the funnel that wins the consultation.</p>
+            <p className="small"><Link href="/services/halal-life-protection-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-cpas-fill-their-tax-season-calendar">
             <img className="card-img" src="/images/blog/how-muslim-cpas-fill-their-tax-season-calendar.jpg" alt="A Muslim CPA in a hijab seen from behind explaining a plain tax document to a client couple seen from behind across a desk in a bright modern office, a laptop with a blurred screen and warm natural window light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-cpas-fill-their-tax-season-calendar">How Muslim CPAs Fill Their Tax-Season Calendar Before the IRS Opens</Link></h3>
