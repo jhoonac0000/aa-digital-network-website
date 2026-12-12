@@ -7430,6 +7430,124 @@ export const ARTICLES: Article[] = [
     "service": "halal-life-protection-funnel",
     "slug": "how-muslim-families-find-halal-life-protection",
     "title": "How Muslim Families Find Halal Life Protection They Trust"
+  }  ,
+  {
+    "excerpt": "Nikah contracts, mahr, custody, mediation — families search in private and book the attorney they can find. Here is the funnel that wins that consultation.",
+    "extraImages": [
+      {
+        "after": "One page per question: the change that wins the consultation",
+        "alt": "A blank pinned sheet and an open planner with blank pages on a home office desk, a laptop showing a blurred generic checklist, plain papers and a cup of tea in morning light",
+        "caption": "The consultation is booked in December and January — or it is booked with someone else. The quarter a family needs help is the quarter the attorney must be findable.",
+        "src": "/images/blog/how-muslim-families-find-a-family-lawyer-they-trust-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are a marketing service, not a law firm or a scholar. We never advise a family, never issue a religious ruling, and never comment on a case. We only present your own practice, in your own approved wording, and bring qualified, confidential consultation bookings to you as a licensed attorney.",
+        "q": "Do you give legal advice or a fatwa?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly retainer. We start with a free family-law visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit to anything.",
+        "q": "How much does the Dignified Family-Law Consultation Funnel cost?"
+      },
+      {
+        "a": "Never. The booking funnel only collects a name, a contact and a consultation type — no case details, no documents, no family history. Anything sensitive goes only through your own confidential process. If a family ever sends case details to us by mistake, we delete them and direct them to you.",
+        "q": "Will you handle our clients' case details?"
+      },
+      {
+        "a": "No. The framing is mediation-first and rights-protection: nikah contracts written properly, mahr understood clearly, custody handled with dignity, and mediation or tahkim before anything else. Separation is presented only as a last resort, never encouraged, and the tone stays calm, private and respectful throughout every page we build.",
+        "q": "Is this funnel about encouraging divorce?"
+      },
+      {
+        "a": "Our immigration funnel serves immigration lawyers, and our wills funnel serves estate attorneys. This one serves family-law attorneys: nikah contract, mahr, custody and mediation consultations. The client, the search, the pages and the consultation are all different, even though the same standard of dignity applies throughout.",
+        "q": "How is this different from your other attorney funnels?"
+      }
+    ],
+    "image": "/images/blog/how-muslim-families-find-a-family-lawyer-they-trust.jpg",
+    "imageAlt": "A Muslim couple in modest dress seen from behind walking together holding hands toward the bright entrance of a modern office building in soft morning light",
+    "imageCaption": "Trust is decided long before the consultation: the family who finds a dignified, mediation-first attorney books privately — the family who finds nothing asks in a closed group instead.",
+    "related": [
+      {
+        "slug": "how-immigration-lawyers-reach-clients-in-their-own-language",
+        "title": "How Immigration Lawyers Reach Clients in Their Own Language"
+      },
+      {
+        "slug": "how-estate-attorneys-reach-muslim-families",
+        "title": "How Estate Attorneys Reach Muslim Families"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A Muslim family-law attorney wins a family's consultation before the family ever meets her — by being findable in the private evening search, explaining the civil and religious process with dignity, and letting the family book a confidential consultation in two minutes. The family is not shopping on price; they are deciding who to trust with the most private matter of their lives, and the attorney who answers first with a clear, calm, mediation-first page wins that trust. That is the whole funnel, and it is what we build for solo and boutique Muslim family-law attorneys: local search and Google Business Profile built around \"Muslim family lawyer near me\" and \"nikah contract lawyer [city]\", faith-aware landing pages on the nikah contract, mahr, custody and mediation, a privacy-first consultation-booking funnel, and dignified educational short videos in the attorney's own voice — never a fatwa, never a client story, and never a claim we cannot support.",
+          "This is different from the funnel we run for immigration lawyers, where the client is the immigration attorney and the product is a visa or status case: here the client is the family-law attorney and the product is a confidential consultation about marriage, rights and children. It is also different from the funnel we run for Islamic wills attorneys, where the product is the will and the trust: here the product is the living family's legal protection — the nikah contract written properly, the mahr recorded clearly, custody handled with dignity, and mediation tried first. The search, the pages and the consultation are all different — only the standard is the same: real work, plain pricing, and no fake promises."
+        ]
+      },
+      {
+        "heading": "The private search: where the consultation is won",
+        "paragraphs": [
+          "The decision is made at home, in the evening, in complete privacy. A young couple in Houston is preparing their nikah, and the bride's father asks who should write the contract and how the mahr should be recorded so it protects her properly. Or a mother in Chicago, after months of difficulty, quietly searches for someone who understands both the civil court and her deen — someone who will talk about mediation and her children's religious upbringing before anything else. Neither family will ask in a public group. Both will open Google, and in that moment there are only two outcomes: they find an attorney whose page answers their questions with dignity and lets them book a confidential consultation in two minutes, or they find nothing useful and delay — sometimes for months — while the problem grows. The attorney who wins is rarely the biggest firm in the city. It is the one that was findable, clear, and quick to reply.",
+          "This is also why the funnel starts with a free family-law visibility audit, not with a sales call. We search your area the way the family searches, and we show you what they find: your practice, your pages, and the attorneys Google shows instead of you — including which practice in your city is taking the consultations right now. Most small Muslim family-law practices we audit have the same three problems: no page anywhere that says they handle nikah contracts, mahr or mediation, a Google Business Profile with no services listed and no reviews answered, and no way for a stranger to book a confidential consultation without phoning an office and explaining a private matter to a receptionist. The audit is free because the facts do the persuading — once you see what the family finds tonight, the decision makes itself. And the free demo faith-aware page we make for your practice shows you the standard before you pay for it: your real services, your real process, your real timings, your real consultation form.",
+          "The private search is also where the faith-aware angle matters most. A generic legal-marketing agency cannot write this copy, because it does not know what the family is actually checking: will this attorney understand what the mahr is and why it must be written clearly, will she explain the difference between the civil process and the religious one without confusion, will she put mediation and reconciliation first instead of rushing to separation, and will my family's matter stay completely private. A page that says all of that in the attorney's own approved wording wins a family who has been putting this decision off for a year. A page that says nothing about it loses them to the attorney that does, even when your advice is the better one. And the page must never overclaim: no marketing page can promise a custody outcome or settle a religious question — it can only present the attorney's own practice, honestly, and let the family decide."
+        ]
+      },
+      {
+        "bullets": [
+          "The proof — have you helped a Muslim family before, and can we see how you work",
+          "The nikah question — a contract and mahr written clearly, and what a court can enforce",
+          "The process question — civil and religious steps explained side by side, without confusion",
+          "The mediation question — reconciliation and tahkim first, separation only as a last resort",
+          "The privacy question — a confidential consultation, booked in two minutes, no details shared"
+        ],
+        "heading": "What Muslim families actually search for",
+        "paragraphs": [
+          "Families do not search for \"family law marketing\" in the abstract. They search for their own need: \"Muslim family lawyer near me\", \"nikah contract lawyer Houston\", \"Islamic divorce lawyer Chicago\", \"mahr lawyer [city]\", \"Muslim custody lawyer [city]\". Every one of those searches is a family at a turning point — a marriage beginning, a marriage in difficulty, a child whose future is being decided — and every one of them is decided on the page that answers first.",
+          "A page that wins the consultation answers five things before the family has to ask. The proof, with the attorney's own services and an intro video a family can actually see. The nikah question, answered plainly — what the contract should record, how the mahr protects the bride, and what enforceability means in a civil court. The process question, explained in plain words — the civil steps and the religious steps side by side, so nobody is left believing one has replaced the other. The mediation question, with reconciliation and tahkim presented first and separation only as a last resort. And the privacy question — a confidential consultation, booked in two minutes, collecting only a name, a contact and a consultation type. A page that hides the process behind a long intake form is a page the family closes — this matter is too private for that.",
+          "Almost all of this searching happens on a phone, in the evening, after the children are asleep — the same hour the attorney is with a client and cannot answer. That is why the funnel matters more than the advert: the page answers while you are advising, the booking form collects the family and the consultation type while you sleep, and the reply lands the next morning with everything already in front of you. The attorney who is findable at 9pm takes the consultation that the attorney who replies at noon has already lost."
+        ]
+      },
+      {
+        "heading": "The busy quarter: why December decides the year",
+        "paragraphs": [
+          "Family law has a calendar, and it is not subtle. January to March is the busiest quarter of the year: England and Wales recorded 28,632 divorce applications in January–March 2026, about 20% more than the 23,901 of October–December 2025 (Ministry of Justice quarterly figures), and Google searches for \"divorce\" rose about 20% in the four weeks to 2 January 2026 (Weightmans). The honest nuance matters: there is no single \"Divorce Day\" spike — the whole first quarter is busy, which is exactly why December is the month to be ready. The attorney whose consultation page, local pages and Google Business Profile are live in December takes the families who are choosing now. An attorney who starts in March takes the leftovers, because the families have already booked a consultation somewhere else.",
+          "The Muslim-specific need underneath that calendar is real, and it is growing. The UK alone has about 85 Sharia councils and roughly 100,000 civil-unregistered Islamic marriages (The Times, December 2024) — thousands of families who may believe a religious ceremony alone protects them in law, and who need an attorney who can explain both processes honestly and without alarm. In North America the data is patchier, because governments do not track religion, but community organisations consistently report rising demand for exactly this guidance. We never put an invented number on Muslim divorce — the honest position is that the need is visible in every diaspora city, from Houston and Dearborn to Chicago, New York and New Jersey, Dallas, London, Birmingham and Toronto, and the attorneys who serve it are almost impossible to find online.",
+          "The money is moving the same way. Average legal fees in a divorce run about $11,300 per spouse, with a median around $7,000 (Martindale-Nolo), while generic law-firm marketing retainers run $1,500 to $10,000 a month. One retained case can repay a whole year of our retainer several times over — and the work repeats: every year brings new nikahs that need contracts written properly, new families who need mediation before difficulty hardens, and new parents who need custody handled with dignity. Islamic family-law practices already exist, for example in Oregon and Illinois, but their marketing is generic or weak, and no specialist agency is bringing these attorneys their clients. That empty field is the opportunity — for the attorney who becomes findable first in their city."
+        ]
+      },
+      {
+        "heading": "One page per question: the change that wins the consultation",
+        "paragraphs": [
+          "A single generic \"family law services\" page answers nobody, because a nikah contract, a mahr question, a custody matter and a mediation are different questions with different families, different worries and different answers. The funnel gives each question its own page: the nikah contract and mahr page, the custody and religious-upbringing page, the mediation-first page, the civil-plus-religious process page — each written in the language of the family asking it, each carrying its own explainer and its own booking button.",
+          "Trust is built into every page the same way: the attorney's own services in the attorney's own wording, real educational videos from the attorney, and a process explained plainly enough that a frightened parent can follow it at midnight. No borrowed claims, no stock photos of a courtroom the attorney has never stood in, and no outcome promises. A family who is about to trust a stranger with their marriage and their children reads the page the way they would read a contract — and a page that is honest about what it is gets the consultation. The religious wording carries only what the attorney approves, because a promise about a family's rights is a promise the attorney must be able to keep.",
+          "We prove it before you pay for it. The funnel starts with a free demo faith-aware page for your practice — your services, your process, your timings, your consultation form — so you can see what a family finds before you decide anything. If the page does not look like your practice, it does not go live. And the foot-in-door is deliberately small: the free family-law visibility audit tells you exactly which practice nearby is taking the consultations in your city and what Google shows families instead of you — the facts, before any commitment. The educational videos do the long work after that: \"why the mahr should be written clearly before the nikah\" and \"civil divorce and religious divorce: the difference\" keep your name in front of families until they are ready, so that when they are ready, the attorney they call is you."
+        ]
+      },
+      {
+        "heading": "The consultation that wins the case",
+        "paragraphs": [
+          "The consultation page collects the inquiry. The reply closes it. A family who messages two attorneys in one evening will book the confidential consultation with the one that answers first with a clear, calm answer — yes, Thursday at 6, bring your questions, and here is what we will cover — while the attorney who replies two days later is replying to a family who has already sat down with someone else. Speed is not pressure; it is respect for a family who is deciding who to trust with the most private matter of their lives.",
+          "So the funnel is built around the reply. The booking funnel carries the family and the consultation type straight from the page, so the attorney answers with facts instead of questions. Follow-up is handled for you — the family who asked on Tuesday gets their answer and their consultation time without the attorney leaving the desk. And every month's report shows what came in and where it came from, so the attorney can judge the funnel on her own pipeline growing."
+        ]
+      },
+      {
+        "heading": "What the funnel must never do",
+        "paragraphs": [
+          "A funnel for a family's most private matter carries a boundary that never moves. We do not give legal advice, give a fatwa, or comment on any case — the advice and the representation stay entirely with the licensed attorney, and only the attorney's own approved wording ever appears on the pages. We never encourage divorce: the framing is mediation-first and rights-protection, with separation presented only as a last resort, in calm and respectful language. We make no outcome promise — no custody result, no settlement figure, no timeline — because a funnel that sells a family an outcome is not a funnel we will build. And we never handle case details: the booking form collects only a name, a contact and a consultation type, and anything sensitive goes only through the attorney's own confidential process.",
+          "The same boundary covers stories, advertising and money. No client story is ever used — not anonymised, not composited, not ever — because in a close-knit community, \"anonymous\" is rarely anonymous. Nobody is filmed without written consent, and educational videos feature the attorney's own voice or text, never a client. Our angle is organic and local — local search, Google Business Profile, faith-aware pages and educational videos — which is why this funnel fits our no-paid-ads rule exactly. Every claim respects legal advertising rules in the attorney's jurisdiction, and the tone stays dignified throughout: this is the most private matter a family will ever search for, and the marketing must honour that."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly retainer. It starts with a free family-law visibility audit — what a family finds when she searches for a Muslim family lawyer in your area today — and a free demo faith-aware page for your practice. We confirm your exact figure before you commit to anything, and the monthly report shows every consultation and where it came from, so you can judge the work on your own pipeline.",
+          "The honest pitch is the arithmetic. Average legal fees in a divorce run about $11,300 per spouse, with a median around $7,000 (Martindale-Nolo), so one retained case can repay a whole year of retainer several times over — and every nikah contract, mediation and custody matter after that is repeat work on a funnel that already exists. Every family you help with dignity becomes the next referral, in a community where trust travels by word of mouth faster than any advert. What nobody can promise is the outcome of a case, the number of consultations, or a religious ruling: the court decides, the family decides, and scholars decide religious questions. But the attorney who is findable in December, with a dignified mediation-first offer, real services and a fast, private reply, is the attorney the family books with in January."
+        ]
+      }
+    ],
+    "service": "dignified-family-law-consultation-funnel",
+    "slug": "how-muslim-families-find-a-family-lawyer-they-trust",
+    "title": "How Muslim Families Find a Family Lawyer They Trust"
   }
 ];
 

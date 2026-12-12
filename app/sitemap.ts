@@ -145,6 +145,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/tax-season-client-funnel`, lastModified: "2026-12-10", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-muslim-cpas-fill-their-tax-season-calendar`, lastModified: "2026-12-10", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/halal-life-protection-funnel`, lastModified: "2026-12-11", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-muslim-families-find-halal-life-protection`, lastModified: "2026-12-11", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-muslim-families-find-halal-life-protection`, lastModified: "2026-12-11", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/dignified-family-law-consultation-funnel`, lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-muslim-families-find-a-family-lawyer-they-trust`, lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

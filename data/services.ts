@@ -5260,6 +5260,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you client funnel for Muslim life-insurance agents and independent brokers — local SEO and Google Business Profile, faith-aware landing pages, a free Family Protection Check lead magnet, a free-consultation booking funnel, and trust-building short videos that turn a family's evening search into a booked consultation.",
     "slug": "halal-life-protection-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Solo and boutique Muslim family-law attorneys in the US, UK and Canada — in Houston, Dearborn, Chicago, New York and New Jersey, Dallas, London, Birmingham and Toronto",
+      "Attorneys whose clients still come from referrals and community word of mouth, while the families they serve are searching Google tonight in complete privacy",
+      "Practices that handle nikah contracts, mahr, custody and mediation — and need pages that explain the civil and religious process with dignity, in the attorney's own approved wording",
+      "Small firms that need a steady flow of qualified, confidential consultation bookings, not generic legal-marketing copy that cannot write \"mahr\" or \"khula\" credibly"
+    ],
+    "deliverables": [
+      "Local search and Google Business Profile work — \"Muslim family lawyer near me\", \"nikah contract lawyer [city]\" and \"Islamic divorce lawyer [city]\" — so the private search finds your practice first",
+      "Faith-aware landing pages — one per question: nikah contract and mahr enforceability, custody and children's religious upbringing, mediation and tahkim first, and the civil-plus-religious process explained, each with its own booking button",
+      "A confidential consultation-booking funnel — privacy-first form collecting only a name, a contact and a consultation type, so no case detail is ever shared publicly or with us",
+      "Dignified educational short videos — \"why the mahr should be written clearly before the nikah\", \"civil divorce and religious divorce: the difference\" — in your own voice or text-led, never a client story",
+      "Mediation-first framing throughout — rights protection and reconciliation pathways presented first, separation only as a last resort, in calm and respectful language your practice approves",
+      "A free family-law visibility audit first: what a Muslim family finds when she searches in your area today, plus a free demo faith-aware page for your practice, and a short monthly report of consultations booked"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A laptop on a light wooden desk at home in the evening showing a blurred generic search page, a blank open notebook with a pen, a plain closed folder and a cup of tea under warm lamp light",
+        "caption": "One private search, one decision. The family who cannot find a dignified, mediation-first attorney online asks in a closed group instead — and your practice never hears about it.",
+        "src": "/images/services/dignified-family-law-consultation-funnel-search.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We are a marketing service, not a law firm or a scholar. We never advise a family, never issue a religious ruling, and never comment on a case. We only present your own practice, in your own approved wording, and bring qualified, confidential consultation bookings to you as a licensed attorney.",
+        "q": "Do you give legal advice or a fatwa?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a $499 to $799 monthly retainer. We start with a free family-law visibility audit, so you see what families find today before deciding anything, and we confirm your exact figure before you commit to anything.",
+        "q": "How much does the Dignified Family-Law Consultation Funnel cost?"
+      },
+      {
+        "a": "Never. The booking funnel only collects a name, a contact and a consultation type — no case details, no documents, no family history. Anything sensitive goes only through your own confidential process. If a family ever sends case details to us by mistake, we delete them and direct them to you.",
+        "q": "Will you handle our clients' case details?"
+      },
+      {
+        "a": "No. The framing is mediation-first and rights-protection: nikah contracts written properly, mahr understood clearly, custody handled with dignity, and mediation or tahkim before anything else. Separation is presented only as a last resort, never encouraged, and the tone stays calm, private and respectful throughout every page we build.",
+        "q": "Is this funnel about encouraging divorce?"
+      },
+      {
+        "a": "Our immigration funnel serves immigration lawyers, and our wills funnel serves estate attorneys. This one serves family-law attorneys: nikah contract, mahr, custody and mediation consultations. The client, the search, the pages and the consultation are all different, even though the same standard of dignity applies throughout.",
+        "q": "How is this different from your other attorney funnels?"
+      }
+    ],
+    "image": "/images/services/dignified-family-law-consultation-funnel-hero.jpg",
+    "imageAlt": "A Muslim family-law attorney in a hijab and blazer seen from behind at a tidy desk in a bright calm office, explaining a plain blank document to a Muslim couple seen from behind, a laptop with a blurred screen and a small potted plant",
+    "imageCaption": "The consultation is decided in a private search, not in a waiting room: the attorney whose page explains the process with dignity and replies first is the attorney the family books with.",
+    "isNew": true,
+    "name": "Dignified Family-Law Consultation Funnel",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a $499–$799 monthly retainer. Start with the free family-law visibility audit and decide with the facts in front of you.",
+    "problem": [
+      "A young couple in Houston is preparing their nikah, and the bride's father asks a simple question: who should write the nikah contract, and how should the mahr be recorded so it protects her properly? That evening the family searches \"nikah contract lawyer Houston\" and \"Muslim family lawyer near me\". One attorney's page explains the civil and religious process side by side, names mediation first, and offers a confidential consultation that can be booked in two minutes. That attorney gets the call — not necessarily the best attorney in the city, because the best attorney never appeared in the search at all.",
+      "The arithmetic makes the invisibility expensive. Divorce and family-law work carries average legal fees of about $11,300 per spouse, with a median around $7,000 (Martindale-Nolo) — so one retained case can repay a whole year of retainer several times over, and nikah-contract and mediation work repeats every year as new marriages begin. Demand also has a calendar: January to March is family law's busiest quarter, with England and Wales recording 28,632 divorce applications in January–March 2026, about 20% more than the previous quarter (Ministry of Justice). The attorney who is findable in December takes the consultations; the attorney who starts in March takes the leftovers."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — \"Muslim family lawyer near me\", \"nikah contract lawyer [city]\", \"Islamic divorce lawyer [city]\" — and report what she finds: your practice, your pages, and the attorneys Google shows instead of you, including which practice in your city is taking the consultations right now.",
+        "title": "Free family-law visibility audit"
+      },
+      {
+        "text": "The faith-aware pages, the local search pages and Google Business Profile work, the confidential booking flow and the first educational videos, built with your approved wording, your real services, your real process and your real timings. We never give legal advice, never give a fatwa, and never touch a family's case details.",
+        "title": "We build the funnel"
+      },
+      {
+        "text": "Consultation bookings arrive organised and private, with follow-up handled for you. Each month's report shows what came in and where it came from, so you can judge the funnel on your own pipeline growing — and every family you help with dignity becomes the next referral.",
+        "title": "Consultations reach you, you advise"
+      }
+    ],
+    "proof": "The demand is the proof. January to March is family law's busiest quarter: England and Wales recorded 28,632 divorce applications in January–March 2026, about 20% more than the 23,901 of October–December 2025 (Ministry of Justice quarterly figures), and Google searches for \"divorce\" rose about 20% in the four weeks to 2 January 2026 (Weightmans) — not one \"Divorce Day\", but a whole busy quarter that rewards the attorney who is findable before it starts. The economics are just as clear: average legal fees in a divorce run about $11,300 per spouse, with a median around $7,000 (Martindale-Nolo), while generic law-firm marketing retainers run $1,500 to $10,000 a month — so one retained case repays our whole year of retainer several times over. The Muslim-specific need is real and growing: the UK alone has about 85 Sharia councils and roughly 100,000 civil-unregistered Islamic marriages (The Times, December 2024), which means thousands of families need an attorney who can explain both the civil and the religious process honestly. Islamic family-law practices exist — for example in Oregon and Illinois — but their marketing is generic or weak, and no specialist agency is bringing Muslim family-law attorneys their clients. Generic legal-marketing agencies sell English-generic copy that cannot write mahr, khula, nikah-contract enforceability or custody and religious upbringing credibly. We start with a free family-law visibility audit, so you see exactly what a family finds today before deciding anything.",
+    "related": [
+      "diaspora-language-intake",
+      "islamic-will-estate-funnel"
+    ],
+    "short": "Done-for-you consultation funnel for Muslim family-law attorneys — local SEO and Google Business Profile, faith-aware pages on nikah contracts, mahr, custody and mediation-first guidance, a confidential consultation-booking funnel, and dignified educational short videos that turn a family's private search into a booked consultation.",
+    "slug": "dignified-family-law-consultation-funnel"
   }
 ];
 

@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-families-find-a-family-lawyer-they-trust">
+            <img className="card-img" src="/images/blog/how-muslim-families-find-a-family-lawyer-they-trust.jpg" alt="A Muslim couple in modest dress seen from behind walking together holding hands toward the bright entrance of a modern office building in soft morning light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-families-find-a-family-lawyer-they-trust">How Muslim Families Find a Family Lawyer They Trust</Link></h3>
+            <p>Nikah contracts, mahr, custody, mediation — families search in private and book the attorney they can find. Here is the funnel that wins that consultation.</p>
+            <p className="small"><Link href="/services/dignified-family-law-consultation-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-families-find-halal-life-protection">
             <img className="card-img" src="/images/blog/how-muslim-families-find-halal-life-protection.jpg" alt="A Muslim family in modest dress seen from behind walking together in a bright modern city park in the morning, the father holding a small child's hand, soft golden light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-families-find-halal-life-protection">How Muslim Families Find Halal Life Protection They Trust</Link></h3>
