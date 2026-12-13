@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp">
+            <img className="card-img" src="/images/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp.jpg" alt="A Muslim customer in a hijab seen from behind collecting a packed paper grocery bag at the counter of a bright halal grocery shop, shelves of jars of dates and nuts behind her" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp">How Halal Grocers and Butchers Win Pre-Orders on WhatsApp</Link></h3>
+            <p>Your regulars already message “keep two kilos aside”. Here is the WhatsApp pre-order system that turns the queue into booked pickups before Ramadan.</p>
+            <p className="small"><Link href="/services/halal-grocery-whatsapp-pre-order">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-families-find-a-family-lawyer-they-trust">
             <img className="card-img" src="/images/blog/how-muslim-families-find-a-family-lawyer-they-trust.jpg" alt="A Muslim couple in modest dress seen from behind walking together holding hands toward the bright entrance of a modern office building in soft morning light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-families-find-a-family-lawyer-they-trust">How Muslim Families Find a Family Lawyer They Trust</Link></h3>

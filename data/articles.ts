@@ -7548,6 +7548,117 @@ export const ARTICLES: Article[] = [
     "service": "dignified-family-law-consultation-funnel",
     "slug": "how-muslim-families-find-a-family-lawyer-they-trust",
     "title": "How Muslim Families Find a Family Lawyer They Trust"
+  }  ,
+  {
+    "excerpt": "Your regulars already message “keep two kilos aside”. Here is the WhatsApp pre-order system that turns the queue into booked pickups before Ramadan.",
+    "extraImages": [
+      {
+        "after": "Ramadan is the deadline: eight weeks to be ready",
+        "alt": "Ramadan shelves in a small halal shop with boxes of dates, jars and a freezer of plain frozen packages, a row of packed paper pickup bags and a phone with a blurred screen on the counter",
+        "caption": "Dates, meat and frozen items, all in the same two weeks: the shop that books those orders into pickup slots sells through Ramadan calmly instead of losing the queue.",
+        "src": "/images/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not sell meat or groceries, handle a single order, take payment, or certify anything halal. We only build the WhatsApp ordering system around your shop: your catalog, your prices, your own certification wording, and your pickup times. The food, the payment and food safety stay entirely yours.",
+        "q": "Do you sell food or certify anything halal?"
+      },
+      {
+        "a": "The one-time setup is $499 to $799, plus $149 to $249 a month for care: catalog and price updates, the weekly offer message prepared for your approval, and the Ramadan campaign. We start with a free sample catalog of twenty of your items, so you see it before deciding.",
+        "q": "How much does the WhatsApp Pre-Order System cost?"
+      },
+      {
+        "a": "Exactly the way your counter already works, written clearly. Each catalog item shows the cut, the weight, the preparation — cubed, minced, with bone or without — and the price per kilo, with one honest line: the final price is confirmed when your order is weighed. No surprises, no arguments at pickup.",
+        "q": "How does a butcher order work when the price is final at weighing?"
+      },
+      {
+        "a": "Never. The weekly offer goes only to customers who opted in, and every message is prepared for your approval before anything is sent. No bought lists, no spam, no message you have not seen. Your regulars trust your shop; the system is built to protect that trust, not spend it.",
+        "q": "Will you message our customers without permission?"
+      },
+      {
+        "a": "Our halal local SEO service gets halal food businesses found on Google, and our meat box funnel serves online subscription brands. This one serves a physical grocery or butcher shop: a WhatsApp catalog, pre-order slots and pickup without the queue. The client, the product and the daily work are all different.",
+        "q": "How is this different from your other halal food services?"
+      }
+    ],
+    "image": "/images/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp.jpg",
+    "imageAlt": "A Muslim customer in a hijab seen from behind collecting a packed paper grocery bag at the counter of a bright halal grocery shop, shelves of jars of dates and nuts behind her",
+    "imageCaption": "The pickup is decided before the customer leaves home: the shop with a pre-order system hands over a packed bag, while the shop without one hands over a place in the queue.",
+    "related": [
+      {
+        "slug": "how-halal-food-businesses-get-found-first",
+        "title": "How Halal Food Businesses Get Found First"
+      },
+      {
+        "slug": "how-halal-meat-box-brands-win-subscribers",
+        "title": "How Halal Meat Box Brands Win Subscribers"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "An independent halal grocer or butcher wins pre-orders by giving regulars a system instead of a queue: a WhatsApp Business catalog built around cut, weight and preparation, Ramadan and Eid pickup slots booked in advance, quick-reply templates in Urdu, Arabic and English, and a QR code on the counter that turns every walk-in into next week's pre-order. The customer sends the order from home, the shop prepares it in pickup order, the final price is confirmed honestly at weighing, and the bag is waiting when the family arrives. That is the whole system, and it is what we build for independent halal grocery stores and butcher shops — done for you, because the owner is standing at the counter, not sitting at a laptop building catalog variants.",
+          "This is different from the local SEO work we run for halal food businesses, where the product is being found on Google: here the product is the order itself, taken before the customer leaves home. It is also different from the funnel we run for halal meat box brands, where the client is an online subscription business shipping boxes: here the client is a physical shop on a real street, and the win is a booked pickup instead of a Friday queue. The shop, the customer and the daily work are all different — only the standard is the same: real work, plain pricing, and no fake promises."
+        ]
+      },
+      {
+        "heading": "The queue is the problem nobody priced",
+        "paragraphs": [
+          "Walk into almost any independent halal butcher on a Friday afternoon and you will see the same scene. The queue reaches the door, and half the people in it are not shopping at all — they are collecting orders they tried to place by message. One mother wants two kilos of lamb shoulder, cubed, the same order she places every week. An uncle wants chicken pieces with bone, skin off. A young father only wants dates and a box of frozen samosas, and he is doing the maths on a twenty-minute wait for a two-minute basket. Some of those people will wait. Some will quietly leave, and the shop will never know which sale it lost, because a lost queue leaves no record.",
+          "Underneath the queue sits the real disorder: the owner's personal phone. Two hundred unread messages, voice notes with no name attached, “keep two kilos aside for me” with no cut, no weight and no pickup time, a photo of somebody else's order forwarded without a word. The demand is not the problem — your regulars are already trying to pre-order, in the only way available to them. The problem is that every order arrives in a different shape, at a random hour, mixed in with family messages, and the only record of it is the owner's memory at the busiest moment of the week. A system does not create demand here. It rescues demand that is already knocking.",
+          "That is why we start with a free sample catalog, not a sales call. We take twenty of your own items — your cuts, your weights, your prices per kilo, your preparation options — build them into a sample WhatsApp catalog, and send it to you to try on your own phone. You tap through it the way your customer would. You see the lamb shoulder with its options, the chicken with its choices, the honest line about the final price being confirmed at weighing. If it does not look like your shop, it does not go live. Most owners we show it to say the same thing: this is the message my regulars have been trying to send me for years, finally written down properly."
+        ]
+      },
+      {
+        "bullets": [
+          "The cut — shoulder, leg, chops, mince, whole chicken or pieces",
+          "The weight — one kilo, two kilos, or a family pack, stated up front",
+          "The preparation — cubed, minced, with bone or without, skin on or off",
+          "The price — per kilo in the catalog, final figure confirmed at weighing",
+          "The pickup — a booked time, so the bag is ready and the queue is not"
+        ],
+        "heading": "What a butcher order actually needs",
+        "paragraphs": [
+          "Generic ordering tools fail halal butchers for one simple reason: a butcher order is not a product, it is a specification. “Lamb” is not an order. Lamb shoulder, two kilos, cubed, medium pieces, collected at five — that is an order. A catalog that cannot hold the cut, the weight and the preparation forces the customer back into free-text messages, and free-text messages are exactly the disorder the shop already has. The catalog we build holds the specification, so the order arrives complete, and the counter team prepares it without a single clarifying call.",
+          "The price needs the same honesty. Meat is weighed, and the final figure is only known at the scale — every regular knows this, and every argument at a butcher counter starts when a shop pretends otherwise. So each catalog item shows the price per kilo and one clear line: the final price is confirmed when your order is weighed. The customer approves the weighed figure before pickup, in the same chat, with the template we write for exactly that moment. No surprises, no suspicion, and no queue held up while a price is negotiated at the till.",
+          "The templates matter as much as the catalog, because your customers do not all write in English. We write quick replies in Urdu, Arabic and English — order confirmed, ready for pickup, final price confirmed at weighing, opening hours, Ramadan slot booked — in the words your regulars actually use, approved by you before anything is sent. A customer who orders in Urdu and is answered in Urdu, quickly and politely, is a customer who orders again next week. That small courtesy is invisible to a generic agency and obvious to anyone who has stood behind your counter."
+        ]
+      },
+      {
+        "heading": "Ramadan is the deadline: eight weeks to be ready",
+        "paragraphs": [
+          "The calendar is what makes this urgent rather than merely sensible. Ramadan 2027 is expected to begin around 8 February 2027, subject to moon sighting — roughly eight weeks from mid-December. Halal grocery demand rises sharply through the month, and the heaviest buying lands in the two weeks before it starts, when every family stocks dates, meat and frozen items at the same time. Those two weeks decide a large share of a small shop's year. A shop taking that demand as booked pickup slots prepares in order, staffs to a list, and sells through calmly. A shop taking it as a queue loses the small baskets, exhausts the team, and watches regulars drift to whoever made it easier.",
+          "WhatsApp is ready for this even if the shop is not. Meta reported paid messaging passing a $2 billion annual run-rate in the fourth quarter of 2025, with click-to-WhatsApp advertising revenue growing about 60% year over year in the third quarter, on a platform with more than three billion monthly users and over a hundred million in the US alone. Your customers are not learning a new app for you — they are already there, already messaging family, already sending your shop voice notes. The pre-order system simply meets them in the place they already are, with a catalog instead of a hope.",
+          "The model is not theoretical, either. In Germany, an agency already sells immigrant supermarkets this exact package — Google visibility plus WhatsApp ordering — at €1,890 setup plus €49 a month, which tells you two things: the service sells, and our offshore price of $499 to $799 setup plus $149 to $249 a month is a clear saving for the same done-for-you work. What does not work is the self-serve route: catalog platforms around $29 a month still leave the owner to build every cut, weight, variant and template alone, at midnight, after a twelve-hour day at the counter. That is why those accounts sit half-built. Done-for-you is not a luxury here; it is the difference between a system that exists and a login that was abandoned."
+        ]
+      },
+      {
+        "heading": "The counter QR code: turning walk-ins into regulars",
+        "paragraphs": [
+          "The system grows itself from the counter. A small QR stand by the till — “order first, pick up without the queue” — and the same link on your Google profile turn every walk-in customer into a pre-order customer next time. The mother who queued twenty minutes today scans the code while she waits, and next Friday her lamb shoulder is packed before she parks the car. The young father who only wanted dates orders them from the bus. Each scan is a regular the shop keeps, on a channel the shop owns, with no commission taken by anyone.",
+          "That ownership is the quiet economics of the whole system. A delivery app takes its commission on every order and keeps the customer relationship for itself — the family becomes the app's customer, and the shop becomes a supplier bidding for its own regulars. A WhatsApp pre-order keeps the customer yours: their number, their usual order, their trust, at zero commission. The weekly offers broadcast then works the way it should — one message, prepared for you, sent only to customers who opted in and only after you approve it, telling your own regulars what is fresh this week. No bought lists, no spam, nothing sent in your name that you have not seen.",
+          "Trust is built into the wording the same way. Your halal origin and certification details appear exactly as you write them — we never certify anything, never upgrade a claim, and never write “hand-slaughtered” or “zabiha” on an item unless that is your own stated wording for it. A family choosing where to buy meat for Ramadan reads those details the way they read a contract, and a catalog that is precise and honest about sourcing wins the order. A catalog that overclaims loses the family for the year, and deserves to."
+        ]
+      },
+      {
+        "heading": "What the system must never do",
+        "paragraphs": [
+          "A system that touches a family's food and a shop's name carries a boundary that never moves. We do not sell meat or groceries, handle a single order, take payment, or certify anything halal — the food, the money and food safety stay entirely with the shop, and only the shop's own approved wording ever appears in the catalog. We never message a customer who has not opted in, never buy a list, and never send anything the owner has not approved. And we make no sales promise: a system can rescue orders that are already trying to happen and book a Ramadan rush into slots, but no honest agency can guarantee a shop's takings.",
+          "The same boundary covers claims and costs. Prices in the catalog are the shop's real prices, the final weighed figure is confirmed before pickup, and any paid tool the shop ever needs is the shop's own subscription, named and priced before it is used — the WhatsApp Business app itself is free. Our angle is organic and local — the catalog, the counter QR code, the Google profile and the opt-in broadcast — which is why this system fits our no-paid-ads rule exactly. The shop keeps its customers, its margin and its good name; we keep the system running."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time setup is $499 to $799, plus $149 to $249 a month for care: catalog and price updates, the weekly offer message prepared for your approval, and the Ramadan and Eid campaigns built before the rush. It starts with the free sample catalog of twenty of your items, built from your own shelves, so you judge the system in your hand before paying anything. We confirm your exact figure before you commit, and the monthly report shows orders taken and slots filled, so you can judge the work on your own counter.",
+          "The honest pitch is the calendar and the queue. Ramadan is roughly eight weeks away, the stocking-up rush lands in the two weeks before it, and your regulars are already sending the orders this system organises. Grocery margins are thin — we know that, which is why this price sits below our retainer funnels and why the model works on volume: many shops, each keeping its own regulars, each calm through Ramadan. What nobody can promise is a takings figure. But the shop whose catalog is live in January, whose slots are booked before the rush, and whose regulars pick up without queueing, is the shop those families stay with for the year."
+        ]
+      }
+    ],
+    "service": "halal-grocery-whatsapp-pre-order",
+    "slug": "how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp",
+    "title": "How Halal Grocers and Butchers Win Pre-Orders on WhatsApp"
   }
 ];
 

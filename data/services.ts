@@ -5338,6 +5338,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you consultation funnel for Muslim family-law attorneys — local SEO and Google Business Profile, faith-aware pages on nikah contracts, mahr, custody and mediation-first guidance, a confidential consultation-booking funnel, and dignified educational short videos that turn a family's private search into a booked consultation.",
     "slug": "dignified-family-law-consultation-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Independent halal grocery stores and butcher shops in the US, UK and Canada — in Dearborn, Houston, Chicago, New York and New Jersey, London, Birmingham and Toronto",
+      "Shop owners who already take “keep two kilos aside” messages on a personal phone, with no catalog, no slots and no record of who ordered what",
+      "Butchers whose orders are complicated in the real way — cut, weight, preparation, price final at weighing — and who need that complexity written clearly for the customer",
+      "Shops facing Ramadan and Eid with a queue instead of a booking list, and losing the small-basket customer who will not wait twenty minutes for dates"
+    ],
+    "deliverables": [
+      "A WhatsApp Business catalog built for you — every item with cut, weight and preparation (lamb shoulder 2kg cubed; chicken pieces with bone, skin off), price per kilo, and the honest line that the final price is confirmed at weighing",
+      "Ramadan and Eid pre-order slots — dates, meat and frozen items booked against a pickup time, so the rush becomes a list your team prepares in order instead of a queue at the counter",
+      "Quick-reply templates in Urdu, Arabic and English — order confirmed, ready for pickup, price confirmed at weighing, opening hours — in the words your customers actually use",
+      "A QR code for the shop counter and your Google profile — “order first, pick up without the queue” — so every walk-in customer becomes a pre-order customer next time",
+      "A weekly offers broadcast prepared for you, sent only to customers who opted in and only after you approve it — never spam, never a bought list",
+      "A free sample catalog first: twenty of your own items built and sent to you to try, plus a short monthly report of orders taken and slots filled"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A packed paper grocery bag with dates and almonds on a halal shop counter beside a smartphone showing a blurred chat screen and a blank counter stand, shelves of packaged goods behind",
+        "caption": "Order first, pick up without the queue: the bag is packed before the customer arrives, the price was confirmed at weighing, and the counter stays free for the next family.",
+        "src": "/images/services/halal-grocery-whatsapp-pre-order-order.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — never. We do not sell meat or groceries, handle a single order, take payment, or certify anything halal. We only build the WhatsApp ordering system around your shop: your catalog, your prices, your own certification wording, and your pickup times. The food, the payment and food safety stay entirely yours.",
+        "q": "Do you sell food or certify anything halal?"
+      },
+      {
+        "a": "The one-time setup is $499 to $799, plus $149 to $249 a month for care: catalog and price updates, the weekly offer message prepared for your approval, and the Ramadan campaign. We start with a free sample catalog of twenty of your items, so you see it before deciding.",
+        "q": "How much does the WhatsApp Pre-Order System cost?"
+      },
+      {
+        "a": "Exactly the way your counter already works, written clearly. Each catalog item shows the cut, the weight, the preparation — cubed, minced, with bone or without — and the price per kilo, with one honest line: the final price is confirmed when your order is weighed. No surprises, no arguments at pickup.",
+        "q": "How does a butcher order work when the price is final at weighing?"
+      },
+      {
+        "a": "Never. The weekly offer goes only to customers who opted in, and every message is prepared for your approval before anything is sent. No bought lists, no spam, no message you have not seen. Your regulars trust your shop; the system is built to protect that trust, not spend it.",
+        "q": "Will you message our customers without permission?"
+      },
+      {
+        "a": "Our halal local SEO service gets halal food businesses found on Google, and our meat box funnel serves online subscription brands. This one serves a physical grocery or butcher shop: a WhatsApp catalog, pre-order slots and pickup without the queue. The client, the product and the daily work are all different.",
+        "q": "How is this different from your other halal food services?"
+      }
+    ],
+    "image": "/images/services/halal-grocery-whatsapp-pre-order-hero.jpg",
+    "imageAlt": "A woman in a hijab seen from behind holding a phone with a blurred screen inside a clean halal grocery and butcher shop, baskets of dates and jars on wooden shelves beside a refrigerated meat counter",
+    "imageCaption": "The orders already exist — they are sitting unread on the owner's personal phone. The system turns “keep two kilos aside” into a booked pickup with a name, a cut and a time.",
+    "isNew": true,
+    "name": "WhatsApp Pre-Order System for Halal Grocers & Butchers",
+    "priceLabel": "$499–$799 setup + $149–$249/mo",
+    "priceNote": "The one-time setup is $499–$799, plus $149–$249 a month for care. Start with a free sample catalog of twenty of your items and decide with it in your hand.",
+    "problem": [
+      "It is Friday afternoon in Dearborn, and the queue at the halal butcher is already at the door. Half the people in it are not shopping — they are collecting. One mother wants two kilos of lamb shoulder, cubed, the same order she places every week. An uncle wants chicken pieces with bone, skin off. Every one of them could have sent that order from home in the morning, but there is no system to send it to — only the owner's personal phone, buried under two hundred unread messages, half of them voice notes saying “please keep two kilos aside for me” with no name, no cut and no pickup time. So everyone queues, the counter slows, and the customer who only wanted dates and frozen samosas walks out and buys them somewhere else.",
+      "The timing makes the queue expensive. Ramadan 2027 is expected to begin around 8 February 2027, subject to moon sighting — roughly eight weeks from mid-December — and halal food demand rises sharply through the month, with the heaviest stocking-up in the two weeks before it starts: dates, meat, frozen items, everything at once. The shop that takes those orders in booked pickup slots sells through the rush calmly. The shop that takes them as a shouting queue loses sales, loses regulars, and ends Ramadan exhausted. Meanwhile WhatsApp itself has become a shopping channel: Meta reported paid messaging passing a $2 billion annual run-rate in late 2025, with click-to-WhatsApp advertising revenue up about 60% year over year, on a platform with more than three billion monthly users. Your customers already live there. The only missing piece is a system on your side of the counter."
+    ],
+    "process": [
+      {
+        "text": "We build twenty of your own items into a sample WhatsApp catalog — your cuts, your weights, your prices per kilo, your preparation options — and send it to you to try. You see exactly what your customer would see before deciding anything, and we show you what your regulars find today when they try to order.",
+        "title": "Free sample catalog of your shop"
+      },
+      {
+        "text": "The full catalog, the Ramadan and Eid pre-order slots, the Urdu, Arabic and English templates, the counter QR code and your Google profile link, set up with your approved wording and your own certification details. We never sell food, never certify anything, and never send a message you have not approved.",
+        "title": "We build the system around your counter"
+      },
+      {
+        "text": "Pre-orders land organised by pickup time, the weekly offer goes to your opt-in regulars with your approval, and each month's report shows orders taken and slots filled. You judge the system on your counter moving faster — and on Ramadan feeling booked instead of besieged.",
+        "title": "Orders arrive booked, you prepare in order"
+      }
+    ],
+    "proof": "The demand is already in your pocket. Your regulars are already sending “keep two kilos aside” messages — the orders exist, only the system is missing. WhatsApp is where those customers live: Meta reported paid messaging passing a $2 billion annual run-rate in the fourth quarter of 2025 and click-to-WhatsApp advertising revenue growing about 60% year over year in the third quarter, on a platform with more than three billion monthly users and over a hundred million in the US alone. The calendar is the second proof: Ramadan 2027 is expected around 8 February 2027, subject to moon sighting, and the heaviest halal grocery buying of the year lands in the two weeks before it — dates, meat and frozen items all at once. The model itself is already selling elsewhere: in Germany, an agency sells immigrant supermarkets exactly this package — Google visibility plus WhatsApp ordering — at €1,890 setup plus €49 a month. The tools alone do not do it: self-serve catalog platforms charge around $29 a month and still leave the owner to build every cut, weight and template alone, which a busy butcher never does. And unlike a delivery app, which takes commission and keeps the customer, a WhatsApp pre-order keeps the customer yours, at zero commission. We start with a free sample catalog of twenty of your items, so you judge the system on your own shelves before paying anything.",
+    "related": [
+      "halal-local-seo",
+      "halal-meat-box-subscription-funnel"
+    ],
+    "short": "Done-for-you WhatsApp pre-order setup for independent halal grocery stores and butcher shops — a catalog built around cut, weight and preparation, Ramadan and Eid pre-order slots, Urdu, Arabic and English quick-reply templates, and a counter QR code that turns the queue into booked pickups.",
+    "slug": "halal-grocery-whatsapp-pre-order"
   }
 ];
 
