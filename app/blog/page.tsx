@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-small-businesses-get-their-suspended-google-profile-back">
+            <img className="card-img" src="/images/blog/how-small-businesses-get-their-suspended-google-profile-back.jpg" alt="A small shop owner seen from behind raising the shutter of a neighbourhood grocery shop in soft morning light, crates of fresh produce by the door and a blank signboard above" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-small-businesses-get-their-suspended-google-profile-back">How Small Businesses Get Their Suspended Google Profile Back</Link></h3>
+            <p>Your shop vanished from Google Maps overnight. Here is the rescue case we build — diagnosis, fixes, evidence and one clean appeal — in your language.</p>
+            <p className="small"><Link href="/services/google-business-profile-rescue">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp">
             <img className="card-img" src="/images/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp.jpg" alt="A Muslim customer in a hijab seen from behind collecting a packed paper grocery bag at the counter of a bright halal grocery shop, shelves of jars of dates and nuts behind her" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp">How Halal Grocers and Butchers Win Pre-Orders on WhatsApp</Link></h3>

@@ -5416,6 +5416,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you WhatsApp pre-order setup for independent halal grocery stores and butcher shops — a catalog built around cut, weight and preparation, Ramadan and Eid pre-order slots, Urdu, Arabic and English quick-reply templates, and a counter QR code that turns the queue into booked pickups.",
     "slug": "halal-grocery-whatsapp-pre-order"
+  }  ,
+  {
+    "audiences": [
+      "Immigrant-owned small businesses in the US, UK and Canada — halal grocers and butchers, restaurants, salons, tradesmen and clinics — whose Google profile has been suspended or disabled",
+      "Owners who are being asked for documents, signage photos or video verification and want every step explained in Urdu, Punjabi or plain English before anything is submitted",
+      "Businesses whose appeal was already rejected once and who need the underlying violation found and fixed before the next step is taken",
+      "Owners who want the recovered profile watched afterwards, so a suggested edit or a new mismatch never takes the shop off the map again"
+    ],
+    "deliverables": [
+      "A free case assessment first — we read the suspension notice and your listing, and tell you plainly whether the case looks winnable before you pay anything",
+      "A full diagnosis of why the profile was suspended: keyword-stuffed name, address mismatch, duplicate listing, ineligible category or another policy issue — named clearly, in your language",
+      "The violation fixed before any appeal is filed, including matching your website name, address and phone to your documents so the evidence agrees with itself",
+      "A complete evidence pack built only from your real documents — licence or registration, lease or utility bill, and clear shopfront signage photos, name and address matching exactly",
+      "One clean appeal written and filed for you in clear, factual English, plus step-by-step guidance in Urdu, Punjabi or English if Google asks for video verification",
+      "Optional profile protection afterwards at $79–$99 a month: suggested-edit and review alerts, and a regular suspension-risk check on the recovered listing"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "An open folder of plain blurred documents on a desk beside a smartphone showing a blurred shopfront photo, a set of shop keys and a pen",
+        "caption": "Reinstatement is an evidence case: licence, lease and signage, name and address matching exactly. We build that pack from your real documents — never anything invented.",
+        "src": "/images/services/google-business-profile-rescue-evidence.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Reinstatement is Google's decision alone. What we guarantee is the work: a proper diagnosis, the violation fixed first, a complete evidence pack, and one clean appeal written in clear English. We tell you before you pay whether your case looks winnable.",
+        "q": "Can you guarantee my Google profile will be reinstated?"
+      },
+      {
+        "a": "One flat fee of $299 per suspended profile, covering diagnosis, fixes, the evidence pack, the appeal and guidance through any video verification. After reinstatement, optional profile protection is $79 to $99 a month. The first case assessment is free, so you know where you stand before spending anything.",
+        "q": "How much does GBP Rescue cost?"
+      },
+      {
+        "a": "Most real businesses are suspended for small mismatches, not fraud: a keyword-stuffed business name, an address that differs from the lease, a duplicate listing, or a category Google's automated systems read as ineligible. Enforcement has tightened sharply, and legitimate shops get caught. The appeal must prove the real business, exactly as registered.",
+        "q": "Why was my profile suspended when my business is real?"
+      },
+      {
+        "a": "Only genuine proof of the real business: your business licence or registration, lease or utility bill showing the business name and address, and clear photos of your shopfront signage. We explain every item in Urdu, Punjabi or English on WhatsApp, and we never create, edit or invent a document.",
+        "q": "What documents will you ask me for?"
+      },
+      {
+        "a": "Our halal local SEO service is ongoing marketing that gets a healthy profile found first. GBP Rescue is emergency work for a profile that has already been suspended: diagnose the violation, fix it, build the evidence and file one careful appeal. Different problem, different product, different price.",
+        "q": "How is this different from your local SEO service?"
+      }
+    ],
+    "image": "/images/services/google-business-profile-rescue-hero.jpg",
+    "imageAlt": "A small grocery shop owner seen from behind at his counter looking at a smartphone with a blurred screen, shelves of plain packaged goods and jars beside a bright shop window",
+    "imageCaption": "The shop is real, the shelves are full — but the profile is gone from the map. GBP Rescue is the casework that argues the real business back, in the owner's own language.",
+    "isNew": true,
+    "name": "GBP Rescue — Suspended Google Business Profile Reinstatement",
+    "priceLabel": "$299 flat per profile + optional $79–$99/mo protection",
+    "priceNote": "One flat fee of $299 per suspended profile, with optional profile protection at $79–$99 a month after reinstatement. Start with a free case assessment: we tell you first whether your case looks winnable.",
+    "problem": [
+      "It is a Tuesday morning in Birmingham, and the halal grocer who has served the same street for nine years opens his phone to a message he does not fully understand: his Google Business Profile has been suspended. By noon the shop has vanished from Google Maps and Search. The phone that used to ring with orders — directions, opening hours, “do you have fresh lamb today?” — goes quiet, and every customer searching nearby is shown his competitor instead. Nothing about the shop changed. The shelves are full, the lease is paid, the licence is on the wall. What changed is invisible: an automated system decided something about his listing looked wrong, and the burden of proving otherwise landed on the one person least equipped to argue it in formal English.",
+      "He is not alone, and the numbers explain why. Google reported removing more than 13 million fake Business Profiles in 2025 and blocking or removing 292 million policy-violating reviews, about 21% more than the year before. That enforcement is aimed at fraud, but automated waves do not stop neatly at fraudsters: practitioners report legitimate businesses suspended for a keyword added to the business name, an address that does not exactly match the lease, a duplicate listing created years ago, or a category the system reads as ineligible. Appeal queues that once took days now stretch to weeks. And each decision allows only one appeal — a rushed, templated appeal sent before the violation is fixed can spend the single chance the owner had."
+    ],
+    "process": [
+      {
+        "text": "Send us the suspension notice and your business details on WhatsApp. We read the listing against Google's policies and tell you plainly — in Urdu, Punjabi or English — what likely triggered the suspension and whether the case looks winnable. No fee, no obligation, and no promise we cannot keep.",
+        "title": "Free case assessment in your language"
+      },
+      {
+        "text": "We correct the violation before appealing: the business name, address, categories and duplicates made clean and consistent, your website matched to your documents. Then we assemble the evidence pack from your real licence, lease or utility bill and signage photos, checking that name and address agree exactly.",
+        "title": "We fix first, then build the evidence"
+      },
+      {
+        "text": "We write and file one careful appeal in clear, factual English, and stay with you through any follow-up — including video verification, explained step by step in your language before you record anything. Afterwards, optional protection watches the profile so it stays on the map.",
+        "title": "One clean appeal, guided to the end"
+      }
+    ],
+    "proof": "The demand is written in Google's own enforcement figures: more than 13 million fake Business Profiles removed in 2025 and 292 million policy-violating reviews blocked or removed, roughly 21% up on 2024 — a tightening that practitioners say has caught real, legitimate businesses in automated suspension waves, with appeal times stretching from days to weeks. The market already prices this work: generic reinstatement specialists charge from about $199 to $850, commonly $499 flat, and every one of them works in technical English. What does not exist is a specialist who explains the lease, the signage photo and the video verification to the owner in Urdu or Punjabi — which is exactly where immigrant owners get stuck, and exactly the trust our local-SEO work with halal businesses and tradesmen has already built. Our flat $299 sits below the common market price because the casework is focused: diagnose, fix, evidence, one appeal. And the free assessment protects both sides — if your case does not look winnable, we say so before any money moves.",
+    "related": [
+      "halal-local-seo",
+      "trusted-tradesman-funnel"
+    ],
+    "short": "Done-for-you reinstatement for immigrant-owned small businesses whose Google Business Profile has been suspended — violation diagnosed and fixed first, a complete evidence pack built from your real documents, one clean appeal filed for you, and every step explained in Urdu, Punjabi or English on WhatsApp.",
+    "slug": "google-business-profile-rescue"
   }
 ];
 

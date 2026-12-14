@@ -149,6 +149,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/dignified-family-law-consultation-funnel`, lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-muslim-families-find-a-family-lawyer-they-trust`, lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/halal-grocery-whatsapp-pre-order`, lastModified: "2026-12-13", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp`, lastModified: "2026-12-13", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp`, lastModified: "2026-12-13", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/google-business-profile-rescue`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-small-businesses-get-their-suspended-google-profile-back`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
