@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-gift-brands-win-corporate-ramadan-eid-orders">
+            <img className="card-img" src="/images/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders.jpg" alt="A man seen from behind carrying a gift hamper of dates and nuts in a bright corporate office, more hampers with gold ribbon lined up on the reception desk" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders">How Halal Gift Brands Win Corporate Ramadan and Eid Orders</Link></h3>
+            <p>One employer order can equal weeks of consumer sales. Here is the B2B funnel we build so HR teams can find, trust and buy from your brand.</p>
+            <p className="small"><Link href="/services/corporate-ramadan-eid-gifting-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-small-businesses-get-their-suspended-google-profile-back">
             <img className="card-img" src="/images/blog/how-small-businesses-get-their-suspended-google-profile-back.jpg" alt="A small shop owner seen from behind raising the shutter of a neighbourhood grocery shop in soft morning light, crates of fresh produce by the door and a blank signboard above" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-small-businesses-get-their-suspended-google-profile-back">How Small Businesses Get Their Suspended Google Profile Back</Link></h3>

@@ -7770,6 +7770,108 @@ export const ARTICLES: Article[] = [
     "service": "google-business-profile-rescue",
     "slug": "how-small-businesses-get-their-suspended-google-profile-back",
     "title": "How Small Businesses Get Their Suspended Google Profile Back"
+  }  ,
+  {
+    "excerpt": "One employer order can equal weeks of consumer sales. Here is the B2B funnel we build so HR teams can find, trust and buy from your brand.",
+    "extraImages": [
+      {
+        "after": "The corporate page an HR manager can actually buy from",
+        "alt": "A woman in a hijab seen from behind at a desk with a blurred laptop screen, an open sample gift box of dates, almonds and pistachios beside her",
+        "caption": "The sample box does the persuading: an employer who has tasted the dates and seen the packaging is no longer guessing about quality.",
+        "src": "/images/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Employers decide on price, product and timing. What we build is the route to that decision: a corporate page with bulk tiers, timed outreach to HR and People-Ops teams, a quote funnel and a sample-box offer, reported in plain numbers.",
+        "q": "Can you guarantee corporate orders for our brand?"
+      },
+      {
+        "a": "The one-time B2B funnel setup is $750 to $1,500, with a seasonal retainer of $399 to $699 a month through the Ramadan and Eid window, or a per-corporate-order commission if you prefer. It starts with a free corporate readiness audit and one ready employer pitch sample.",
+        "q": "How much does the Corporate Ramadan–Eid Gifting Funnel cost?"
+      },
+      {
+        "a": "Yes — that is exactly who this is built for. Corporate buyers do not need a bigger shop; they need bulk tiers, a logo card, multi-address delivery and halal certification stated clearly. We build that page and the outreach around the products you already sell to consumers today.",
+        "q": "We only sell to consumers on Instagram. Can we do corporate?"
+      },
+      {
+        "a": "The sample box itself is your product at your cost, and we state that plainly before anything is sent. We write the pitch, choose the employers worth approaching and run the follow-up; you approve every sample before it leaves. No surprise costs, and no samples without your written approval.",
+        "q": "Who pays for the sample boxes sent to employers?"
+      },
+      {
+        "a": "Our halal beauty funnel sells to individual consumers, and our catering funnel wins family events. This one sells your gift boxes to employers: the buyer is an HR or People-Ops team ordering for staff and clients, the calendar is Ramadan and Eid, and the order is bulk, not single.",
+        "q": "How is this different from your other halal brand services?"
+      }
+    ],
+    "image": "/images/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders.jpg",
+    "imageAlt": "A man seen from behind carrying a gift hamper of dates and nuts in a bright corporate office, more hampers with gold ribbon lined up on the reception desk",
+    "imageCaption": "Employers are already buying halal gift hampers for staff and clients. The brands they buy from are simply the ones an HR team can find and order from.",
+    "related": [
+      {
+        "slug": "how-halal-beauty-brands-get-more-sales",
+        "title": "How Halal Beauty Brands Get More Sales"
+      },
+      {
+        "slug": "how-halal-caterers-win-more-event-bookings",
+        "title": "How Halal Caterers Win More Event Bookings"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A small halal gift brand wins corporate Ramadan and Eid orders by becoming buyable by an employer, not by posting more consumer content. That means a corporate landing page with bulk tiers, a logo card option, multi-address delivery and halal certification stated clearly; outreach to HR and People-Ops decision-makers timed to the Ramadan calendar, before the late-January buying window closes; a quote-request funnel with a sample-box offer so an employer can taste before committing; and short unboxing videos that show exactly what staff or clients would receive. That is the funnel we build for halal dates, hamper and sweets brands — done for you, around the products you already sell, starting with a free corporate readiness audit and one ready employer pitch sample.",
+          "This is different from the funnel we run for halal beauty brands, where the buyer is an individual consumer, and different from our catering funnel, where the buyer is a family planning an event. Here the buyer is an employer ordering for dozens or hundreds of people at once, the calendar is Ramadan and Eid rather than Christmas, and a single order can equal weeks of your consumer sales. The boundary is stated before anything else: we never hold your inventory, never fulfil your orders and never claim a certification your products do not carry — we deliver qualified corporate inquiries to your brand, and the boxes stay entirely yours."
+        ]
+      },
+      {
+        "heading": "The order small brands never see",
+        "paragraphs": [
+          "Picture December from both sides of the same city. A small halal dates brand is packing single boxes for Instagram customers, each one a few dozen pounds, each one photographed, wrapped and posted by hand. Across town, an HR manager at a company with four hundred staff is planning Ramadan recognition for Muslim employees and thank-you gifts for clients, with a real budget approved. She searches for halal corporate gift boxes and finds two large specialists. She does not find the small brand — not because its dates are worse, but because it has no corporate page, no bulk pricing, no logo card, no multi-address delivery and no quote form. There is literally nothing for her to buy. The order goes to the big name, and the small brand never learns it existed.",
+          "That invisible order is the whole opportunity, and its size is documented. Corporate gifting overall was estimated at about $887 billion in 2025, rising to about $957 billion in 2026, with forecasts around $1.31 trillion by 2030. Halal corporate gifting inside that market is not hypothetical: a London specialist lists organisations such as Microsoft, KPMG, Heathrow and Qatar Airways among its corporate clients; a US provider sells corporate boxes from $45 per recipient and customised boxes for a partner's 22 locations and more than 3,100 employees; another reports halal corporate orders commonly starting around $5,000. At $45 a recipient, one 100-employee order is about $4,500 — for most small brands, weeks of consumer revenue in a single invoice, repeated every Ramadan, every Eid, and then again at year-end and for new hires.",
+          "The reason small brands miss it is structural, not personal. Agencies hear the word gifting and think Christmas, so the Ramadan and Eid corporate calendar sits off their radar entirely. Brands themselves are locked in consumer thinking and genuinely do not realise what one employer order is worth. And HR buyers search quietly — halal corporate gift boxes, Eid gifts for employees — so the demand never shows up in the keyword lists agencies plan from. Three walls, and behind them an empty field with proven buyers already spending. Our job is to walk your brand through those walls with a page, a pitch and a calendar."
+        ]
+      },
+      {
+        "bullets": [
+          "Contents that are actually appropriate — alcohol-free and gelatin-free, with halal certification claimed only for certified products",
+          "Timing that respects the month — delivery before Ramadan or for Eid, never landing awkwardly mid-fast without thought",
+          "Wording an employer can safely put their logo on — warm, correct and free of religious overreach",
+          "Bulk mechanics that work — tiers, logo cards, many delivery addresses, one invoice, clear lead times",
+          "A sample box before commitment — the employer tastes and sees exactly what staff will receive"
+        ],
+        "heading": "Why employers choose the supplier who understands Ramadan",
+        "paragraphs": [
+          "Notice what an HR manager is really buying: safety. A corporate gift that gets Ramadan wrong — alcohol in the hamper, gelatin sweets, a card with clumsy wording, delivery timed without any thought for the fast — does not just disappoint; it embarrasses the employer in front of the very staff it meant to honour. Generic gifting agencies cannot credibly write this etiquette, and employers know it, which is why they choose the supplier who plainly understands iftar timing, appropriate contents and when an Eid gift lands better than a Ramadan one. A halal brand carries that credibility naturally. What it usually lacks is the corporate machinery around it — and machinery is buildable.",
+          "That is also why the free audit comes first. We search for your brand the way an HR manager would and show you exactly what she finds today: usually a consumer shop, an Instagram grid and no way to order fifty boxes to fifty addresses. Then we write one ready employer pitch sample using your real products, so you can judge the tone and the offer before paying anything. If your products are not right for corporate gifting, we say so at that stage — the audit protects both sides, and it costs you nothing but a look."
+        ]
+      },
+      {
+        "heading": "The corporate page an HR manager can actually buy from",
+        "paragraphs": [
+          "The centre of the funnel is a corporate landing page written for one reader: a busy HR or People-Ops manager with a budget, a deadline and a fear of getting it wrong. It shows bulk tiers with per-recipient pricing, the logo card option, multi-address delivery, lead times for Ramadan and Eid, and your halal certification stated clearly and only where it genuinely applies — every claim in your approved wording, checked by you before it goes live. Beside it sits the quote-request funnel: headcount, delivery pattern, date needed, and the sample-box offer, so the first step an employer takes is small, safe and tasty rather than a leap of faith.",
+          "The sample box deserves its own sentence, because it is where corporate orders are actually won. An employer who has opened your box, tasted the dates and seen the card quality is no longer comparing you against a search result; she is picturing her staff receiving it. We write the pitch, choose the employers worth approaching and run the follow-up, while the sample itself remains your product at your cost — stated plainly up front, and never sent without your written approval. Short unboxing and demo videos do the same work at a distance, showing the box opening exactly as a recipient would experience it.",
+          "Everything on the page is built to survive an internal approval chain, because corporate orders are rarely one person's decision. The HR manager forwards your page to a finance lead or a director, and it has to answer their questions without her in the room: what does it cost per person at our headcount, can it carry our logo, can it reach home addresses, is it certified, when must we order by. A consumer product page answers none of that. A corporate page that answers all of it, in one screen, is what turns quiet interest into a forwarded link — and a forwarded link is how bulk orders actually happen."
+        ]
+      },
+      {
+        "heading": "Outreach timed to the calendar employers actually use",
+        "paragraphs": [
+          "Timing is the difference between a funnel and a wish. Ramadan 2027 is expected to begin around 8 February 2027, subject to moon sighting, and employers finalise these orders by late January — which means outreach that starts in February is already too late, and a funnel built in December is perfectly placed. We approach HR and People-Ops decision-makers in diaspora-heavy cities ahead of that window, follow up through Ramadan, and then run the second wave into Eid al-Fitr, when gifting is often even more appropriate. The same employer list then carries into year-end thank-you gifting and new-hire welcome boxes, so the retainer is not betting everything on one season.",
+          "The outreach itself is written the way employers need it: short, specific and etiquette-correct, leading with the sample box and the per-recipient price rather than a brand story. Every campaign is reported in plain numbers — employers approached, replies received, samples sent, quotes requested — so you judge the funnel on inquiries, not on promises. And the boundary never moves: we deliver qualified corporate inquiries to your brand; we do not hold stock, pack boxes or fulfil orders, and we never guarantee an employer will buy, because that decision depends on your product, your price and their budget. What we guarantee is the work: the page, the pitch, the timing and the follow-up, done properly and reported honestly."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Corporate Ramadan–Eid Gifting Funnel is a one-time setup of $750 to $1,500 — corporate page, quote funnel, sample-box offer and demo videos — plus a seasonal retainer of $399 to $699 a month through the Ramadan and Eid window for employer outreach and follow-up, or a per-corporate-order commission if you prefer to pay on results. It starts with the free corporate readiness audit and one ready employer pitch sample, so the first thing you receive is a clear picture of what employers find today and a pitch you can judge, not an invoice. Against orders that commonly start around $5,000, a single employer win covers the setup several times over — that arithmetic is the reason this funnel exists.",
+          "What nobody can promise is that a specific employer will order, or how large their headcount will be. What we can promise is that when HR teams search and plan this January, your brand will be findable, buyable in bulk and pitched with the Ramadan understanding generic agencies cannot write — and that every inquiry lands with you, reported in plain numbers. The January window will not wait for a February decision. Send us your product range, and the first thing you will get back is the audit and your employer pitch sample."
+        ]
+      }
+    ],
+    "service": "corporate-ramadan-eid-gifting-funnel",
+    "slug": "how-halal-gift-brands-win-corporate-ramadan-eid-orders",
+    "title": "How Halal Gift Brands Win Corporate Ramadan and Eid Orders"
   }
 ];
 
