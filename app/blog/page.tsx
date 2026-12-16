@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-bilingual-speech-therapists-win-more-bookings">
+            <img className="card-img" src="/images/blog/how-bilingual-speech-therapists-win-more-bookings.jpg" alt="A mother in a hijab seen from behind holding a blank card in a speech-therapy waiting area with animal picture cards on the wall" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-bilingual-speech-therapists-win-more-bookings">How Bilingual Speech Therapists Win More Bookings</Link></h3>
+            <p>Parents are searching in Urdu and Arabic for a therapist who speaks their language. Here is the funnel we build so they find and book your practice.</p>
+            <p className="small"><Link href="/services/bilingual-speech-booking-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-gift-brands-win-corporate-ramadan-eid-orders">
             <img className="card-img" src="/images/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders.jpg" alt="A man seen from behind carrying a gift hamper of dates and nuts in a bright corporate office, more hampers with gold ribbon lined up on the reception desk" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders">How Halal Gift Brands Win Corporate Ramadan and Eid Orders</Link></h3>

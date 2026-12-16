@@ -5572,6 +5572,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you B2B funnel for small halal gift and dates brands that sell only to consumers today — a corporate landing page with bulk tiers and logo cards, timed outreach to HR and People-Ops decision-makers, a quote-request funnel with a sample-box offer, and unboxing demo videos, ready before the January buying window.",
     "slug": "corporate-ramadan-eid-gifting-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Solo and small private pediatric speech-therapy practices in the US, UK and Canada where the therapist speaks Urdu, Punjabi or Arabic",
+      "Practices with open evaluation slots, a second therapist joining, or a waiting list they want to fill with the right families",
+      "Clinicians who live on referrals today and have never bought marketing, but whose language advantage is invisible on Google",
+      "Owners who want parent inquiries in their own language without learning local SEO, content and booking systems themselves"
+    ],
+    "deliverables": [
+      "A free bilingual visibility audit first — we search the way an Urdu- or Arabic-speaking parent searches and show you exactly what she finds today",
+      "Local landing pages for the searches parents really use — Urdu speaking speech therapist, Arabic speech therapy for children, speech delay and stuttering pages in your city",
+      "A Google Business Profile rebuild that states your languages, ages served and evaluation process clearly, with reviews requested the right way",
+      "Parent-friendly pages that answer the bilingual-development worry honestly — home language, school language, and when an evaluation helps — in your approved wording",
+      "A free parent-consultation and evaluation booking funnel with reminders, so an anxious parent can take one small step instead of filling a long form",
+      "Dignified short videos of you, the therapist — introductions and milestone explainers — plus monthly reporting in plain numbers: searches, calls, consultations and evaluations booked"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "Hands fanning plain coloured picture cards over a table with wooden animal toys and a small therapy mirror",
+        "caption": "Picture cards and a mirror are the tools of the session. Our videos show your tools and your face — never a child without written parental consent.",
+        "src": "/images/services/bilingual-speech-booking-funnel-picture-cards.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Parents decide on trust, distance, fees and your availability. What we build is the route to that decision: bilingual local pages, a Google profile that states your languages, a free parent-consultation funnel and short therapist videos, reported in plain numbers.",
+        "q": "Can you guarantee new speech-therapy clients for our practice?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,500, plus a monthly retainer of $349 to $599 for local SEO, content and booking follow-up. It starts with a free bilingual visibility audit showing what Urdu- and Arabic-speaking parents find when they search for you today.",
+        "q": "How much does the Bilingual Speech Booking Funnel cost?"
+      },
+      {
+        "a": "Only if you have open evaluation slots, are hiring another therapist, or want a waiting list you control. The free audit checks that first. If your diary is genuinely full with no room to grow, we will say so plainly and you should not buy this funnel.",
+        "q": "Our practice is already busy. Is this still for us?"
+      },
+      {
+        "a": "Never without written parental consent, and our default is not to film children at all. The videos feature you, the therapist — introductions and milestone explainers in your own words — with picture cards, toys and your therapy room doing the visual work instead of any child.",
+        "q": "Do you film children for the marketing videos?"
+      },
+      {
+        "a": "Generic agencies write English pages for large clinic chains and charge several times more. We build for solo and small bilingual practices: Urdu, Punjabi and Arabic parent concerns written credibly, languages stated clearly on Google, and a consultation funnel priced for a private practice, not a chain.",
+        "q": "How is this different from generic speech-therapy SEO?"
+      }
+    ],
+    "image": "/images/services/bilingual-speech-booking-funnel-hero.jpg",
+    "imageAlt": "A speech therapist in a hijab seen from behind arranging picture cards of animals and fruit with wooden toys on a low table in a bright therapy room",
+    "imageCaption": "The clinical skill is already there. What is missing is the bilingual visibility that lets a searching parent find the therapist who speaks her language.",
+    "isNew": true,
+    "name": "Bilingual Speech Booking Funnel for Urdu and Arabic Speech Therapists",
+    "priceLabel": "$750–$1,500 build + $349–$599/mo",
+    "priceNote": "The one-time funnel build is $750–$1,500, plus a monthly retainer of $349–$599 for local SEO, parent content and booking follow-up. Start with a free bilingual visibility audit — we show you what Urdu- and Arabic-speaking parents find when they search for you today.",
+    "problem": [
+      "It is evening in Toronto, and a mother is searching on her phone in the words she actually thinks in: Urdu speaking speech therapist near me. Her three-year-old speaks Urdu at home, a few English words at nursery, and far fewer words than the other children — and she is carrying the question every bilingual parent carries: is two languages the problem, and should we stop speaking Urdu at home? Across the city sits exactly the therapist she needs, a licensed speech-language pathologist who speaks Urdu herself. But her Google profile never says so, her website reads like every generic clinic page in English, and there is no simple way to book a first parent consultation. So the mother joins a public waiting list, or pays a large chain that cannot assess her child in the language he dreams in. The therapist with empty Tuesday slots never learns she existed.",
+      "The waiting lists behind that search are documented and long. More than 3.4 million children in the US have speech or language challenges, roughly half of school districts cannot fill speech-language pathologist vacancies, and wait times stretch to six months and beyond. In England, more than 76,000 children are waiting for speech and language therapy, over 6,000 of them for more than a year — a record high. Parents who can pay do not wait: a private session commonly runs $100 to $250 and an evaluation $175 to $300 or more, and because a child attends weekly, one new family is worth $400 to $1,000 a month to a practice. Bilingual therapists are the scarcest part of an already scarce workforce — which makes your language advantage valuable, but only if a searching parent can actually see it."
+    ],
+    "process": [
+      {
+        "text": "We search for your practice the way an Urdu-, Punjabi- or Arabic-speaking parent would, check your Google profile, languages and booking path, and show you the gap in plain screenshots. We also check your real capacity — open slots or a new therapist — before recommending anything.",
+        "title": "Free bilingual visibility audit"
+      },
+      {
+        "text": "Local language pages, parent-concern pages, your rebuilt Google profile and the free parent-consultation funnel, all in wording you approve. We never provide therapy or diagnosis and never promise outcomes — qualified parent inquiries come straight to your licensed practice.",
+        "title": "We build the pages and booking funnel"
+      },
+      {
+        "text": "Short introduction and milestone-explainer videos featuring you, never a child without written parental consent, plus local content each month. You see searches, calls, consultations and evaluations booked — and we adjust toward the families you actually have room for.",
+        "title": "Therapist videos and monthly plain-number reporting"
+      }
+    ],
+    "proof": "Demand is not the question; visibility is. Over 3.4 million US children have speech or language challenges while about half of school districts cannot fill speech-language pathologist roles and waits run to six months or more; England's waiting list passed 76,000 children, with over 6,000 waiting more than a year. Private-pay parents already spend $100 to $250 a session and $175 to $300 or more per evaluation, so one weekly family covers a large share of this retainer on its own. Generic speech-therapy SEO agencies exist, but their tiers run roughly $495 to $3,495 a month, typical retainers reach $1,500 to $3,500, and their copy is English-generic — written for chains, not for a mother wondering whether speaking Urdu at home caused her child's delay. No specialist serving bilingual practices showed up in our research. That gap — scarce bilingual clinicians, record waiting lists, and parents searching in their own language — is the whole product. We start with the free audit, so you judge the gap on your own search results before paying anything.",
+    "related": [
+      "muslim-therapist-funnel",
+      "tutoring-enrollment-funnel"
+    ],
+    "short": "Done-for-you booking funnel for solo and small bilingual pediatric speech-therapy practices — local pages for Urdu, Punjabi and Arabic searches, a Google profile that states your languages clearly, parent-friendly landing pages, a free parent-consultation booking funnel and dignified therapist videos.",
+    "slug": "bilingual-speech-booking-funnel"
   }
 ];
 

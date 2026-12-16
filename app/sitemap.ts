@@ -153,6 +153,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/google-business-profile-rescue`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-small-businesses-get-their-suspended-google-profile-back`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/corporate-ramadan-eid-gifting-funnel`, lastModified: "2026-12-15", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders`, lastModified: "2026-12-15", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-halal-gift-brands-win-corporate-ramadan-eid-orders`, lastModified: "2026-12-15", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/bilingual-speech-booking-funnel`, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-bilingual-speech-therapists-win-more-bookings`, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
