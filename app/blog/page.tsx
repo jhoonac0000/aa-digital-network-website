@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-women-only-pelvic-health-practices-win-more-bookings">
+            <img className="card-img" src="/images/blog/how-women-only-pelvic-health-practices-win-more-bookings.jpg" alt="A woman in a hijab seen from behind walking toward the bright entrance of a small women's health physiotherapy clinic in soft morning light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-women-only-pelvic-health-practices-win-more-bookings">How Women-Only Pelvic Health Practices Win More Bookings</Link></h3>
+            <p>Women search privately for a female pelvic-health physiotherapist they can trust. Here is the dignified funnel we build so they find and book you.</p>
+            <p className="small"><Link href="/services/dignified-pelvic-health-booking-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-bilingual-speech-therapists-win-more-bookings">
             <img className="card-img" src="/images/blog/how-bilingual-speech-therapists-win-more-bookings.jpg" alt="A mother in a hijab seen from behind holding a blank card in a speech-therapy waiting area with animal picture cards on the wall" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-bilingual-speech-therapists-win-more-bookings">How Bilingual Speech Therapists Win More Bookings</Link></h3>

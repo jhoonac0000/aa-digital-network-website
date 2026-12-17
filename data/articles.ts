@@ -7974,6 +7974,108 @@ export const ARTICLES: Article[] = [
     "service": "bilingual-speech-booking-funnel",
     "slug": "how-bilingual-speech-therapists-win-more-bookings",
     "title": "How Bilingual Speech Therapists Win More Bookings"
+  }  ,
+  {
+    "excerpt": "Women search privately for a female pelvic-health physiotherapist they can trust. Here is the dignified funnel we build so they find and book you.",
+    "extraImages": [
+      {
+        "after": "The privacy-first pages that answer the real fear",
+        "alt": "Hands arranging a folded towel, water bottle and blank card on a desk in a bright private physiotherapy room with a treatment couch behind",
+        "caption": "A folded towel, a blank card and a clear first step: the funnel sells the consultation, and your clinical care does the rest.",
+        "src": "/images/blog/how-women-only-pelvic-health-practices-win-more-bookings-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Women decide on trust, privacy, distance, fees and your availability. What we build is the route to that decision: privacy-first local pages, a Google profile that states female clinician and private room, a confidential booking funnel and dignified clinician videos, reported in plain numbers.",
+        "q": "Can you guarantee new patients for our pelvic-health practice?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,500, plus a monthly retainer of $349 to $599 for local SEO, content and booking follow-up. It starts with a free privacy and visibility audit showing what women searching privately for pelvic-health care find when they look for you today.",
+        "q": "How much does the Dignified Pelvic Health Booking Funnel cost?"
+      },
+      {
+        "a": "Only if you have open evaluation slots, are hiring another clinician, or want a waiting list you control. The free audit checks that first. If your diary is genuinely full with no room to grow, we will say so plainly and you should not buy this funnel.",
+        "q": "Our practice is already busy or waitlisted. Is this still for us?"
+      },
+      {
+        "a": "Never. No patient photographs, videos, names or stories are used in any content we create. The videos feature you, the clinician — introductions and first-visit explainers in your own words — with your private room, folded towels and calm space doing the visual work instead of any patient.",
+        "q": "Do you film patients or use their stories in marketing?"
+      },
+      {
+        "a": "Generic agencies write sports and orthopaedic copy for large clinic groups and charge several times more. We build for solo and small women-only practices: consent-led assessment, modest dress, prayer timing and companion welcome written credibly, female clinician stated clearly on Google, and pricing a private practice can carry.",
+        "q": "How is this different from generic physiotherapy SEO?"
+      }
+    ],
+    "image": "/images/blog/how-women-only-pelvic-health-practices-win-more-bookings.jpg",
+    "imageAlt": "A woman in a hijab seen from behind walking toward the bright entrance of a small women's health physiotherapy clinic in soft morning light",
+    "imageCaption": "The woman walking toward your door searched in private first. The practices she finds are the ones whose privacy Google can actually see.",
+    "related": [
+      {
+        "slug": "how-muslim-doulas-reach-families-who-need-them",
+        "title": "How Muslim Doulas Reach Families Who Need Them"
+      },
+      {
+        "slug": "how-muslim-therapists-reach-clients-who-need-them",
+        "title": "How Muslim Therapists Reach Clients Who Need Them"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A women-only pelvic-health physiotherapy practice wins more bookings by becoming findable to women who search in private, not by buying generic clinic marketing. That means local pages for searches like female pelvic floor physiotherapist near me and women's health physiotherapy near me; a Google Business Profile that states female clinician, private room and languages clearly; consent-led pages that explain exactly what a first visit involves and what a patient can decline; a confidential consultation funnel that turns embarrassment into one small booked step; and short videos of you, the clinician, explaining the first visit in calm, plain words. That is the funnel we build for solo and small women-only practices — done for you, starting with a free privacy and visibility audit.",
+          "This is different from our funnel for doulas, where the product is birth support, and different from our funnel for Muslim mental-health therapists, where the care is counselling. Here the client is you, the pelvic-health physiotherapist, and the product is postpartum and pelvic rehabilitation consultation bookings. The boundary is stated before anything else: we do not provide treatment, we do not diagnose, and we never claim an outcome for any patient. We deliver qualified consultation bookings to your licensed practice, and patients are never photographed, filmed or named in any content we create."
+        ]
+      },
+      {
+        "heading": "The search your future patients are already making",
+        "paragraphs": [
+          "Picture the search from her side. It is late, the baby is finally asleep, and a mother in London, Toronto or Houston types the sentence she has never said out loud: female pelvic floor physiotherapist near me. Or women's health physiotherapy near me. She leaks when she coughs or lifts her toddler. Sex hurts, or her back aches, or she feels a heaviness she is frightened to name. She is not shopping for the cheapest session, and she is certainly not looking for a loud before-and-after advertisement. She is looking for one thing: a female clinician, a private room, and a first visit she can picture without dread — where she keeps her dignity, understands every step before it happens, and can say no to anything.",
+          "Now picture your side of the same evening. You are that clinician. You trained for years in pelvic health, your room is private, your assessment is consent-led, and your Thursday still has open evaluation slots. But your Google profile lists a category and an address and never says women-only or female clinician. Your website talks about physiotherapy services in the same English every sports clinic in the city uses. There is no page for her actual search, no answer to her actual fear, and no confidential way to book — just a phone number she must gather courage to call and explain herself to a receptionist. So she closes the tab and does nothing, again, and you never learn her name. That invisible mismatch, repeated in every diaspora city, is the whole opportunity.",
+          "The numbers behind her search are not small. The women's health rehabilitation market is forecast to grow from about $5.20 billion in 2025 to about $9.85 billion by 2035, driven by pelvic-floor disorder prevalence and falling stigma as women seek treatment earlier; postpartum rehabilitation is growing at over 10% a year. In a 2026 study of 200 women, 72.5% preferred in-person care with a female physiotherapist, naming modesty and same-sex provider as the real factor in taking up care. Private patients already pay $100 to $250 a session and $150 to $350 per evaluation, and a course of six to twelve sessions means one new patient is worth roughly $800 to $2,400 or more. One or two women found through this funnel cover the retainer. Every year brings a new cohort of postpartum and menopause-age patients making the same quiet search."
+        ]
+      },
+      {
+        "bullets": [
+          "The searches themselves — female clinician and women's health terms women type in private, not clinical category names",
+          "The real fear answered first — consent-led assessment, internal examination never assumed, modest dress and prayer timing respected",
+          "Privacy stated everywhere it counts — Google profile, page headings, booking form and video captions",
+          "A first step sized for an embarrassed patient — a confidential consultation, not a phone call explaining symptoms to a stranger",
+          "Dignity rules generic copy ignores — clinician on camera, patients never filmed, photographed or named, ever"
+        ],
+        "heading": "Why generic agencies cannot write this funnel",
+        "paragraphs": [
+          "Generic physiotherapy SEO agencies do exist, and that is precisely the problem. Their published starter-to-growth tiers run roughly $600 to $1,450 a month, estimates for solo cash-pay clinics reach $1,200 to $2,500, and the copy is sports and orthopaedic generic because it is written for large clinic groups. A clinic group does not need to explain that a companion is welcome, that prayer timing is respected, or that an internal examination is never assumed and always consented. A group does not need female clinician on its Google profile, because it sells locations and equipment. And a solo women-only practice is, to those agencies, too small to bother with — so the one segment where privacy decides the booking gets no specialist marketing at all. Our research found women-only practices themselves, including Arabic-speaking female clinicians in London and private female-therapist positioning in Toronto. It did not find a single agency built for you.",
+          "That is why the free audit comes first, before any build. We search for your practice exactly as a woman searching privately would — female clinician terms, women's health terms, postpartum terms in your city — and show you screenshots of what she finds: usually mixed gyms, sports clinics, directories and your own profile with your greatest advantage nowhere on it. We also check the honest limit in the same audit. Some practices are genuinely full and waitlisted, and marketing to them would be selling a problem. This funnel is for practices with open evaluation slots, a second clinician joining, or a waiting list you want to fill with the right patients. If that is not you yet, the audit says so and costs you nothing."
+        ]
+      },
+      {
+        "heading": "The privacy-first pages that answer the real fear",
+        "paragraphs": [
+          "The centre of the funnel is a set of pages written for one reader: a woman who is embarrassed, searching in private, and deciding whether your practice is safe enough to trust with the most private part of her health. One page for each concern she types — postpartum recovery, bladder leakage, pelvic pain, prolapse support, pregnancy preparation — each stating plainly that care is women-only, the clinician is female, the room is private and a companion is welcome. Each page explains what a first visit actually involves, in your approved wording: conversation first, assessment only with consent, internal examination never assumed, modest dress respected throughout, prayer timing accommodated where you genuinely can. Nothing on these pages diagnoses anyone or promises recovery. They explain how an evaluation works, what it costs, how long it takes and what happens next, because uncertainty is what stops the booking.",
+          "Around those pages sits the machinery women actually use to choose. Your Google Business Profile is rebuilt so female clinician, private room, languages and service area are stated where Google and patients can both read them, with reviews requested the right way — never by naming a condition a reviewer has not chosen to name herself. The confidential booking funnel asks only what you need to reply well — main concern in her own words, preferred times, anything about privacy she wants you to know — and sends discreet reminders that reveal nothing on a lock screen. Short videos carry the trust that text cannot: you introducing yourself, you walking through the private room, you explaining in ninety seconds what happens at a first visit and what she can decline. A woman who has heard your voice and seen your closed door is no longer choosing a search result; she is choosing a person she already trusts.",
+          "Every claim in that machinery stays inside lines we state up front. Your credentials, registration and languages are shown in your own approved wording. Fees and session lengths are yours, stated plainly, never discounted by us or dressed up with guarantees. Patients appear in no video, no photograph and no story — the default creative is you, your room, a folded towel and a calm space. If a woman asks a clinical question through the funnel, it goes to you unanswered by us — we are a booking route to a licensed practice, never a substitute for one. That restraint is not a limitation on the marketing; for this audience, it is the marketing, because trust is the product she is buying."
+        ]
+      },
+      {
+        "heading": "What the retainer does every month",
+        "paragraphs": [
+          "A funnel is not a poster; it is a system that needs feeding in the places women look. Each month we add local privacy-first content around the questions women in your city are asking, keep your Google profile current, publish your short explainer videos, and follow up consultation requests that have not yet booked, so a woman who enquired on a hard night gets a gentle, discreet reply rather than silence. Reporting stays in plain numbers you can judge without a marketing degree: private searches that found you, calls, consultation requests, evaluations booked and where each patient came from. When your diary fills, we say so and slow the funnel toward a waiting list you control, instead of selling you inquiries you cannot serve.",
+          "The cities matter too, because this demand is concentrated where women are already searching — London, Birmingham, Toronto and the GTA, Houston, Chicago, New Jersey, New York and Dearborn among them. The funnel is built for your catchment first, with directory listings and local pages matched to the neighbourhoods your patients travel from, and telehealth wording added only where your licence genuinely allows it. Postpartum and menopause cohorts renew every single year, so a practice that owns its female-clinician and women's-health terms in its city keeps receiving the patients generic pages never reach. That compounding local position, not a single campaign, is what the retainer builds."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Dignified Pelvic Health Booking Funnel is a one-time build of $750 to $1,500 — privacy-first local pages, rebuilt Google profile, confidential booking funnel and your first clinician videos — plus a monthly retainer of $349 to $599 for local SEO, content and booking follow-up. Set that against the arithmetic of your own diary: one evaluation at $150 to $350, one patient course worth roughly $800 to $2,400 or more, and generic agency retainers of $600 to $2,500 that were never written for a women-only practice. It starts with the free privacy and visibility audit, so the first thing you receive is screenshots of what women searching privately find today, not an invoice. If the gap is not there, or your diary has no room, we will tell you plainly.",
+          "What nobody can promise is that a specific woman will book, or how any patient's rehabilitation will progress — that depends on your clinical work, your fees and your availability, and anyone guaranteeing outcomes in women's healthcare should not be trusted. What we can promise is the work: your female-only, private, consent-led care made visible where women search, their real fear answered in your approved words, a consultation step small and discreet enough to take, and monthly numbers that show exactly what arrived. Women in your city are searching in private tonight. Send us your practice details, and the first thing you will get back is the audit showing whether they can find you."
+        ]
+      }
+    ],
+    "service": "dignified-pelvic-health-booking-funnel",
+    "slug": "how-women-only-pelvic-health-practices-win-more-bookings",
+    "title": "How Women-Only Pelvic Health Practices Win More Bookings"
   }
 ];
 

@@ -5650,6 +5650,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you booking funnel for solo and small bilingual pediatric speech-therapy practices — local pages for Urdu, Punjabi and Arabic searches, a Google profile that states your languages clearly, parent-friendly landing pages, a free parent-consultation booking funnel and dignified therapist videos.",
     "slug": "bilingual-speech-booking-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Solo and small women-only pelvic-health physiotherapy practices in the US, UK and Canada — postpartum recovery, bladder leakage, pelvic pain, prolapse support and pregnancy preparation",
+      "Practices with open evaluation slots, a second clinician joining, or a waiting list they want to fill with the right patients",
+      "Clinicians who live on referrals today and have never bought marketing, but whose privacy and female-only care are invisible on Google",
+      "Owners who want confidential consultation bookings without learning local SEO, content and booking systems themselves"
+    ],
+    "deliverables": [
+      "A free privacy and visibility audit first — we search the way a woman searching privately searches and show you exactly what she finds today",
+      "Privacy-first local landing pages for the searches women really use — female pelvic floor physiotherapist, women's health physiotherapy, postpartum physio in your city",
+      "A Google Business Profile rebuild that states female clinician, private room, languages and assessment process clearly, with reviews requested the right way",
+      "Consent-led pages that answer the real fears honestly — what a first visit involves, that internal examination is never assumed, modest dress and prayer timing respected, a companion welcome — in your approved wording",
+      "A confidential consultation and evaluation booking funnel with discreet reminders, so a nervous woman can take one small step instead of phoning a busy reception desk",
+      "Dignified short videos of you, the clinician — introductions and first-visit explainers, never a patient — plus monthly reporting in plain numbers: searches, calls, consultations and evaluations booked"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "An empty serene private consultation room with two comfortable chairs, a small table with a blank notebook and cup of tea, and a closed door",
+        "caption": "Privacy is the product women are buying first. Our pages and videos show the closed door and the calm room — never a patient.",
+        "src": "/images/services/dignified-pelvic-health-booking-funnel-private-room.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Women decide on trust, privacy, distance, fees and your availability. What we build is the route to that decision: privacy-first local pages, a Google profile that states female clinician and private room, a confidential booking funnel and dignified clinician videos, reported in plain numbers.",
+        "q": "Can you guarantee new patients for our pelvic-health practice?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,500, plus a monthly retainer of $349 to $599 for local SEO, content and booking follow-up. It starts with a free privacy and visibility audit showing what women searching privately for pelvic-health care find when they look for you today.",
+        "q": "How much does the Dignified Pelvic Health Booking Funnel cost?"
+      },
+      {
+        "a": "Only if you have open evaluation slots, are hiring another clinician, or want a waiting list you control. The free audit checks that first. If your diary is genuinely full with no room to grow, we will say so plainly and you should not buy this funnel.",
+        "q": "Our practice is already busy or waitlisted. Is this still for us?"
+      },
+      {
+        "a": "Never. No patient photographs, videos, names or stories are used in any content we create. The videos feature you, the clinician — introductions and first-visit explainers in your own words — with your private room, folded towels and calm space doing the visual work instead of any patient.",
+        "q": "Do you film patients or use their stories in marketing?"
+      },
+      {
+        "a": "Generic agencies write sports and orthopaedic copy for large clinic groups and charge several times more. We build for solo and small women-only practices: consent-led assessment, modest dress, prayer timing and companion welcome written credibly, female clinician stated clearly on Google, and pricing a private practice can carry.",
+        "q": "How is this different from generic physiotherapy SEO?"
+      }
+    ],
+    "image": "/images/services/dignified-pelvic-health-booking-funnel-hero.jpg",
+    "imageAlt": "A female physiotherapist in a hijab seen from behind preparing a calm private women's health treatment room with a neatly made couch and folded blanket",
+    "imageCaption": "The clinical skill and the private room already exist. What is missing is the dignified visibility that lets a woman searching in private find you.",
+    "isNew": true,
+    "name": "Dignified Pelvic Health Booking Funnel for Women-Only Physiotherapy Practices",
+    "priceLabel": "$750–$1,500 build + $349–$599/mo",
+    "priceNote": "The one-time funnel build is $750–$1,500, plus a monthly retainer of $349–$599 for local SEO, privacy-first content and booking follow-up. Start with a free privacy and visibility audit — we show you what women searching privately find today.",
+    "problem": [
+      "It is late in Toronto, and a new mother is searching on her phone with the door closed: female pelvic floor physiotherapist near me. Months after her baby, she still leaks when she coughs, her back aches, and she has told almost no one — not because she does not want help, but because she cannot face explaining this to a male clinician in a busy mixed gym, or being examined without knowing exactly what will happen and what she can decline. Across the city sits exactly the practice she needs: a licensed women-only pelvic-health physiotherapist, private room, consent-led assessment, a companion welcome. But her Google profile never says female clinician, her website reads like every generic physio page about sports injuries, and there is no confidential way to book a first consultation. So the mother does nothing, again, and the clinician with open Thursday slots never learns she existed.",
+      "The demand behind that quiet search is documented and growing. The women's health rehabilitation market is forecast to grow from about $5.20 billion in 2025 to about $9.85 billion by 2035, driven by pelvic-floor disorder prevalence and falling stigma; postpartum rehabilitation is growing faster still. In a 2026 study of 200 women, 72.5% preferred in-person care with a female physiotherapist, naming modesty and same-sex provider as the real factor in taking up care. Private-pay economics are strong: a session commonly runs $100 to $250, an evaluation $150 to $350, and a course typically runs six to twelve sessions, so one new patient is worth roughly $800 to $2,400 or more to a practice. The women are searching. The question is whether they can find a practice that feels safe enough to book."
+    ],
+    "process": [
+      {
+        "text": "We search for your practice the way a woman searching privately would, check your Google profile, privacy wording and booking path, and show you the gap in plain screenshots. We also check your real capacity — open slots or a new clinician — before recommending anything.",
+        "title": "Free privacy and visibility audit"
+      },
+      {
+        "text": "Privacy-first local pages, consent-led first-visit pages, your rebuilt Google profile and the confidential consultation funnel, all in wording you approve. We never provide treatment or diagnosis and never promise outcomes — qualified bookings come straight to your licensed practice.",
+        "title": "We build the pages and booking funnel"
+      },
+      {
+        "text": "Short introduction and first-visit explainer videos featuring you, never a patient, plus local content each month. You see searches, calls, consultations and evaluations booked — and we adjust toward the patients you actually have room for.",
+        "title": "Clinician videos and monthly plain-number reporting"
+      }
+    ],
+    "proof": "Demand is not the question; dignified visibility is. Women's health rehabilitation is forecast to grow from about $5.20 billion in 2025 toward $9.85 billion by 2035 as stigma falls and women seek treatment earlier, and postpartum rehabilitation equipment alone is growing at over 10% a year. A 2026 study of 200 women found 72.5% preferred in-person care with a female physiotherapist, with modesty and same-sex provider the deciding factors. Private patients already pay $100 to $250 a session and $150 to $350 per evaluation, and a six-to-twelve-session course means one or two new patients cover this retainer. Generic physiotherapy agencies exist, but their starter-to-growth tiers run roughly $600 to $1,450 a month — solo cash-pay clinic estimates reach $1,200 to $2,500 — and their copy is sports-generic, written for clinic groups, not for a woman who has told no one she leaks. No privacy-specific specialist for women-only practices showed up in our research. That gap is the whole product, and the free audit lets you judge it on your own search results before paying anything.",
+    "related": [
+      "dignified-birth-funnel",
+      "muslim-therapist-funnel"
+    ],
+    "short": "Done-for-you booking funnel for solo and small women-only pelvic-health physiotherapy practices — privacy-first local pages, a Google profile that states female clinician and private room, confidential consultation booking and dignified clinician videos.",
+    "slug": "dignified-pelvic-health-booking-funnel"
   }
 ];
 
