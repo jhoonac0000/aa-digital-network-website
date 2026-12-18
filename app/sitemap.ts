@@ -157,6 +157,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/bilingual-speech-booking-funnel`, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-bilingual-speech-therapists-win-more-bookings`, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/dignified-pelvic-health-booking-funnel`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-women-only-pelvic-health-practices-win-more-bookings`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-women-only-pelvic-health-practices-win-more-bookings`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/faith-aware-aba-family-intake-funnel`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-bilingual-aba-clinics-win-family-intakes`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

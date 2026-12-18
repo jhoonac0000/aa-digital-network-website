@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-bilingual-aba-clinics-win-family-intakes">
+            <img className="card-img" src="/images/blog/how-bilingual-aba-clinics-win-family-intakes.jpg" alt="Muslim parents seen from behind walking together toward the bright glass entrance of a small modern therapy clinic in morning light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-bilingual-aba-clinics-win-family-intakes">How Bilingual ABA Clinics Win Family Intakes</Link></h3>
+            <p>Urdu- and Arabic-speaking parents are searching for ABA care that understands their family. Here is the intake funnel we build so they find your clinic.</p>
+            <p className="small"><Link href="/services/faith-aware-aba-family-intake-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-women-only-pelvic-health-practices-win-more-bookings">
             <img className="card-img" src="/images/blog/how-women-only-pelvic-health-practices-win-more-bookings.jpg" alt="A woman in a hijab seen from behind walking toward the bright entrance of a small women's health physiotherapy clinic in soft morning light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-women-only-pelvic-health-practices-win-more-bookings">How Women-Only Pelvic Health Practices Win More Bookings</Link></h3>

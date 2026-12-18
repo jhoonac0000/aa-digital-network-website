@@ -5728,6 +5728,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you booking funnel for solo and small women-only pelvic-health physiotherapy practices — privacy-first local pages, a Google profile that states female clinician and private room, confidential consultation booking and dignified clinician videos.",
     "slug": "dignified-pelvic-health-booking-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Independent bilingual ABA clinics in the US with Urdu- or Arabic-speaking staff, especially new locations with open slots to fill",
+      "Muslim-friendly clinics that already offer same-gender therapist options, halal meals or prayer-time respect, but never say so where parents search",
+      "Clinic owners who rely on referrals and waitlists today and have never bought marketing written for their families",
+      "Operators who want qualified family intakes without learning local SEO, bilingual content and intake systems themselves"
+    ],
+    "deliverables": [
+      "A free family visibility audit first — we search the way an Urdu- or Arabic-speaking parent searches and show you exactly what she finds today",
+      "Bilingual local landing pages for the searches parents really use — Arabic ABA therapy near me, Urdu-speaking ABA, autism clinic in your city",
+      "A Google Business Profile rebuild that states your languages, same-gender therapist options, halal meals and prayer-time respect clearly, with reviews requested the right way",
+      "Urdu and Arabic pages that answer the real fears honestly — what intake involves, how insurance authorisation works in plain words, parent training in their own language — in your approved wording",
+      "A free parent guide lead magnet, 'The first 30 days after diagnosis', plus a callback and intake booking funnel that sends family details only into your own secure, HIPAA-conscious system — never into chat apps",
+      "Dignified facility and staff-only videos — introductions and 'what intake looks like' explainers, never a child — plus monthly reporting in plain numbers: searches, guide downloads, callbacks and intakes booked"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "An empty, calm ABA therapy room with a small table, picture cards, wooden blocks and a soft mat in bright daylight",
+        "caption": "Parents are trusting you with their child. Our pages and videos show the calm room and your team — never a child, never a family story.",
+        "src": "/images/services/faith-aware-aba-family-intake-funnel-therapy-room.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Families decide on trust, language, distance, insurance and your open slots. What we build is the route to that decision: bilingual local pages, a Google profile that states your languages and faith-aware care, a parent guide and a callback intake funnel, reported in plain numbers.",
+        "q": "Can you guarantee new families for our ABA clinic?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000, plus a monthly retainer of $499 to $799 for local SEO, bilingual content and intake follow-up. It starts with a free family visibility audit showing what Urdu- and Arabic-speaking parents find when they search for ABA therapy in your city today.",
+        "q": "How much does the Faith-Aware ABA Family Intake Funnel cost?"
+      },
+      {
+        "a": "Only if you have open slots, a new location filling its caseload, or a waitlist you want to build with the right families. The free audit checks that first. If every seat is full with no room to grow, we will say so plainly and you should not buy this funnel.",
+        "q": "Our clinic is already waitlisted. Is this still for us?"
+      },
+      {
+        "a": "Never. No child is photographed, filmed or named in any content we create. Videos show your facility and staff only, and family health details go only into your own secure intake system — never into chat apps. Parents see a calm, dignified clinic they can trust with their child.",
+        "q": "Do you film children or use family stories in marketing?"
+      },
+      {
+        "a": "Generic ABA agencies write English-only copy for large chains and their full programmes can run $3,000 to $6,000 a month. We build for independent bilingual clinics: Urdu and Arabic pages, same-gender therapist options, halal meals and prayer-time respect written credibly, at pricing a growing clinic can carry.",
+        "q": "How is this different from generic ABA marketing agencies?"
+      }
+    ],
+    "image": "/images/services/faith-aware-aba-family-intake-funnel-hero.jpg",
+    "imageAlt": "A mother in a hijab seen from behind speaking with a welcoming staff member at the reception desk of a bright bilingual ABA clinic",
+    "imageCaption": "The bilingual team and the open slots already exist. What is missing is the visibility that lets a parent searching in Urdu or Arabic find you.",
+    "isNew": true,
+    "name": "Faith-Aware ABA Family Intake Funnel for Bilingual Autism Clinics",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a monthly retainer of $499–$799 for local SEO, bilingual content and intake follow-up. Start with a free family visibility audit — we show you what Urdu- and Arabic-speaking parents find today.",
+    "problem": [
+      "It is late in Chicago, and a mother is searching on her phone in Arabic after putting her son to bed: Arabic ABA therapy near me. The diagnosis came three weeks ago. She has a folder of papers she only half understands, an insurance letter she is afraid to open, and one quiet hope — a clinic where someone can explain the next steps in her own language, where she can ask about a female therapist, halal meals and prayer times without feeling she is asking too much. Across the city sits exactly that clinic: bilingual staff, open morning slots at a new location, a team that already serves families like hers. But its Google profile never mentions Arabic or Urdu, its website is English-only and written for referring doctors, and the only next step is a phone number that goes to voicemail. So she closes the tab, and the clinic with empty chairs never learns she existed.",
+      "The demand behind that quiet search is documented and growing. The CDC reported in April 2025 that autism now affects 1 in 31 eight-year-olds, up from 1 in 36. The number of children receiving ABA grew 189% between 2021 and 2025 in CMS data, BCBA job postings reached 132,307 in 2025, and the ABA market is forecast to grow from about $7.97 billion in 2025 to about $10.39 billion by 2031. New centres are opening now — and every new location has the same problem: a caseload to fill, quickly, with the right families. Agency-published benchmarks put one authorised ABA client's value in the tens of thousands of dollars a year, which means a single family intake can cover this retainer many times over. The families are searching. The question is whether they can find a clinic that speaks their language — literally and culturally."
+    ],
+    "process": [
+      {
+        "text": "We search for your clinic the way an Urdu- or Arabic-speaking parent would, check your Google profile, language pages and intake path, and show you the gap in plain screenshots. We also check your real capacity — open slots or a new location — before recommending anything.",
+        "title": "Free family visibility audit"
+      },
+      {
+        "text": "Bilingual local pages, the parent guide, your rebuilt Google profile and the callback intake funnel, all in wording you approve. We never provide therapy or diagnosis and never promise insurance approval — qualified family intakes come straight into your own secure system.",
+        "title": "We build the pages and intake funnel"
+      },
+      {
+        "text": "Short facility and staff introduction videos, never a child, plus bilingual local content each month. You see searches, guide downloads, callbacks and intakes booked — and we adjust toward the families you actually have room for.",
+        "title": "Staff videos and monthly plain-number reporting"
+      }
+    ],
+    "proof": "Demand is not the question; bilingual visibility is. Autism prevalence reached 1 in 31 eight-year-olds in the CDC's April 2025 report, children receiving ABA grew 189% from 2021 to 2025, and new centres keep opening — each one a clinic that must fill a caseload from zero. Clinics themselves prove the faith-aware demand is real: some already advertise Arabic programmes and mosque visits, others build their identity on gender-sensitive care, halal diet and prayer time. What does not exist is a specialist who brings those families to independent bilingual clinics. Generic ABA agencies write English-only, paid-ads-first programmes for large chains, with full programmes published at $3,000 to $6,000 a month. One authorised client is worth tens of thousands of dollars a year in agency-published benchmarks, so one family covers this retainer many times over. The honest limit: many clinics are waitlisted for months, so this funnel is only for clinics with open slots or a new location — and the free audit checks that before you pay anything.",
+    "related": [
+      "bilingual-speech-booking-funnel",
+      "muslim-therapist-funnel"
+    ],
+    "short": "Done-for-you family intake funnel for independent bilingual and Muslim-friendly ABA clinics — Urdu and Arabic local pages, a Google profile that states your languages, a free parent guide and a callback intake funnel into your own secure system.",
+    "slug": "faith-aware-aba-family-intake-funnel"
   }
 ];
 
