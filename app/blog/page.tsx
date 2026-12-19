@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-muslim-friendly-recovery-programs-win-confidential-intakes">
+            <img className="card-img" src="/images/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes.jpg" alt="An older Muslim couple seen from behind walking together toward the bright glass entrance of a small modern counselling centre" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes">How Muslim-Friendly Recovery Programs Win Confidential Intakes</Link></h3>
+            <p>Muslim families search for recovery help in private, at night, without shame. Here is the confidential intake funnel we build so they find your program.</p>
+            <p className="small"><Link href="/services/confidential-recovery-intake-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-bilingual-aba-clinics-win-family-intakes">
             <img className="card-img" src="/images/blog/how-bilingual-aba-clinics-win-family-intakes.jpg" alt="Muslim parents seen from behind walking together toward the bright glass entrance of a small modern therapy clinic in morning light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-bilingual-aba-clinics-win-family-intakes">How Bilingual ABA Clinics Win Family Intakes</Link></h3>

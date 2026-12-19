@@ -5806,6 +5806,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you family intake funnel for independent bilingual and Muslim-friendly ABA clinics — Urdu and Arabic local pages, a Google profile that states your languages, a free parent guide and a callback intake funnel into your own secure system.",
     "slug": "faith-aware-aba-family-intake-funnel"
+  }  ,
+  {
+    "audiences": [
+      "Licensed private Muslim-friendly or faith-integrated recovery programs — intensive outpatient, residential, sober-living and virtual cohorts — with beds or slots to fill",
+      "Programs that already offer halal meals, prayer space, same-gender groups or Urdu- and Arabic-speaking staff, but never say so where families search",
+      "Founders and directors who rely on referrals today and have never bought marketing written with modesty, confidentiality and family honour in mind",
+      "Operators who want qualified, confidential intakes without learning local SEO, privacy-first content and intake systems themselves"
+    ],
+    "deliverables": [
+      "A free confidential visibility audit first — we search the way a worried Muslim family searches and show you exactly what they find today",
+      "Privacy-first local landing pages for the searches families really use — Muslim addiction treatment near me, Islamic rehab, faith-based recovery in your city",
+      "A Google Business Profile rebuild that states your halal meals, prayer space, same-gender groups, family involvement and languages clearly, with reviews requested the right way",
+      "Shame-free pages that answer the real fears honestly — what intake involves, what confidentiality means in practice, how family is involved — in your approved wording, only for care you genuinely offer",
+      "A free family-guide lead magnet, 'The first step to helping someone you love, without shame', plus a confidential callback and intake booking funnel that sends health details only into your own secure system — never into chat apps",
+      "Dignified facility and clinician-only videos — introductions and 'what the first call looks like' explainers, never a patient — plus monthly reporting in plain numbers: searches, guide downloads, callbacks and intakes booked"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "An empty, calm group counselling room with a circle of armchairs, a teapot on a table and a folded prayer mat on a shelf",
+        "caption": "Families are trusting you with their most private struggle. Our pages and videos show the calm room and your clinicians — never a patient, never a story.",
+        "src": "/images/services/confidential-recovery-intake-funnel-group-room.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Families decide on trust, privacy, distance, cost and your available beds or slots. What we build is the confidential route to that decision: local pages, a Google profile that states your faith-aware care, a family guide and a private callback intake, reported in plain numbers.",
+        "q": "Can you guarantee admissions for our recovery program?"
+      },
+      {
+        "a": "The one-time funnel build is $1,500 to $2,500, plus a flat monthly retainer of $699 to $999 for local SEO, content and intake follow-up. It is flat-fee marketing only — never per lead and never per admission. It starts with a free confidential visibility audit of what families find today.",
+        "q": "How much does the Confidential Recovery Intake Funnel cost?"
+      },
+      {
+        "a": "Never. No patient is photographed, filmed, named or quoted in any content we create. Videos show your facility and clinicians only, and health details go only into your own secure intake system — never into chat apps. Families see a calm, dignified program that protects privacy before they ever call.",
+        "q": "Do you use patient photos, videos or recovery stories?"
+      },
+      {
+        "a": "Licensed private programs with beds or slots to fill: intensive outpatient, residential, sober-living and virtual recovery cohorts that genuinely offer Muslim-friendly care. Many UK services are NHS or free community-based with no marketing budget, so the honest fit is mainly US and Canadian private programs with real capacity.",
+        "q": "Which programs is this funnel actually for?"
+      },
+      {
+        "a": "Generic agencies write English-only, paid-ads-first copy and their retainers commonly run $3,000 to $8,000 a month. We write shame-free, faith-literate pages — halal meals, prayer space, same-gender groups, family involvement — for smaller Muslim-friendly programs, at flat pricing they can carry, with no patient brokering ever.",
+        "q": "How is this different from generic treatment marketing agencies?"
+      }
+    ],
+    "image": "/images/services/confidential-recovery-intake-funnel-hero.jpg",
+    "imageAlt": "A woman in a hijab seen from behind speaking quietly with a staff member at the reception desk of a calm private recovery centre",
+    "imageCaption": "The faith-aware care and the open slots already exist. What is missing is the confidential visibility that lets a searching family find you.",
+    "isNew": true,
+    "name": "Confidential Recovery Intake Funnel for Muslim-Friendly Addiction Recovery Programs",
+    "priceLabel": "$1,500–$2,500 build + $699–$999/mo flat fee",
+    "priceNote": "The one-time funnel build is $1,500–$2,500, plus a flat monthly retainer of $699–$999 for local SEO, content and intake follow-up. Flat fee only — never per lead or per admission. Start with a free confidential visibility audit.",
+    "problem": [
+      "It is past midnight in Houston, and a father is searching on his phone with the screen brightness turned down: Muslim addiction treatment near me. His son has promised to stop three times. The family has told nobody — not the relatives, not the mosque, not even the younger children. What he is looking for is very specific: a licensed program where the food is halal, where his son can pray without explaining himself, where groups are same-gender, where someone on staff might speak Urdu or Arabic, and where the first conversation can happen quietly, without shame. Across the same city sits exactly that program: an intensive outpatient centre with open evening slots, Muslim-friendly care built into its daily routine, clinicians who understand tawba and family honour. But its Google profile never says any of that. Its website reads like every generic treatment chain, and the only next step is a loud phone number and a form asking for details the family is not ready to type. So he closes the tab, and the program with empty chairs never learns he existed.",
+      "The need behind that quiet search is documented and growing. A January 2026 report from ISPU and the Stanford Muslim Mental Health Lab found that American Muslims seeking substance-use care often could not find culturally and religiously sensitive treatment, and called Muslim-centred addiction resources an urgent need. The substance-abuse treatment market is forecast to grow from about $12.38 billion in 2026 to about $16.07 billion by 2031, while tens of millions of people who need treatment never reach it — that treatment gap is the demand. New Muslim-specific programs are launching now, from virtual recovery cohorts to faith-integrated outpatient centres, and every one of them faces the same problem: beds and slots to fill, with families who search in private and decide on trust. Agency-published benchmarks put the cost of one admission at $1,500 to $3,500 in marketing spend alone, which means a single appropriate admission can cover months of this retainer. The families are searching. The question is whether they can find a program that understands them."
+    ],
+    "process": [
+      {
+        "text": "We search for your program the way a Muslim family would at midnight, check your Google profile, local pages and intake path, and show you the gap in plain screenshots. We also check your real capacity — open beds or slots — before recommending anything.",
+        "title": "Free confidential visibility audit"
+      },
+      {
+        "text": "Privacy-first local pages, the family guide, your rebuilt Google profile and the confidential callback intake funnel, all in wording you approve. We never provide treatment or diagnosis and never promise recovery outcomes — qualified intakes come straight into your own secure system.",
+        "title": "We build the pages and intake funnel"
+      },
+      {
+        "text": "Short facility and clinician introduction videos, never a patient, plus local content each month. You see searches, guide downloads, callbacks and intakes booked — and we adjust toward the families you actually have room for.",
+        "title": "Clinician videos and monthly plain-number reporting"
+      }
+    ],
+    "proof": "Demand is not the question; confidential visibility is. The ISPU and Stanford Muslim Mental Health Lab report of January 2026 describes an urgent need for Muslim-centred addiction resources, the treatment market keeps growing toward $16.07 billion by 2031, and new Muslim-specific programs keep launching — each one a program that must fill beds and slots from zero. Generic treatment agencies exist, but they write English-only, paid-ads-first copy for large chains, with retainers commonly published at $3,000 to $8,000 a month and a cost per admission of $1,500 to $3,500. None of them write credibly about halal meals, prayer, same-gender groups and family honour. The honest limits: many UK services are NHS or free community-based with no marketing budget, so the real buyer is a US or Canadian private program with capacity; and this is flat-fee marketing for licensed programs only — never per lead, never per admission, never a treatment or recovery-outcome claim.",
+    "related": [
+      "muslim-therapist-funnel",
+      "dignified-family-law-consultation-funnel"
+    ],
+    "short": "Done-for-you confidential intake funnel for licensed Muslim-friendly recovery programs — privacy-first local pages, a Google profile that states your faith-aware care, a family guide and a private callback intake into your own secure system.",
+    "slug": "confidential-recovery-intake-funnel"
   }
 ];
 
