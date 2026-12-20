@@ -8266,6 +8266,101 @@ export const ARTICLES: Article[] = [
     "service": "confidential-recovery-intake-funnel",
     "slug": "how-muslim-friendly-recovery-programs-win-confidential-intakes",
     "title": "How Muslim-Friendly Recovery Programs Win Confidential Intakes"
+  }  ,
+  {
+    "excerpt": "Yemeni coffee houses own the late-night hours nobody else wants. Here is the launch and local funnel we build so your city finds your café at 11 p.m.",
+    "extraImages": [
+      {
+        "after": "The launch that fills opening week",
+        "alt": "A glass of Adeni chai, a brass dallah, dates and pistachio pastry on a tray on a café table at night, a phone lying face-down beside it",
+        "caption": "Adeni chai, qishr, pastry and a room that stays open: the funnel turns that offer into searches won, reviews gathered and tables filled.",
+        "src": "/images/blog/how-yemeni-coffee-houses-win-late-night-customers-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Nightly trade depends on your location, menu, prices, service and the community around you. What we build is the route to that trade: a Google profile and local pages that win the late-night searches, a grand-opening campaign, reviews gathered the right way, Ramadan hours pages and monthly short videos, reported in plain numbers.",
+        "q": "Can you guarantee our café will be full every night?"
+      },
+      {
+        "a": "The one-time launch package is $999 to $1,999 per location — grand-opening campaign, Google Business Profile, local pages, review system and your first videos — plus a monthly retainer of $399 to $699 per location for local SEO, twelve short videos a month and reporting. It starts with a free late-night visibility audit of what customers find today.",
+        "q": "How much does the Late-Night Café Launch & Local Funnel cost?"
+      },
+      {
+        "a": "Yes. We build your local presence inside your franchisor's brand rules — your city pages, your Google profile, your opening campaign and your videos all follow the guidelines you give us. Staying inside those rules remains your responsibility as the franchisee, and we flag anything that might conflict before it is published. We never sell franchises and never promise investment returns; this is marketing for your location only.",
+        "q": "We are a franchise location. Can you work within brand guidelines?"
+      },
+      {
+        "a": "Only with clear consent, and never by default. Most videos need no customers at all: the dallah pour, Adeni chai being made, pistachio latte art, pastry coming out of the oven, the room at night. Where people appear, they are your team, or customers who have agreed to be filmed. A family-friendly, alcohol-free room is the product — we show it with respect.",
+        "q": "Do you film our customers for the videos?"
+      },
+      {
+        "a": "Generic agencies run a burger-and-pizza playbook, with published grand-opening packages from about $4,995 and retainers from about $2,895 a month. Their copy never mentions Adeni chai, qishr, Ramadan hours or an alcohol-free family room, because they do not know this world. We build only for halal and Muslim-led businesses, so the late-night daypart, the Ramadan rush and the family positioning are written credibly from the first line, at pricing a single location can carry.",
+        "q": "How is this different from generic restaurant marketing agencies?"
+      }
+    ],
+    "image": "/images/blog/how-yemeni-coffee-houses-win-late-night-customers.jpg",
+    "imageAlt": "A Muslim family seen from behind walking together at night toward the warm glass entrance of a small coffee house",
+    "imageCaption": "The family walking toward your door searched first. The cafés they find are the ones Google can actually see at night.",
+    "related": [
+      {
+        "slug": "how-halal-food-businesses-get-found-first",
+        "title": "How Halal Food Businesses Get Found First on Google"
+      },
+      {
+        "slug": "how-halal-caterers-win-more-event-bookings",
+        "title": "How Halal Caterers Win More Event Bookings"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A Yemeni coffee house or Muslim chai café wins late-night customers by becoming findable at the hour it was built for, not by buying generic restaurant marketing. That means a Google Business Profile with correct late hours, a real menu and fresh photos; local pages for searches like coffee near me open late, chai near me and late night cafe near me; a grand-opening campaign that builds a first-hundred-customers list before the doors open; Ramadan special-hours pages ready before the month begins; a review system that gathers proof every week; and twelve short videos a month showing the dallah pour, the Adeni chai and the room at night. That is exactly the launch and local funnel we build and run for franchisees and independents, so you can stay focused on the room while the city learns your name.",
+          "This article is written for owners opening or running Yemeni coffee houses, karak and Adeni chai cafés and Muslim-led late-night cafés in the US, UK and Canada. We will show you the search your future customers are already making at 11 p.m., why generic agencies cannot write this funnel credibly, what we build page by page, what the monthly retainer does, and what it costs — including the honest limits. We do not sell franchises, we never promise investment returns or a full room every night, and customers are filmed only with consent. What we do is bring your location the local visibility its late hours deserve, reported in plain numbers."
+        ]
+      },
+      {
+        "heading": "The search your future customers are already making",
+        "paragraphs": [
+          "Picture the customers this funnel is built for. A group of friends after taraweeh. A family that has finished dinner and wants chai and something sweet without alcohol anywhere near the table. Students who study better at midnight than at noon. A couple who want one quiet hour that is not a bar and not a fast-food counter. At 11 p.m., one of them searches: coffee near me open late. Then chai near me. Then late night cafe near me. They are not comparing bean origins or reading franchise brochures. They are looking for a warm, family-friendly, alcohol-free room that is actually open, with Adeni chai, qishr, karak, pastry and somewhere to sit until midnight. If your café is that room but Google shows old hours, four reviews and a blurry menu photo, they will drive to whichever place Google showed them — and your busiest hour will pass with empty tables.",
+          "That search is growing, and the numbers now say so plainly. The Food Institute reported in December 2026, using MenuData.ai data, that Yemeni cafés in the US have grown 352% since the end of 2023, including 93% growth in 2025 alone. Ninety-four percent of Yemeni cafés stay open after 8 p.m. and 68% until midnight, while only about 14% of ordinary specialty cafés are open after 8 p.m. — this segment has created a late-night daypart that the morning commuter café never wanted. Six large Yemeni chains grew about 50% in 2025 to 136 locations, Dearborn's three best-known chains alone account for 121 stores across 14 states, and the franchise pipeline keeps moving: one major brand reported 59 locations with more than 250 in development by July 2026. Gallup adds the wider tailwind: only 54% of US adults now drink alcohol, the lowest level in ninety years, so an alcohol-free late-night room appeals far beyond the Muslim community.",
+          "Here is the gap we see in audit after audit. The owner has invested in the fit-out, the dallahs, the pastry case and a team that can stay open past midnight. The franchisor, where there is one, supplied a brand, a menu and a training manual. But nobody supplied local customers. The Google profile was claimed late or never, the hours still say the café closes at nine, the opening was announced only to people who already follow the owner, and Ramadan — the month when these rooms can run until 3 a.m. and take their biggest nights of the year — arrives with no hours page, no suhoor offer and no way for a searching family to know the café is open. Meanwhile the franchise economics are serious: disclosure summaries for one major brand put the investment at $375,000 to $584,000 with franchised cafés averaging about $942,000 in annual gross sales. An investment of that size deserves marketing built for the night, not a generic agency's lunch-hour playbook."
+        ]
+      },
+      {
+        "heading": "Why generic agencies cannot write this funnel",
+        "paragraphs": [
+          "Generic restaurant-marketing agencies exist, and some are effective for burger, pizza and brunch chains. Their model is built around daytime trade, delivery apps and discount campaigns, with published grand-opening packages starting around $4,995 and acquisition retainers from about $2,895 a month; even an ordinary single-location local agency commonly charges $1,000 to $3,000 a month. For a franchisee who has just funded a fit-out, that pricing is heavy — and the copy is worse than the price. Their templates have no Adeni chai, no qishr, no dallah, no Ramadan timings, no iftar-to-suhoor rhythm and no understanding of why an alcohol-free, family-friendly room is the whole point. A secular agency writing from a template cannot produce that credibly, and your customers can tell within one paragraph.",
+          "Because the copy that wins these customers is culturally literate copy. It names the drinks correctly and explains them warmly to the curious neighbour who has never tried qishr. It states clearly — only where true — that the room is alcohol-free and family-friendly, that groups can book the corner after taraweeh, that catering trays of chai and pastry can be ordered for a gathering. It treats Ramadan as the peak season it is, with hours and offers published before the month begins, not improvised in the second week. And it never films customers without consent or turns a family's evening into advertising. That is the gap this funnel is built to fill, at pricing a single location can carry, inside your franchisor's brand guidelines where you have them."
+        ]
+      },
+      {
+        "heading": "The launch that fills opening week",
+        "paragraphs": [
+          "The heart of the funnel is a launch that starts before the doors open. In the weeks before opening, we publish teaser short videos — the room being built, the first dallah pour, the pastry case filling — and an opening-week offer page that collects a first-hundred-customers list: names and phone numbers of people in your city who want to be told the opening date. Your Google Business Profile is built and verified with correct late hours, categories, menu and photos, so that from day one the searches coffee near me open late and chai near me can actually return your café. Local pages for your city and neighbourhood answer the questions customers really type, in wording you approve and inside your brand rules.",
+          "Around the launch, we build the pages that make your café the obvious answer all year. A Ramadan special-hours page, prepared before the month, with iftar and post-taraweeh hours, suhoor offers and family seating, refreshed again for Eid. A catering and private-gathering page with one small inquiry step that lands in your WhatsApp — trays for an office, a majlis, a wedding morning — because one catering order can equal a quiet evening's till. A review system that asks happy customers at the right moment, in the right way, and answers every review in your voice, so your rating and review count climb steadily instead of depending on chance. And dignified short videos every month: the pour, the chai, the pistachio latte, the pastry, the lanterns at midnight — your team, or customers who have agreed to be filmed, never anyone by default.",
+          "Then the numbers are kept plain. Every month you see searches, calls, direction requests, reviews gathered, catering inquiries and which videos and pages actually brought people in. We adjust toward the nights and offers that fill tables — a Thursday study crowd, a Friday family rush, the last ten nights of Ramadan — instead of reporting vanity metrics. When you open a second location, the funnel extends to it: new profile, new city pages, same trusted voice, launched the same proven way instead of from zero."
+        ]
+      },
+      {
+        "heading": "What the retainer does every month",
+        "paragraphs": [
+          "The launch gets you found; the retainer keeps you found and keeps the room filling. Each month we publish twelve short videos, keep your Google profile active and accurate, add local content around the questions your city is asking, gather and answer reviews, and prepare the next peak before it arrives — Ramadan, Eid, graduation season, winter nights. Opening week is an event; a late-night café is a habit, and habits are built by being visible every week at the hour people search.",
+          "Just as important is what the retainer never does. We never sell franchises and never promise investment returns or a full room every night — trade depends on your location, menu, prices and service, and anyone guaranteeing it should not be trusted. We never film customers without consent, and every claim on your pages comes from your own approved wording. Staying inside your franchisor's brand guidelines remains your responsibility as franchisee, and we flag anything that might conflict before it is published. And we are honest about fit: this funnel is for owners who genuinely trade late and want the night and Ramadan peaks worked properly. The free audit checks that first, before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Late-Night Café Launch & Local Funnel is a one-time launch package of $999 to $1,999 per location — grand-opening campaign, first-hundred-customers list, rebuilt Google profile, late-night local pages, Ramadan hours page, review system, WhatsApp catering funnel and your first videos — plus a monthly retainer of $399 to $699 per location for local SEO, twelve short videos a month, reviews and reporting. Set that against your own arithmetic: franchise disclosure summaries put a major brand's investment at $375,000 to $584,000 with average franchised sales around $942,000 a year, while generic agencies publish grand-opening packages from about $4,995 and retainers from about $2,895 a month. It starts with the free late-night visibility audit, so the first thing you receive is screenshots of what customers searching at 11 p.m. find today, not an invoice.",
+          "What nobody can promise is that a specific night will be full, or what your location will return on its investment — that depends on your site, your team and your community, and anyone guaranteeing returns on a café should not be trusted. What we can promise is the work: your late hours made visible where customers search at night, your opening launched to a list instead of to chance, your Ramadan peaks prepared before the month begins, reviews gathered every week, and monthly numbers that show exactly what arrived. Customers in your city are searching tonight for a room like yours. Send us your café details, and the first thing you will get back is the audit showing whether they can find you — with the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "late-night-cafe-launch-funnel",
+    "slug": "how-yemeni-coffee-houses-win-late-night-customers",
+    "title": "How Yemeni Coffee Houses Win Late-Night Customers"
   }
 ];
 

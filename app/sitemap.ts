@@ -161,6 +161,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/faith-aware-aba-family-intake-funnel`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-bilingual-aba-clinics-win-family-intakes`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/confidential-recovery-intake-funnel`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/late-night-cafe-launch-funnel`, lastModified: "2026-12-20", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-yemeni-coffee-houses-win-late-night-customers`, lastModified: "2026-12-20", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

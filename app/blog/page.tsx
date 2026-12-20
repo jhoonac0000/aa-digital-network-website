@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-yemeni-coffee-houses-win-late-night-customers">
+            <img className="card-img" src="/images/blog/how-yemeni-coffee-houses-win-late-night-customers.jpg" alt="A Muslim family seen from behind walking together at night toward the warm glass entrance of a small coffee house" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-yemeni-coffee-houses-win-late-night-customers">How Yemeni Coffee Houses Win Late-Night Customers</Link></h3>
+            <p>Yemeni coffee houses own the late-night hours nobody else wants. Here is the launch and local funnel we build so your city finds your café at 11 p.m.</p>
+            <p className="small"><Link href="/services/late-night-cafe-launch-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-muslim-friendly-recovery-programs-win-confidential-intakes">
             <img className="card-img" src="/images/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes.jpg" alt="An older Muslim couple seen from behind walking together toward the bright glass entrance of a small modern counselling centre" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-muslim-friendly-recovery-programs-win-confidential-intakes">How Muslim-Friendly Recovery Programs Win Confidential Intakes</Link></h3>
