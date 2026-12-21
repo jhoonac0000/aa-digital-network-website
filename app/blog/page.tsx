@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-wudu-station-suppliers-win-institutional-quote-requests">
+            <img className="card-img" src="/images/blog/how-wudu-station-suppliers-win-institutional-quote-requests.jpg" alt="A facilities manager seen from behind walking with a clipboard down a bright modern institutional corridor toward a warm glass entrance" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-wudu-station-suppliers-win-institutional-quote-requests">How Wudu Station Suppliers Win Institutional Quote Requests</Link></h3>
+            <p>Hospitals, universities and airports are building prayer rooms now. Here is the B2B quote funnel we build so their estates teams find your wudu units first.</p>
+            <p className="small"><Link href="/services/prayer-room-b2b-quote-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-yemeni-coffee-houses-win-late-night-customers">
             <img className="card-img" src="/images/blog/how-yemeni-coffee-houses-win-late-night-customers.jpg" alt="A Muslim family seen from behind walking together at night toward the warm glass entrance of a small coffee house" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-yemeni-coffee-houses-win-late-night-customers">How Yemeni Coffee Houses Win Late-Night Customers</Link></h3>

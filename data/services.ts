@@ -5962,6 +5962,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you grand-opening and local funnel for Yemeni coffee houses, karak and Adeni chai cafés and Muslim-led late-night cafés — Google profile, late-night local pages, Ramadan hours, reviews, catering inquiries and twelve short videos a month.",
     "slug": "late-night-cafe-launch-funnel"
+  },
+  {
+    "audiences": [
+      "Wudu and ablution unit suppliers whose website is a product catalogue, winning orders by reputation while hospital, university and airport searches go unanswered",
+      "Multi-faith and quiet-room fit-out companies that need sector pages — healthcare, higher education, offices, schools, airports — written in each buyer's own language",
+      "Commercial washroom refit plumbers and installers who can fit ablution facilities but have no route to the facilities managers specifying them",
+      "Suppliers preparing for the pre-Ramadan facilities rush, when estates teams review prayer provision and want quotes before the month begins"
+    ],
+    "deliverables": [
+      "A free quote-funnel audit first — we search the way a facilities manager searches, check your sector pages and quote route, and show you the gap in plain screenshots",
+      "Sector landing pages for the searches that carry budgets — wudu station for workplace, ablution facilities for hospitals, prayer room for universities, offices, schools and airports — each written for that buyer's space, users and approval process",
+      "A free Prayer Room Readiness Check as your lead magnet: a two-minute form covering space, plumbing, user numbers and privacy needs, so an estates manager can scope a project before speaking to anyone",
+      "A quote-request funnel that gathers what you actually need to price a job — sector, site, units, installation, timescale — and delivers it straight to you, qualified and in your name",
+      "Before-and-after installation short videos and case-study pages from your completed rooms, filmed empty or with written permission only, so the next estates manager sees proof, not a catalogue",
+      "Monthly reporting in plain numbers: searches, readiness checks completed, quote requests by sector, and which pages produced them — so you see exactly what the funnel earns"
+    ],
+    "extraImages": [
+      {
+        "after": "problem",
+        "alt": "A serene multi-faith prayer and quiet room with soft carpet, a bench, shoe rack, geometric wall panel and folded prayer mats on a shelf",
+        "caption": "A finished multi-faith room is the proof an estates team wants to see. Our sector pages and case studies put your completed rooms in front of the next buyer.",
+        "src": "/images/services/prayer-room-b2b-quote-funnel-room.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Institutional buying runs on budgets, estates plans and tender cycles that nobody controls. What we build is the route to those buyers: sector pages that match how facilities managers search, a two-minute readiness check, a quote funnel that captures the details you need, and monthly reporting that shows exactly what arrived and from where.",
+        "q": "Can you guarantee a number of quote requests every month?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000 — sector landing pages, the Prayer Room Readiness Check, the quote-request funnel and your first installation videos — plus a monthly retainer of $399 to $699 for content, search visibility and reporting. Where it suits a supplier better, we can instead agree $75 to $150 per qualified quote request. It starts with a free quote-funnel audit.",
+        "q": "How much does the Prayer Room B2B Quote Funnel cost?"
+      },
+      {
+        "a": "No. We are a marketing service, not a hardware supplier or installer, and we never handle your products, your installation work or your customer contracts. Every qualified quote request goes straight to you, in your name, for you to price and fulfil. We also give no legal or Equality Act advice — we bring facilities and estates teams to your door with their requirements already gathered.",
+        "q": "Do you sell or install wudu units yourselves?"
+      },
+      {
+        "a": "Yes — this funnel exists because suppliers in this niche are small. The best-known names employ a handful of people, sell through a catalogue-style website and win work by reputation and word of mouth. A retainer that a single multi-unit hospital, university or airport order can repay many times over is priced for exactly that reality, and the free audit shows the gap before any money changes hands.",
+        "q": "We are a small supplier. Is this built for companies our size?"
+      },
+      {
+        "a": "Generic agencies chase washroom brands and building contractors; a faith-facilities niche is simply not on their radar, and their copy shows it. They cannot write credibly about privacy, gender separation, qibla direction, shoe storage or why washing feet in a hand basin is a health-and-safety problem. We build only for halal and Muslim-led businesses, so that literacy is in the first line, not learned on your budget.",
+        "q": "How is this different from a generic B2B or construction marketing agency?"
+      }
+    ],
+    "image": "/images/services/prayer-room-b2b-quote-funnel-hero.jpg",
+    "imageAlt": "A clean modern commercial ablution area with a row of white wudu washing units, foot-washing basins, a wooden bench and shoe-storage shelves",
+    "imageCaption": "The units, the bench and the shoe storage already exist in your catalogue. What is missing is the route that brings an estates manager to them.",
+    "isNew": true,
+    "name": "Prayer Room B2B Quote Funnel for Wudu Station and Multi-Faith Room Suppliers",
+    "priceLabel": "$1,000–$2,000 build + $399–$699/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a monthly retainer of $399–$699 for sector content, search visibility and reporting — or, where it suits you better, $75–$150 per qualified quote request. Start with a free quote-funnel audit of what facilities managers find today.",
+    "problem": [
+      "Somewhere in London this month, an estates manager at a hospital trust is writing a business case. Muslim staff and patients are washing their feet in hand basins — a dignity problem, a slip hazard and an infection-control headache — and the chaplaincy team has asked, again, for a proper ablution facility beside the multi-faith room. She searches the way every facilities manager searches: wudu station for workplace, ablution facilities for hospitals, prayer room fit out. What she finds is a handful of small suppliers with catalogue websites written like price lists, no page that speaks to a hospital, no guidance on space or plumbing, and a contact form that asks for nothing but a name and an email. She bookmarks two, means to call, and the project slips another quarter. The supplier who could have quoted for four units never learns she existed.",
+      "That search is happening more often, because institutions are building these rooms now. Seattle-Tacoma Airport opened a second interfaith room with foot-washing and a qibla inlay in June 2026; Leeds Bradford Airport opened a landside multi-faith room in February 2026 with airside ablution planned; Harvard designated a permanent Muslim prayer room with a foot-washing station in fall 2025; the University of Manitoba opened a multi-faith centre with ablution spaces in December 2025. In the UK, one established wudu supplier already lists the NHS, Tesco, Primark and major property firms among its customers, a Southampton hospital installed four units in 2025, and a London university fitted three seated units. A 2025 survey of UK Muslim physicians found 69% had difficulty praying at work and 28% felt inadequately accommodated. The buyers are estates teams with budgets. The suppliers are small specialists whose marketing never reaches them."
+    ],
+    "process": [
+      {
+        "text": "We search the way an estates manager searches — wudu station for workplace, ablution facilities for hospitals, prayer room fit out — check your pages, your quote route and your proof, and show you the gap in plain screenshots before recommending anything.",
+        "title": "Free quote-funnel audit"
+      },
+      {
+        "text": "Landing pages for hospitals, universities, offices, schools and airports, the two-minute Prayer Room Readiness Check, and a quote funnel that captures sector, space, plumbing and timescale. We never sell or install hardware and give no legal advice — qualified requests go straight to you.",
+        "title": "We build the sector pages and funnel"
+      },
+      {
+        "text": "Before-and-after videos and case studies from your finished rooms, filmed empty or with written permission, plus monthly numbers: searches, readiness checks, quote requests by sector. We adjust toward the sectors actually asking, including the pre-Ramadan facilities rush.",
+        "title": "Installation proof and plain-number reporting"
+      }
+    ],
+    "proof": "The demand is documented in openings, not opinions. Airports, universities and hospitals opened or upgraded interfaith and ablution facilities through 2025 and 2026 — Seattle-Tacoma, Leeds Bradford, Harvard and the University of Manitoba among them — and established UK suppliers already serve NHS trusts, national retailers and property firms, with multi-unit hospital and university installations completed in 2025. A 2025 survey of UK Muslim physicians found 69% struggled to pray at work and 28% felt inadequately accommodated, which is the pressure estates teams are responding to. The economics favour a funnel: units start around £299 plus VAT, premium and triple-trough models reach roughly £1,680 to £1,895 plus VAT with installation from about £99, so one multi-unit institutional order is worth thousands and a small number of quote requests repays a retainer. Generic B2B and construction agencies chase washroom brands and contractors; no specialist marketing competitor for wudu and prayer-room suppliers shows up in search. The honest limits: we do not sell or install hardware, give no legal or Equality Act advice, and guarantee no number of quote requests — this is a qualified route to institutional buyers, reported plainly.",
+    "related": [
+      "website-development",
+      "halal-local-seo"
+    ],
+    "short": "Done-for-you B2B quote funnel for wudu and ablution unit suppliers, multi-faith room fit-out companies and commercial washroom refit installers — sector landing pages, a Prayer Room Readiness Check, qualified quote requests and installation videos.",
+    "slug": "prayer-room-b2b-quote-funnel"
   }
 ];
 

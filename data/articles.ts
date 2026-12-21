@@ -8361,6 +8361,101 @@ export const ARTICLES: Article[] = [
     "service": "late-night-cafe-launch-funnel",
     "slug": "how-yemeni-coffee-houses-win-late-night-customers",
     "title": "How Yemeni Coffee Houses Win Late-Night Customers"
+  },
+  {
+    "excerpt": "Hospitals, universities and airports are building prayer rooms now. Here is the B2B quote funnel we build so their estates teams find your wudu units first.",
+    "extraImages": [
+      {
+        "after": "The funnel we build, page by page",
+        "alt": "A supplier office desk with a laptop showing a blurred enquiry form, a washroom floor plan, tape measure, tile samples and a chrome tap fitting",
+        "caption": "Space, plumbing, users, privacy: the readiness check gathers what you need to price a job, before the first phone call.",
+        "src": "/images/blog/how-wudu-station-suppliers-win-institutional-quote-requests-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Institutional buying runs on budgets, estates plans and tender cycles that nobody controls. What we build is the route to those buyers: sector pages that match how facilities managers search, a two-minute readiness check, a quote funnel that captures the details you need, and monthly reporting that shows exactly what arrived and from where.",
+        "q": "Can you guarantee a number of quote requests every month?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000 — sector landing pages, the Prayer Room Readiness Check, the quote-request funnel and your first installation videos — plus a monthly retainer of $399 to $699 for content, search visibility and reporting. Where it suits a supplier better, we can instead agree $75 to $150 per qualified quote request. It starts with a free quote-funnel audit.",
+        "q": "How much does the Prayer Room B2B Quote Funnel cost?"
+      },
+      {
+        "a": "No. We are a marketing service, not a hardware supplier or installer, and we never handle your products, your installation work or your customer contracts. Every qualified quote request goes straight to you, in your name, for you to price and fulfil. We also give no legal or Equality Act advice — we bring facilities and estates teams to your door with their requirements already gathered.",
+        "q": "Do you sell or install wudu units yourselves?"
+      },
+      {
+        "a": "Yes — this funnel exists because suppliers in this niche are small. The best-known names employ a handful of people, sell through a catalogue-style website and win work by reputation and word of mouth. A retainer that a single multi-unit hospital, university or airport order can repay many times over is priced for exactly that reality, and the free audit shows the gap before any money changes hands.",
+        "q": "We are a small supplier. Is this built for companies our size?"
+      },
+      {
+        "a": "Generic agencies chase washroom brands and building contractors; a faith-facilities niche is simply not on their radar, and their copy shows it. They cannot write credibly about privacy, gender separation, qibla direction, shoe storage or why washing feet in a hand basin is a health-and-safety problem. We build only for halal and Muslim-led businesses, so that literacy is in the first line, not learned on your budget.",
+        "q": "How is this different from a generic B2B or construction marketing agency?"
+      }
+    ],
+    "image": "/images/blog/how-wudu-station-suppliers-win-institutional-quote-requests.jpg",
+    "imageAlt": "A facilities manager seen from behind walking with a clipboard down a bright modern institutional corridor toward a warm glass entrance",
+    "imageCaption": "The estates manager walking this corridor has a budget, a deadline and a search bar. The suppliers she finds are the ones whose pages answer her sector.",
+    "related": [
+      {
+        "slug": "how-halal-food-businesses-get-found-first",
+        "title": "How Halal Food Businesses Get Found First on Google"
+      },
+      {
+        "slug": "why-local-businesses-lose-customers-on-google",
+        "title": "Why Local Businesses Lose Customers on Google"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer first",
+        "paragraphs": [
+          "A wudu station or multi-faith room supplier wins institutional quote requests by becoming findable in the language facilities managers actually search in, not by printing a better catalogue. That means sector landing pages for wudu station for workplace, ablution facilities for hospitals and prayer rooms for universities, offices, schools and airports; a free Prayer Room Readiness Check that lets an estates manager scope space, plumbing, users and privacy in two minutes; a quote-request funnel that gathers everything you need to price a job and delivers it straight to you; and before-and-after installation videos and case studies that prove your finished rooms. That is exactly the B2B quote funnel we build and run for small specialist suppliers and installers, so the next hospital, campus or airport project finds you before it finds a general washroom brand.",
+          "This article is written for wudu and ablution unit suppliers, multi-faith room fit-out companies and commercial washroom refit installers in the UK, US and Canada. We will show you the search your institutional buyers are already making, why generic B2B agencies cannot write this funnel credibly, what we build page by page, what the monthly retainer does, and what it costs — including the honest limits. We do not sell or install hardware, we give no legal or Equality Act advice, and we guarantee no number of quote requests. What we do is bring qualified facilities and estates teams to your door with their requirements already gathered, reported in plain numbers."
+        ]
+      },
+      {
+        "heading": "The search your institutional buyers are already making",
+        "paragraphs": [
+          "Picture the buyer this funnel is built for. She manages estates at a hospital trust, a university or a large office campus. Muslim staff, students or patients are washing their feet in hand basins before prayer — undignified for them, a slip and infection-control problem for her — and the chaplaincy or staff network has asked, politely and repeatedly, for a proper ablution facility beside the multi-faith room. A budget line exists, or can be argued for. So she searches: wudu station for workplace. Ablution facilities for hospitals. Prayer room fit out. She is not browsing a catalogue for fun; she is building a business case, and she needs a supplier who understands her sector, her space constraints, her privacy requirements and her approval process. What she usually finds is a small supplier's price-list website, a PDF with no hospital page, and a contact form that asks for nothing she can use. She bookmarks it, means to call, and the project slips another quarter.",
+          "That search is getting more common because institutions are building these rooms now, in public. Seattle-Tacoma Airport opened a second interfaith room with foot-washing and a qibla inlay in June 2026. Leeds Bradford Airport opened a landside multi-faith room in February 2026, with airside ablution planned to follow. Harvard designated a permanent Muslim prayer room with a foot-washing station in fall 2025, and the University of Manitoba opened a new multi-faith centre with ablution spaces in December 2025. In the UK, an established wudu supplier already lists the NHS, Tesco, Primark, Holland & Barrett and major property firms among its customers; a Southampton hospital installed four units in 2025 and a London university fitted three seated units. Behind those openings sits documented pressure: a 2025 survey of UK Muslim physicians found 69% had difficulty praying at work and 28% felt inadequately accommodated. Estates teams respond to that pressure with projects — and projects begin with a search.",
+          "Here is the gap we see in audit after audit. The supplier's product is good and the installed base is real, but the marketing is a catalogue: unit photographs, dimensions and prices, written for someone who already knows what they want. There is no page for the hospital estates manager worried about infection control, none for the university worried about student numbers at Friday prayer, none for the airport planning airside provision. There is no readiness check to help a buyer scope space and plumbing, no quote funnel that asks about sector, site and timescale, and no case-study proof arranged by sector. Meanwhile the order values justify proper marketing: units start around £299 plus VAT, premium and triple-trough models reach roughly £1,680 to £1,895 plus VAT, installation starts around £99, and a multi-unit institutional order runs to thousands of pounds. A small number of quote requests repays a year of funnel. The buyers are searching; the question is whether they find a specialist or settle for a generalist."
+        ]
+      },
+      {
+        "heading": "Why generic agencies cannot write this funnel",
+        "paragraphs": [
+          "Generic B2B and construction marketing agencies exist, and some serve washroom brands and building contractors well. Their playbook is built around product ranges, trade shows and contractor relationships. A faith-facilities niche — wudu units, ablution rooms, multi-faith fit-out — is simply not on their radar, and their copy shows it within a paragraph. They do not know why washing feet in a hand basin is a health-and-safety and dignity problem, why privacy and gender separation shape the layout, why qibla direction, shoe storage and a bench to sit on matter, or why an estates manager needs those details answered before she can write a business case. A secular agency learning this world on your budget will produce pages your buyers quietly distrust.",
+          "Because the copy that wins institutional buyers is literate copy. It speaks to each sector in its own terms: infection control and patient dignity for hospitals, student experience and Friday peaks for universities, staff retention and inclusion for offices, safeguarding and supervision for schools, passenger provision airside and landside for airports. It answers the practical questions — space, water supply, drainage, privacy screening, cleaning — in your own approved wording, and it never overclaims: no legal advice, no compliance guarantees, no invented accreditations. It treats Ramadan as the planning deadline it is, because facilities teams review prayer provision before the month begins. And it shows finished rooms empty or with written permission, never worshippers as advertising. That is the gap this funnel is built to fill, at pricing a small supplier can carry."
+        ]
+      },
+      {
+        "heading": "The funnel we build, page by page",
+        "paragraphs": [
+          "The heart of the funnel is a set of sector landing pages matched to real searches. A page for wudu stations in workplaces, one for ablution facilities in hospitals, and pages for universities, schools, offices and airports — each written for that buyer's users, space and approval route, each carrying your units, your installation offer and your proof in wording you approve. These pages are built to be found: clear headings, direct answers up front, and the exact phrases facilities managers type, so search engines and AI assistants alike can match your page to their question. Your existing catalogue stays; the sector pages sit in front of it and do the persuading.",
+          "In front of the quote request sits the Prayer Room Readiness Check, a free two-minute form that works as your lead magnet. An estates manager answers the questions that scope a project — how much space, what plumbing exists, how many users, what privacy is needed, which sector, what timescale — and receives a plain summary of what her room will require. You receive the same details as a qualified enquiry, already shaped for pricing, instead of a bare name and email. The quote-request funnel then gathers the rest: site, unit count, installation, access, deadline. Every request lands with you directly, in your name, for you to price and fulfil; we never touch the hardware, the installation or the contract.",
+          "Around the funnel, we build the proof that closes institutional buyers. Before-and-after short videos of your installations — the tired washroom corner becoming a calm ablution area — filmed empty or with written permission only. Case-study pages arranged by sector, so a university estates manager reads about a university, not a warehouse. And plain monthly numbers: searches, readiness checks completed, quote requests by sector, and which pages produced them, so you can see exactly what the funnel earns and where the next project is likely to come from. When the pre-Ramadan facilities rush arrives, your pages, check and proof are already live and ranking, not being written in a panic."
+        ]
+      },
+      {
+        "heading": "What the retainer does every month",
+        "paragraphs": [
+          "The build gets you findable; the retainer keeps you in front of each sector as new projects are scoped. Every month we add sector content around the questions estates teams are asking, publish installation proof from your latest rooms, keep your pages accurate as your range and prices change, and prepare the seasonal peaks before they arrive — the pre-Ramadan review, the new academic year, the office refurbishment cycle. Institutional buying is slow and budgeted; the supplier who is visible every month is the one on the shortlist when the budget line opens.",
+          "Just as important is what the retainer never does. We never sell or install hardware, never handle your customer contracts, and never give legal or Equality Act advice — compliance wording on your pages comes from you and your advisers. We never guarantee a number of quote requests, because institutional budgets and tender cycles are not ours to promise. We never film worshippers or use a client's room without written permission. And we are honest about fit: this is a focused play for a small number of specialist suppliers, not a volume machine, and the free audit checks that fit before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Prayer Room B2B Quote Funnel is a one-time build of $1,000 to $2,000 — sector landing pages, the Prayer Room Readiness Check, the quote-request funnel and your first installation videos — plus a monthly retainer of $399 to $699 for sector content, search visibility, proof publishing and reporting. Where it suits a supplier better, we can instead agree $75 to $150 per qualified quote request. Set that against your own arithmetic: a single multi-unit hospital, university or airport order is worth thousands of pounds, so a small number of quote requests repays the funnel many times over. It starts with the free quote-funnel audit, so the first thing you receive is screenshots of what facilities managers searching today actually find, not an invoice.",
+          "What nobody can promise is a set number of orders, or that a given trust, campus or airport will choose you — budgets, tenders and committees decide that, and anyone guaranteeing institutional sales should not be trusted. What we can promise is the work: sector pages that match how estates teams search, a readiness check that scopes their project and qualifies their enquiry, a quote funnel that delivers pricing-ready requests straight to you, installation proof published with permission, and monthly numbers that show exactly what arrived. Institutions are building these rooms now, and their estates teams are searching now. Send us your details, and the first thing you will get back is the audit showing whether they can find you — with the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "prayer-room-b2b-quote-funnel",
+    "slug": "how-wudu-station-suppliers-win-institutional-quote-requests",
+    "title": "How Wudu Station Suppliers Win Institutional Quote Requests"
   }
 ];
 
