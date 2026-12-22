@@ -8456,6 +8456,100 @@ export const ARTICLES: Article[] = [
     "service": "prayer-room-b2b-quote-funnel",
     "slug": "how-wudu-station-suppliers-win-institutional-quote-requests",
     "title": "How Wudu Station Suppliers Win Institutional Quote Requests"
+  },
+  {
+    "excerpt": "Grandparents are searching for Ramadan gifts now. Here is the gift funnel we build so they find your prayer mat or sound book first.",
+    "extraImages": [
+      {
+        "after": "The funnel we build, page by page",
+        "alt": "A small packing table with ribbon-tied gift boxes, folded colourful children's prayer mats and stacked Islamic sound books ready to ship",
+        "caption": "Bundles and gift-ready packing are part of the offer we present: two mats for two grandchildren, wrapped, with the saving shown plainly.",
+        "src": "/images/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Seasonal demand, stock, pricing and marketplace competition are not ours to promise. What we build is the route to gift buyers: search pages matched to how parents and grandparents actually search, an age-wise gift finder, bundle pages, twelve short videos a month and a repeat-gift reminder funnel, with monthly reporting that shows exactly what arrived and from where.",
+        "q": "Can you guarantee Ramadan sales or a number of orders?"
+      },
+      {
+        "a": "The one-time funnel setup is $750 to $1,500 — gift-finder and bundle landing pages, Ramadan and Eid gift pages, search setup and your first product demo videos — plus a monthly retainer of $399 to $699 for short-form video, seasonal pages, repeat-gift reminders and reporting. It starts with a free Ramadan readiness audit and one free demo Reel on your hero product.",
+        "q": "How much does the Ramadan Gift Funnel cost?"
+      },
+      {
+        "a": "Only with a parent's written consent, arranged by you, and never without it. Our default is hands-only and product-only demos — an adult hand pressing the mat's buttons, turning the sound book's pages, wrapping the gift — which show exactly what a gift buyer needs to see while keeping children out of advertising altogether. We also make no religious-outcome or safety claim of our own; we show only your own certified, tested product claims, in your approved wording.",
+        "q": "Will you film children for our videos?"
+      },
+      {
+        "a": "Because marketplace fees and copycat listings eat the margin on a product that sells for the price of a good gift, and the customer relationship belongs to the marketplace, not to you. Your own gift funnel keeps the full margin, captures the buyer's details for Eid, birthday and new-sibling reminders, and gives grandparents — who often buy the gift — a calm, trustworthy page instead of a marketplace listing buried under imitations.",
+        "q": "We already sell on Amazon and TikTok Shop. Why do we need our own funnel?"
+      },
+      {
+        "a": "Generic toy agencies chase large toy brands, and Muslim-specific agencies focus on mosques, charities and fashion. Neither writes credibly for a grandmother choosing a first prayer mat for her grandson, or a parent who wants screen-free Islamic learning before Ramadan. We build only for halal and Muslim-led businesses, so that gift angle, the age bands and the seasonal calendar are in the first line, not learned on your budget.",
+        "q": "How is this different from a generic toy or e-commerce agency?"
+      }
+    ],
+    "image": "/images/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders.jpg",
+    "imageAlt": "An older Muslim couple seen from behind on a sofa at home, looking together at a tablet showing colourful children's gift products",
+    "imageCaption": "The buyer is often not the parent. It is the grandmother and grandfather on the sofa in the evening, choosing a gift that teaches — our funnel is written for them.",
+    "related": [
+      {
+        "slug": "how-halal-beauty-brands-get-more-sales",
+        "title": "How Halal Beauty Brands Get More Sales"
+      },
+      {
+        "slug": "how-halal-gift-brands-win-corporate-ramadan-eid-orders",
+        "title": "How Halal Gift Brands Win Corporate Ramadan and Eid Orders"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: be findable by the gift buyer, before Ramadan",
+        "paragraphs": [
+          "If you make an interactive prayer mat, a Quran pad or an Islamic sound book, your Ramadan season is decided weeks before Ramadan begins. Parents and grandparents search early, compare calmly, and buy from the brand whose page answers their real questions: which age is this for, what does it actually do, can I buy two for two grandchildren, will it arrive wrapped and on time? Our Ramadan Gift Funnel exists to make your brand that answer — age-wise gift-finder pages, Ramadan and Eid gift pages, family bundle pages, twelve short product-demo videos a month, and a repeat-gift reminder funnel for Eid, birthdays and new siblings. It is a done-for-you service for small Islamic kids learning brands in the US, UK and Canada, built by a team that works only for halal and Muslim-led businesses, and it starts with a free Ramadan readiness audit and one free demo Reel on your hero product, so you can judge the work before paying anything.",
+          "The timing matters more than most brands realise. Ramadan 2027 falls in February, which means the gift-buying searches build through December and January — exactly when a family-run brand is busiest packing orders and least able to build pages and videos. Industry reports put 40% or more of Islamic toy sales in the Ramadan and Eid season, so a weak funnel does not cost a little; it costs the season. The brands who win it are not always the ones with the best product. They are the ones a grandmother can find, understand and trust in one evening on the sofa with a tablet. That is the gap we close, and this article explains what we build, what it costs, and what nobody honest can promise you."
+        ]
+      },
+      {
+        "heading": "A growing category that marketplaces are quietly taxing",
+        "paragraphs": [
+          "This is no longer a cottage niche. Market reports estimate the global prayer-mat market at roughly $2.1 billion in 2025, growing toward about $3.3 billion by 2033 at around 5.6% a year, and they describe the smart, interactive segment as the high-growth, premium-priced part of it — the part that goes viral on social video. The live proof matches: a leading UK children's mat sells at £49.99, with family bundles at 10% off two mats and 15% off three; one TikTok listing for such a mat was reported at around 1,767 sales in a single month at about $66; and new entrants keep arriving, from a smart mat priced at $119–$129 down to a $54 model on Amazon. An interactive mat is not a piece of textile. It is a $50–$130 learning product that happens to be bought, most of the time, as a gift.",
+          "Here is the problem we see in audit after audit. The product is good and the intention behind it is beautiful, but the brand sells almost entirely through Amazon and TikTok Shop, where marketplace fees and copycat listings eat the margin on every order and the customer relationship belongs to the platform. The brand's own website, if it exists, reads like a warehouse label: specifications, a price, a buy button. There is no page for the grandmother, no age guidance, no bundle presented as a gift for two grandchildren, no video of an adult hand pressing the buttons so she can hear what her grandson will hear. Meanwhile the buyers are searching in growing numbers, and the question is whether they find a specialist brand they can trust, or settle for whichever imitation the marketplace puts first."
+        ]
+      },
+      {
+        "heading": "Why generic agencies cannot write this funnel",
+        "paragraphs": [
+          "Generic toy and e-commerce agencies exist, and some serve large toy brands well. Their playbook is built around licensing, retail listings and advertising spend. A small Muslim-owned learning brand is simply not on their radar, and their copy shows it within a paragraph. They hear the words prayer mat and picture a textile. They do not understand that the buyer is often a grandparent who wants her grandchild to learn salah with joy, that parents are deliberately looking for screen-free Islamic learning before Ramadan, or that the difference between a gift for a three year old and a gift for a seven year old decides whether the parcel is loved or returned. Muslim-specific agencies, for their part, focus on mosques, charities and fashion. Search for a specialist who builds sales funnels for Islamic kids learning brands and you will find the brands themselves — and no one serving them.",
+          "Because the copy that wins gift buyers is literate copy. It speaks to the grandmother in her own terms: a first prayer mat of his own, buttons that guide him gently, a gift that keeps giving every day of Ramadan. It speaks to parents in theirs: screen-free, age-right, built to last past one season. And it never overclaims. We make no religious-outcome promise — we will never write that a product will make a child pray — and no safety claim of our own; we show only your own certified, tested claims, in wording you approve. Children appear in video only with a parent's written consent, arranged by you; our default is hands-only and product-only demos, which show a gift buyer exactly what she needs while keeping children out of advertising. That restraint is not a limitation. For this buyer, it is the trust signal itself."
+        ]
+      },
+      {
+        "heading": "The funnel we build, page by page",
+        "paragraphs": [
+          "The heart of the funnel is a set of gift pages matched to real searches. A page for interactive prayer mats for kids, one for Islamic sound books, Ramadan gift pages by age, and an age-wise gift finder that asks two or three gentle questions — how old is the child, is this a first mat or a next step, is it for one child or for siblings — and lands the buyer on the right product with the right bundle beside it. Ages 3–5 and 6–9 are presented separately, because they are different gifts. These pages are built to be found: clear headings, direct answers up front, and the exact phrases parents and grandparents type, so search engines and AI assistants alike can match your page to their question. Your marketplace listings stay where they are; the gift funnel sits in front of them and does the persuading, on margin you keep.",
+          "Beside the gift finder sit the family bundle pages, because gift buyers rarely buy for one child. Two mats for two grandchildren, three for three, a mat and sound book together for a first Ramadan — each bundle presented as a gift, with the saving shown plainly and gift wrapping and a message card offered where you provide them. Then comes the video: twelve Shorts and Reels a month, made for you — an adult hand pressing each button so buyers hear the guidance, the sound book's pages turning, the gift being wrapped in teal paper with gold ribbon, the parcel packed with care. Short video is where this category already sells; the reported TikTok numbers prove it. We simply make sure the video leads to your page and your margin, not only to a marketplace listing surrounded by copies.",
+          "Around the funnel, we build the repeat-gift engine that turns one Ramadan order into a year of orders. A buyer who trusted you with a grandson's first mat is the natural buyer for Eid, for a birthday, for a new sibling's first sound book — if she is reminded at the right moment, in the right tone. We set up WhatsApp and email reminders for exactly those moments, written warmly and sent sparingly, plus plain monthly numbers: searches, gift-finder completions, orders by page and video, reminders sent and what they produced. Sales in this category are honestly seasonal, and we say so; the retainer earns its keep by selling the year — Ramadan, both Eids, birthdays and new babies — not one month of it."
+        ]
+      },
+      {
+        "heading": "What the retainer does every month",
+        "paragraphs": [
+          "The setup gets you findable; the retainer keeps you in front of gift buyers as each occasion approaches. Every month we publish your twelve short videos, refresh the seasonal pages before each peak — the pre-Ramadan build-up, Eid al-Fitr, Eid al-Adha, the birthday season that never really stops — keep age guidance, bundles and prices accurate as your range changes, and send the repeat-gift reminders to buyers you already have. Gift buying is planned buying; the brand that is visible and trustworthy every month is the one chosen when the occasion arrives.",
+          "Just as important is what the retainer never does. We never promise a number of orders, because seasonal demand, your stock and marketplace competition are not ours to guarantee. We never write a religious-outcome or safety claim of our own, and never use a claim you have not certified and approved. We never film a child without written parental consent, and we never use a customer's photo or words without permission. And we are honest about fit: this funnel is built for small, family-run brands whose product sells at a gift price, where a few hundred extra orders across a season repay the retainer many times over — and the free audit checks that fit, with screenshots, before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Ramadan Gift Funnel is a one-time setup of $750 to $1,500 — gift-finder and bundle landing pages, Ramadan and Eid gift pages, search setup and your first product demo videos — plus a monthly retainer of $399 to $699 for twelve short videos a month, seasonal pages, repeat-gift reminders and reporting. Set that against your own arithmetic: one mat sells for £49.99, $54 or $119 depending on the model, bundles lift the order further, and the season concentrates 40% or more of the year's Islamic toy sales into a few weeks. A modest number of extra gift orders — orders that today go to a copycat listing because the grandmother could not find or judge your page — repays the funnel. It starts with the free Ramadan readiness audit and one free demo Reel, so the first thing you receive is evidence, not an invoice.",
+          "What nobody can promise is a set number of sales, or that this Ramadan will be your biggest — demand, stock, pricing and the marketplaces all have their say, and anyone guaranteeing seasonal sales should not be trusted. What we can promise is the work: gift pages that match how parents and grandparents search, an age-wise finder that lands each buyer on the right product, bundles presented as gifts, twelve honest product videos a month, repeat-gift reminders for the occasions that follow, and monthly numbers that show exactly what arrived. Grandparents are choosing Ramadan gifts now, in the evening, with a tablet and a hopeful heart. Send us your details, and the first thing you will get back is the audit showing whether they can find you — with the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "ramadan-gift-funnel",
+    "slug": "how-islamic-kids-learning-brands-win-ramadan-gift-orders",
+    "title": "How Islamic Kids Learning Brands Win Ramadan Gift Orders"
   }
 ];
 

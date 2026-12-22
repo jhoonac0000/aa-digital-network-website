@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-islamic-kids-learning-brands-win-ramadan-gift-orders">
+            <img className="card-img" src="/images/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders.jpg" alt="An older Muslim couple seen from behind on a sofa at home, looking together at a tablet showing colourful children's gift products" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders">How Islamic Kids Learning Brands Win Ramadan Gift Orders</Link></h3>
+            <p>Grandparents are searching for Ramadan gifts now. Here is the gift funnel we build so they find your prayer mat or sound book first.</p>
+            <p className="small"><Link href="/services/ramadan-gift-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-wudu-station-suppliers-win-institutional-quote-requests">
             <img className="card-img" src="/images/blog/how-wudu-station-suppliers-win-institutional-quote-requests.jpg" alt="A facilities manager seen from behind walking with a clipboard down a bright modern institutional corridor toward a warm glass entrance" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-wudu-station-suppliers-win-institutional-quote-requests">How Wudu Station Suppliers Win Institutional Quote Requests</Link></h3>
