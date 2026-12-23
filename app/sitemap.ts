@@ -167,6 +167,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/prayer-room-b2b-quote-funnel`, lastModified: "2026-12-21", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-wudu-station-suppliers-win-institutional-quote-requests`, lastModified: "2026-12-21", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/ramadan-gift-funnel`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/bilingual-parent-funnel`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-myopia-control-practices-win-parent-consultations`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

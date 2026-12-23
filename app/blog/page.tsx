@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-myopia-control-practices-win-parent-consultations">
+            <img className="card-img" src="/images/blog/how-myopia-control-practices-win-parent-consultations.jpg" alt="A mother in hijab and her young son seen from behind, looking together at a wall display of colourful children's eyeglass frames" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-myopia-control-practices-win-parent-consultations">How Myopia-Control Practices Win Parent Consultations</Link></h3>
+            <p>Parents are searching for myopia control now. Here is the bilingual funnel we build so they find your practice and book a consultation.</p>
+            <p className="small"><Link href="/services/bilingual-parent-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-islamic-kids-learning-brands-win-ramadan-gift-orders">
             <img className="card-img" src="/images/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders.jpg" alt="An older Muslim couple seen from behind on a sofa at home, looking together at a tablet showing colourful children's gift products" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-islamic-kids-learning-brands-win-ramadan-gift-orders">How Islamic Kids Learning Brands Win Ramadan Gift Orders</Link></h3>

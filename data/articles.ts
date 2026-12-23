@@ -8550,6 +8550,100 @@ export const ARTICLES: Article[] = [
     "service": "ramadan-gift-funnel",
     "slug": "how-islamic-kids-learning-brands-win-ramadan-gift-orders",
     "title": "How Islamic Kids Learning Brands Win Ramadan Gift Orders"
+  },
+  {
+    "excerpt": "Parents are searching for myopia control now. Here is the bilingual funnel we build so they find your practice and book a consultation.",
+    "extraImages": [
+      {
+        "after": "The funnel we build, page by page",
+        "alt": "Hands adjusting a phoropter eye-testing instrument in a clean examination room with a teal chair and a blurred eye chart",
+        "caption": "The clinical work is yours alone. We build everything around it: the search pages, the explanations and the booking route that fill the chair.",
+        "src": "/images/blog/how-myopia-control-practices-win-parent-consultations-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We never give medical advice, make a diagnosis, or promise a treatment outcome; those belong to your licensed practice alone. What we build is the route to qualified parent consultations: local search pages matched to how parents actually search, option-wise education pages in your approved wording, bilingual explainer videos, and a booking and reminder funnel, reported plainly every month.",
+        "q": "Can you guarantee enrollments or clinical results for our myopia program?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,500 — local search and Google Business Profile setup, parent-education landing pages for each option you offer, and your first bilingual explainer videos — plus a monthly retainer of $399 to $699 for video, seasonal parent content, sibling and recall reminders and reporting. It starts with a free parent visibility audit, so you see the gap before paying anything.",
+        "q": "How much does the Bilingual Parent Funnel cost?"
+      },
+      {
+        "a": "You do, and we publish only your approved wording. Every statement about an option — ages, cost ranges, follow-up schedules, expected outcomes — comes from your practice and your doctor, checked by you before anything goes live. We translate and present that wording clearly in English, Urdu and Arabic; we never add a medical claim of our own, and children appear in video only with written parental consent.",
+        "q": "Who writes the clinical claims on the pages and videos?"
+      },
+      {
+        "a": "Because parents searching for myopia control are not searching for a free eye exam. They type myopia control near me or ask how to slow their child's nearsightedness, and most independent practices answer that search with one bullet line buried on a services page. A dedicated parent funnel gives that search its own pages, its own explanations and its own booking route — so the families already looking for a program find yours, in a language they trust.",
+        "q": "We already appear on Google for eye exams. Why do we need a separate funnel?"
+      },
+      {
+        "a": "Optometry marketing specialists exist, and some serve myopia clinics well — usually English-only and built around paid advertising, sometimes with a large monthly ad-spend requirement. Our angle is different: organic local search, parent education in Urdu and Arabic as well as English, and an offshore retainer a small independent practice can carry. For diaspora neighbourhoods where trust and language decide, that combination is the gap we fill.",
+        "q": "How is this different from an optometry marketing specialist?"
+      }
+    ],
+    "image": "/images/blog/how-myopia-control-practices-win-parent-consultations.jpg",
+    "imageAlt": "A mother in hijab and her young son seen from behind, looking together at a wall display of colourful children's eyeglass frames",
+    "imageCaption": "The decision is a parent's, made carefully and often in a first language. Our funnel explains your program the way that parent needs to hear it.",
+    "related": [
+      {
+        "slug": "how-bilingual-speech-therapists-win-more-bookings",
+        "title": "How Bilingual Speech Therapists Win More Bookings"
+      },
+      {
+        "slug": "how-bilingual-aba-clinics-win-family-intakes",
+        "title": "How Bilingual ABA Clinics Win Family Intakes"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: be findable by parents, in their language",
+        "paragraphs": [
+          "If your independent practice runs a children's myopia-control program, your enrollments are decided long before a family reaches your examination room. A parent notices the prescription climbing every year, searches myopia control near me or how to slow my child's nearsightedness, and books a consultation with the practice whose pages explain the options clearly — ideally in the language that parent thinks in. Our Bilingual Parent Funnel exists to make your practice that answer: local search pages matched to real parent searches, a Google Business Profile that surfaces your program, option-wise education pages in English, Urdu and Arabic written in your doctor's approved wording, short explainer videos, and a consultation-booking funnel with sibling and recall reminders. It is a done-for-you service for independent practices in the US, UK and Canada, and it starts with a free parent visibility audit, so you can see exactly what a searching parent finds today before paying anything.",
+          "The timing matters, because the field has just widened. In September 2025 the FDA authorized the first eyeglass lens intended to slow myopia progression in children aged 6 to 12, after a two-year study reported substantially less progression than single-vision lenses. Until then, the regulated option was contact lenses for ages 8 to 12 — which left out younger children and every child who will not wear contacts. Now the program door stands open to far more families, and parents are hearing about it. The practices whose parent pages, explanations and booking route are already live will take those first consultations. The practices still describing their program in one bullet line will watch chains and louder competitors take them instead."
+        ]
+      },
+      {
+        "heading": "A growing program that parents cannot find",
+        "paragraphs": [
+          "This is no longer a fringe specialty. Market forecasts put global myopia-control spending at roughly $2.4 billion in 2025, rising to about $2.95 billion in 2026 and toward roughly $10 billion by 2035, growing at around 15% a year. Around a third of the world's children and adolescents are already myopic, and prevalence is projected to climb for decades. At practice level the arithmetic is just as clear: published US pricing shows specialty lenses at about $450 a pair, contact-lens programs at $1,800 to $2,000 a year, and a first year of ortho-k at $2,400 to $2,800. An enrolled child is not a single sale; it is a family relationship that runs for years, often with siblings following. One or two enrollments can carry an entire year of a modest marketing retainer.",
+          "Here is the problem we see in audit after audit. The practice has done the hard part — training, equipment, a real program — and then presents it to the world as a single line on a services page, between the free eye exam and the frame brands. Parents, meanwhile, assume glasses simply fix the problem; the very idea that progression can be slowed is new to most of them, so the demand barely shows in ordinary search data even while every neighbourhood holds children whose numbers rise each year. Generic optometry marketing sells exam volume and frames. The parent who would gladly pay for a multi-year program never finds the practice offering one, and the practice concludes, wrongly, that parents are not interested."
+        ]
+      },
+      {
+        "heading": "Why language and trust decide this enrollment",
+        "paragraphs": [
+          "Myopia and optometry marketing specialists do exist, and honesty requires saying so. Some serve myopia clinics with paid-advertising funnels that require $2,000 or more a month in ad spend; specialty marketing programs run around $799 a month. Their angle is English-only and advertising-led, built for larger practices. What search does not show is a specialist building parent education in Urdu and Arabic with an organic, local funnel at a price a small independent practice can carry. In diaspora neighbourhoods — Houston, Dearborn, Chicago, New Jersey and New York, London, Birmingham, Toronto — that gap is the whole opportunity, because this enrollment is not an impulse buy. It is a parent deciding about a child's eyes, over years, at real cost. That decision is made in the language of trust.",
+          "So the copy that wins consultations is careful copy. It explains, in a parent's first language, why a number can climb each year, what each option involves, what ages it suits, what it costs and how follow-up works — every clinical statement in your doctor's own approved wording, checked by you before publication. We give no medical advice, make no diagnosis and promise no outcome; we bring qualified families to your licensed practice and let your doctor do the doctor's work. Children appear in video only with written parental consent, and our default is text-led or doctor-led explanation. For a parent weighing a program for a seven year old, that restraint is not a limitation. It is the trust signal itself."
+        ]
+      },
+      {
+        "heading": "The funnel we build, page by page",
+        "paragraphs": [
+          "The heart of the funnel is a set of local pages matched to real searches: myopia control near me, slow my child's nearsightedness, and the neighbourhood-level phrases parents actually type, supported by a Google Business Profile that names your program plainly. Then come the education pages — one for each option you offer, whether specialty glasses, contact lenses or ortho-k — setting out ages, cost ranges and follow-up schedules in your approved wording, so a parent can compare calmly at the kitchen table instead of guessing from a bullet line. Each page is built to be found and understood: direct answers up front, clear headings, and the exact phrases parents search, so search engines and AI assistants alike can match your page to their question.",
+          "Every one of those pages is then carried into Urdu and Arabic as well as English — not machine-translated word salad, but parent education written to be read by a mother deciding in her first language. Beside the pages sits the video: short explainers answering the questions parents ask first — why does the number rise every year, what does slowing it actually mean, what happens at the first consultation — in your doctor's voice or text-led, with children filmed only under written parental consent. A parent who has watched a calm two-minute explanation in her own language arrives at your consultation already trusting you, and that consultation is where enrollments happen.",
+          "Around the funnel we build the retention engine that makes a program valuable: a booking route that turns page visits into scheduled consultations, recall reminders that bring enrolled children back on schedule, and sibling invitations that turn one enrollment into a family's program. Monthly reporting keeps it honest — searches, page visits by language, consultations booked and reminders sent, in plain numbers. A myopia program compounds: each year's cohort stays, siblings join, and every spring brings a new class of six year olds whose parents are searching for the first time. The funnel is built to compound with it."
+        ]
+      },
+      {
+        "heading": "What the retainer does every month",
+        "paragraphs": [
+          "The setup makes you findable; the retainer keeps you in front of parents as each school term and each annual eye test approaches. Every month we publish your explainer videos, refresh the parent pages as your options, ages and prices change, keep the local profile and search pages accurate, and send the recall and sibling reminders that protect the enrollments you already have. Parents research slowly and book when the next prescription jump frightens them; the practice that has been explaining patiently, in their language, every month is the one they call.",
+          "Just as important is what the retainer never does. We never promise a number of enrollments, because that depends on your neighbourhood, your pricing and your doctor's consultations. We never write a clinical claim of our own, never diagnose, never advise a parent medically, and never publish wording you have not approved. We never film a child without written parental consent and never use a family's photo or words without permission. And we are honest about fit: this funnel serves independent practices whose program pricing makes a handful of enrollments worth far more than the retainer — and the free audit checks that fit, with screenshots, before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Bilingual Parent Funnel is a one-time build of $750 to $1,500 — local search and Google Business Profile setup, option-wise parent pages in English, Urdu and Arabic, and your first explainer videos — plus a monthly retainer of $399 to $699 for video, parent content, sibling and recall reminders and reporting. Set that against your own arithmetic: one contact-lens enrollment at $1,800 to $2,000 a year, or one ortho-k family at $2,400 to $2,800 in the first year, repays the retainer outright, and that child stays for years with siblings behind. Compare it, too, with the alternatives: paid-ads specialists requiring $2,000 or more a month in ad spend alone, or specialty programs around $799 a month, English-only. It starts with the free parent visibility audit, so the first thing you receive is evidence, not an invoice.",
+          "What nobody can promise is a set number of enrollments, or any clinical result for any child — those belong to your doctor, your program and each family's decision, and anyone guaranteeing them should not be trusted. What we can promise is the work: pages that match how parents search, education in the languages your neighbourhood trusts, calm explainer videos, a booking and reminder funnel that keeps families returning, and monthly numbers showing exactly what arrived. Parents are searching tonight, prescription in hand, wondering why the number keeps climbing. Send us your details, and the first thing you will get back is the audit showing whether they can find you — the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "bilingual-parent-funnel",
+    "slug": "how-myopia-control-practices-win-parent-consultations",
+    "title": "How Myopia-Control Practices Win Parent Consultations"
   }
 ];
 
