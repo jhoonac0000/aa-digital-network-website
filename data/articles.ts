@@ -8644,6 +8644,100 @@ export const ARTICLES: Article[] = [
     "service": "bilingual-parent-funnel",
     "slug": "how-myopia-control-practices-win-parent-consultations",
     "title": "How Myopia-Control Practices Win Parent Consultations"
+  },
+  {
+    "excerpt": "Families are reserving Qurbani online now. Here is the reservation funnel we build so they find your farm and pay a deposit early.",
+    "extraImages": [
+      {
+        "after": "The funnel we build, page by page",
+        "alt": "A hand placing a blank label on neatly paper-wrapped parcels in white crates on a clean butcher-shop counter",
+        "caption": "The work of the day itself is yours alone. We build everything around it: the search pages, the booking route and the reminders that fill your slots.",
+        "src": "/images/blog/how-halal-farms-win-qurbani-reservations-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Your animal numbers, prices and pickup arrangements decide how many families book; those are yours alone. What we build is the route to paid reservations: local search pages matched to how families search, package pages with clear deposits, online booking with WhatsApp confirmation, and trust videos, reported plainly every month.",
+        "q": "Can you guarantee a number of Qurbani reservations for our farm?"
+      },
+      {
+        "a": "The one-time setup is $999 to $1,999 — local search and Google Business Profile setup, package and deposit booking pages, and your first farm trust videos — plus a seasonal retainer of $399 to $699 a month from January to May, or a per-reservation commission model if you prefer. It starts with a free reservation audit, so you see the gap first.",
+        "q": "How much does the Qurbani Reservation Funnel cost?"
+      },
+      {
+        "a": "Never. We do not perform Qurbani, certify anything halal, or give a fatwa on any question — zabiha method, charity-third, aqiqah timing or anything else. Every religious and certification statement on your pages comes from your own documents and your own scholars, checked by you before publication. We bring paid reservations to your licensed farm; the amanat itself stays entirely yours.",
+        "q": "Do you perform, certify or give religious rulings on Qurbani?"
+      },
+      {
+        "a": "Because selling out late, by phone, with cash deposits is exactly where the money leaks: no-shows, weeks of phone load in your busiest season, and families who wanted to book early online going to a farm that let them. Early paid deposits, monthly plans and WhatsApp confirmations fill your limited slots sooner, with committed families and far fewer calls.",
+        "q": "Our slots sell out by phone every year. Why do we need online booking?"
+      },
+      {
+        "a": "No. Graphic slaughter footage never appears in anything we make. Our trust videos show the farm, the pasture, animal care, your team at work and clean packed parcels ready for pickup — the transparency families actually want before they reserve. Any person filmed appears only with written consent, and your certification is presented only in your own documented wording.",
+        "q": "Will you film the slaughter for marketing videos?"
+      }
+    ],
+    "image": "/images/blog/how-halal-farms-win-qurbani-reservations.jpg",
+    "imageAlt": "A Muslim family seen from behind at a wooden fence, looking over a green pasture where sheep and goats graze in morning light",
+    "imageCaption": "Qurbani is an amanat, decided carefully and early. Our funnel gives families the clarity and trust to reserve with your farm.",
+    "related": [
+      {
+        "slug": "how-halal-meat-box-brands-win-subscribers",
+        "title": "How Halal Meat Box Brands Win Subscribers"
+      },
+      {
+        "slug": "how-halal-grocers-and-butchers-win-pre-orders-on-whatsapp",
+        "title": "How Halal Grocers and Butchers Win Pre-Orders on WhatsApp"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: let families reserve early, online, with a deposit",
+        "paragraphs": [
+          "If your halal farm or slaughterhouse takes Qurbani reservations, your Eid season is decided months before Eid — by families searching qurbani near me or udhiyah booking with their city name, comparing packages on a phone, and reserving with the farm that lets them pay a deposit online and confirm on WhatsApp. Our Qurbani Reservation Funnel exists to make your farm that answer: local search pages matched to real family searches, a Google Business Profile that surfaces your farm, package pages for goat, lamb and beef share with clear prices and deposits, online booking with WhatsApp confirmation, early-bird and monthly-plan pages, and trust videos of your farm and your animals. It is a done-for-you service for local farms and licensed slaughterhouses in the US, UK and Canada, and it starts with a free reservation audit, so you can see exactly what a searching family finds today before paying anything.",
+          "The timing matters, because the reservation window is opening now. Eid al-Adha 2027 is expected around 16 May 2027, and your animals must be arranged well before the season — which means the families who plan carefully are choosing their farm this winter, not in the last frantic fortnight. Online Qurbani is growing quickly: in the UAE, home-delivered Udhiya demand was forecast to grow by roughly 200% for Eid 2026, and online services elsewhere report steady year-on-year growth. The farms whose package pages, deposit route and trust videos are already live will take those early, committed reservations. The farms still waiting for the phone to ring will spend their busiest weeks answering calls, chasing cash deposits and absorbing no-shows."
+        ]
+      },
+      {
+        "heading": "A strong season trapped in an old booking process",
+        "paragraphs": [
+          "This is your biggest revenue season, and the prices prove families value it. Published US pricing puts goat and lamb Qurbani at $375 to $475, a beef share at $375 to $425, and a whole cow at $1,795 or more — with slots everywhere marked limited and early booking urged. Premium models show where the market is heading: a Washington farm sells an Eid-to-Eid goat at $3,500 all-inclusive, a $500 deposit plus $300 a month, with weekly photo and video updates of the animal. Families are not only buying meat; they are buying certainty, transparency and the ability to spread the cost — and they will pay well for all three. Twenty extra paid reservations at around $400 is roughly $8,000 of season revenue for a farm, many times the cost of a seasonal marketing retainer.",
+          "Here is the problem we see in audit after audit. The farm has done the hard part — land, animals, licensing, a name the community trusts — and then presents it to the world as a phone number and a Facebook post. One well-known Maryland slaughterhouse was still taking only cash deposits and mail-in money orders in 2026. So the season runs on ringing phones, handwritten lists, cash in envelopes and families who promised and never appeared, while the careful family who wanted to reserve in January, pay monthly and receive a WhatsApp confirmation quietly booked somewhere else. Your capacity was never the problem. The route to your capacity was."
+        ]
+      },
+      {
+        "heading": "Why faith-literacy and trust decide this reservation",
+        "paragraphs": [
+          "Honesty first: generic farm and butcher marketing agencies exist, and charity Qurbani campaigns fill the search results. But a charity donor giving abroad is not your customer — your customer is a family bringing its own Qurbani meat home — and search shows no specialist building a done-for-you reservation funnel for local halal farms in the US, UK and Canada. There is a reason for the gap. Many agencies hear the word slaughterhouse and walk away from your biggest season, and a secular agency cannot credibly write the language your families decide in: zabiha, hand-slaughter, the charity-third, aqiqah. That faith-literacy, spoken carefully and accurately, is the trust moat — and it is exactly what our halal-only team writes every day.",
+          "So the copy that wins reservations is careful copy. It sets out each package plainly — animal, expected weight, price, deposit, pickup or delivery, the charity-third option — with every religious and certification statement taken from your own documents and your own scholars, checked by you before publication. We never perform Qurbani, never certify anything halal and never give a fatwa; we bring paid reservations to your licensed farm and leave the amanat entirely in your hands. Graphic slaughter footage never appears in anything we make, and any person filmed appears only with written consent. For a family entrusting you with its Qurbani, that restraint is not a limitation. It is the trust signal itself."
+        ]
+      },
+      {
+        "heading": "The funnel we build, page by page",
+        "paragraphs": [
+          "The heart of the funnel is a set of local pages matched to real searches: qurbani near me, udhiyah booking in your city, and the neighbourhood-level phrases families actually type, supported by a Google Business Profile that names your farm and its season plainly. Then come the package pages — goat, lamb and beef share — each setting out price, expected weight, deposit, pickup or delivery arrangements and the charity-third option, so a family can compare calmly at the kitchen table instead of guessing from a phone call. Each page is built to be found and understood: direct answers up front, clear headings, and the exact phrases families search, so search engines and AI assistants alike can match your page to their question.",
+          "Beside the pages sits the booking route itself: online deposit payment with WhatsApp confirmation, replacing cash and money orders, and early-bird and monthly-plan pages that let a family commit in winter and spread the cost toward Eid — the model premium farms have already proved families want. Then comes the trust video: short films of the pasture, the animals being cared for, your team at work and clean packed parcels ready for pickup, with animal-care updates through the season for reserved families. A father who has watched your farm through the spring arrives at Eid already trusting you, and that trust is what turns a reservation into a family that returns every year.",
+          "Around the funnel we build the season engine that protects your limited slots: deposit and balance reminders, pickup-day scheduling messages, and a waitlist that fills a cancelled slot from committed families instead of a last-minute scramble. And because a farm's year does not end at Eid, aqiqah and sadaqah booking pages keep the same funnel earning in every month, with the same package clarity and WhatsApp confirmation. Monthly reporting keeps it honest — searches, page visits, reservations, deposits paid and no-shows, in plain numbers. Eid returns every year, and so do the families who reserved well; the funnel is built to compound with both."
+        ]
+      },
+      {
+        "heading": "What the seasonal retainer does, month by month",
+        "paragraphs": [
+          "The setup makes you bookable; the seasonal retainer, running January to May, fills your slots before the rush. Every month we publish your farm and animal-care videos, refresh package pages as prices and availability change, keep the local profile and search pages accurate, send deposit and pickup reminders, and report the numbers plainly. Families research slowly and reserve when the plan comes together; the farm that has been showing its pasture, its animals and its care every month, with a deposit route ready, is the farm they choose. After Eid, the retainer steps back and the aqiqah and sadaqah pages carry the funnel through the quieter months.",
+          "Just as important is what the retainer never does. We never promise a number of reservations, because that depends on your animal numbers, your prices and your reputation in the community. We never perform or certify Qurbani, never give a religious ruling, and never publish a certification claim that is not in your own documents. We never film slaughter, never show a person without written consent, and never sell your slots beyond the capacity you set — when you are full, the pages say so and the waitlist opens. And we are honest about fit: this funnel serves farms whose limited slots make early paid deposits worth far more than the retainer, and the free audit checks that fit, with screenshots, before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Qurbani Reservation Funnel is a one-time setup of $999 to $1,999 — local search and Google Business Profile setup, package and deposit booking pages with WhatsApp confirmation, early-bird and monthly-plan pages, and your first trust videos — plus a seasonal retainer of $399 to $699 a month from January to May, or a per-reservation commission model if you prefer to pay only on bookings. Set that against your own arithmetic: at $375 to $475 a goat or lamb and $375 to $425 a beef share, a handful of extra paid reservations repays the season's retainer, and twenty extra reservations is roughly $8,000 of revenue — before counting the no-shows avoided and the phone load lifted from your busiest weeks. It starts with the free reservation audit, so the first thing you receive is evidence, not an invoice.",
+          "What nobody can promise is a set number of reservations — that belongs to your animals, your prices and your name in the community, and anyone guaranteeing it should not be trusted. What we can promise is the work: pages that match how families search, packages explained with faith-literate care, a deposit route that commits families early, trust videos through the season, reminders that protect your slots, and monthly numbers showing exactly what arrived. Families are planning their Qurbani tonight, months ahead of Eid, searching for a farm they can trust and actually book. Send us your details, and the first thing you will get back is the audit showing whether they can find you — the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "qurbani-reservation-funnel",
+    "slug": "how-halal-farms-win-qurbani-reservations",
+    "title": "How Halal Farms Win Qurbani Reservations"
   }
 ];
 

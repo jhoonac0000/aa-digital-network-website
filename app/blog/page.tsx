@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-farms-win-qurbani-reservations">
+            <img className="card-img" src="/images/blog/how-halal-farms-win-qurbani-reservations.jpg" alt="A Muslim family seen from behind at a wooden fence, looking over a green pasture where sheep and goats graze in morning light" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-farms-win-qurbani-reservations">How Halal Farms Win Qurbani Reservations</Link></h3>
+            <p>Families are reserving Qurbani online now. Here is the reservation funnel we build so they find your farm and pay a deposit early.</p>
+            <p className="small"><Link href="/services/qurbani-reservation-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-myopia-control-practices-win-parent-consultations">
             <img className="card-img" src="/images/blog/how-myopia-control-practices-win-parent-consultations.jpg" alt="A mother in hijab and her young son seen from behind, looking together at a wall display of colourful children's eyeglass frames" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-myopia-control-practices-win-parent-consultations">How Myopia-Control Practices Win Parent Consultations</Link></h3>

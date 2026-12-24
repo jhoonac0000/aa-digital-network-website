@@ -6196,6 +6196,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you parent funnel for independent myopia-control optometry practices — local search pages, option-wise parent education in English, Urdu and Arabic, short explainer videos, and a consultation-booking, sibling and recall reminder funnel.",
     "slug": "bilingual-parent-funnel"
+  },
+  {
+    "audiences": [
+      "Local halal farms offering Qurbani goats, lambs and beef shares",
+      "Licensed halal slaughterhouses taking Eid reservations from families",
+      "Farms near diaspora cities in the US, UK and Canada with limited seasonal slots",
+      "Operators who also want year-round aqiqah and sadaqah bookings"
+    ],
+    "deliverables": [
+      "Local search pages matched to real family searches — qurbani near me, udhiyah booking in your city — plus Google Business Profile setup",
+      "Package pages for goat, lamb and beef share: price, expected weight, deposit, pickup or delivery, and the charity-third option, in your own wording",
+      "Online deposit booking with WhatsApp confirmation, replacing cash and money-order reservations",
+      "Early-bird and monthly-plan pages, so families can commit months ahead and spread the cost",
+      "Trust videos — farm tour, pasture and animal care, your team at work; graphic slaughter footage never, and people filmed only with written consent",
+      "Aqiqah and sadaqah booking pages that keep the funnel earning after Eid, plus monthly plain-number reporting"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A farmer's hands holding a smartphone over a wooden desk with a reservation notebook, sheep grazing in the pasture outside the window",
+        "caption": "From cash deposits and a ringing phone to online booking with WhatsApp confirmation — the same farm, with the season's reservations committed months ahead.",
+        "src": "/images/services/qurbani-reservation-funnel-booking.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Your animal numbers, prices and pickup arrangements decide how many families book; those are yours alone. What we build is the route to paid reservations: local search pages matched to how families search, package pages with clear deposits, online booking with WhatsApp confirmation, and trust videos, reported plainly every month.",
+        "q": "Can you guarantee a number of Qurbani reservations for our farm?"
+      },
+      {
+        "a": "The one-time setup is $999 to $1,999 — local search and Google Business Profile setup, package and deposit booking pages, and your first farm trust videos — plus a seasonal retainer of $399 to $699 a month from January to May, or a per-reservation commission model if you prefer. It starts with a free reservation audit, so you see the gap first.",
+        "q": "How much does the Qurbani Reservation Funnel cost?"
+      },
+      {
+        "a": "Never. We do not perform Qurbani, certify anything halal, or give a fatwa on any question — zabiha method, charity-third, aqiqah timing or anything else. Every religious and certification statement on your pages comes from your own documents and your own scholars, checked by you before publication. We bring paid reservations to your licensed farm; the amanat itself stays entirely yours.",
+        "q": "Do you perform, certify or give religious rulings on Qurbani?"
+      },
+      {
+        "a": "Because selling out late, by phone, with cash deposits is exactly where the money leaks: no-shows, weeks of phone load in your busiest season, and families who wanted to book early online going to a farm that let them. Early paid deposits, monthly plans and WhatsApp confirmations fill your limited slots sooner, with committed families and far fewer calls.",
+        "q": "Our slots sell out by phone every year. Why do we need online booking?"
+      },
+      {
+        "a": "No. Graphic slaughter footage never appears in anything we make. Our trust videos show the farm, the pasture, animal care, your team at work and clean packed parcels ready for pickup — the transparency families actually want before they reserve. Any person filmed appears only with written consent, and your certification is presented only in your own documented wording.",
+        "q": "Will you film the slaughter for marketing videos?"
+      }
+    ],
+    "image": "/images/services/qurbani-reservation-funnel-hero.jpg",
+    "imageAlt": "Goats and sheep grazing in a green pasture behind a wooden fence at golden hour, with a red barn and rolling hills behind",
+    "imageCaption": "Your animals, your land and your name in the community already exist. What is missing is the route that turns a family searching tonight into a paid reservation.",
+    "isNew": true,
+    "name": "Qurbani Reservation Funnel for Halal Farms and Slaughterhouses",
+    "priceLabel": "$999–$1,999 setup + $399–$699/mo seasonal",
+    "priceNote": "The one-time setup is $999–$1,999, plus a seasonal retainer of $399–$699 a month from January to May — or a per-reservation commission model if you prefer. Start with a free reservation audit: we show you exactly what a family searching tonight finds, before any money changes hands.",
+    "problem": [
+      "Somewhere outside Houston, London or Toronto this winter, a father is planning his family's Qurbani months ahead, the way careful families do. He does not drive to your farm gate to ask — he searches qurbani near me or udhiyah booking with his city name, on his phone, at night. What he finds is a charity campaign asking for a donation abroad, a butcher selling meat boxes, and — somewhere far down — your farm, if it appears at all, with a phone number, no prices, no packages and no way to reserve. He books with whoever lets him pay a deposit online and confirm on WhatsApp. Your slots were limited, your animals were well raised, and the reservation went to a farm he could actually book.",
+      "That search is growing, because Qurbani itself is moving online. Eid al-Adha 2027 is expected around 16 May 2027, and farms must arrange animals well before the season, so the reservation window is opening now. In the UAE, home-delivered Udhiya demand was forecast to grow by roughly 200% for Eid 2026, and online Qurbani services elsewhere report steady year-on-year growth. Premium models are proving what families will pay for transparency: one Washington farm sells an Eid-to-Eid goat at $3,500 all-inclusive — a $500 deposit plus $300 a month — with weekly photo and video updates. Local prices are strong too: US goat and lamb Qurbani commonly runs $375 to $475, a beef share $375 to $425, and a whole cow $1,795 or more, with slots everywhere marked limited. Yet one well-known Maryland slaughterhouse was still taking only cash deposits and mail-in money orders in 2026. The demand has moved online. The booking process at most local farms has not."
+    ],
+    "process": [
+      {
+        "text": "We search the way a family searches — qurbani near me, udhiyah booking in your city — check your pages, profile and booking route, and show you the gap in plain screenshots.",
+        "title": "Free reservation audit"
+      },
+      {
+        "text": "Local search pages, package and deposit booking pages with WhatsApp confirmation, and early-bird and monthly-plan pages — every religious and certification statement in your own documented wording.",
+        "title": "We build the reservation funnel"
+      },
+      {
+        "text": "Farm and animal-care videos through the season, deposit and pickup reminders that cut no-shows, aqiqah and sadaqah pages after Eid, and monthly reporting of searches, bookings and deposits.",
+        "title": "Trust video, reminders and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. Eid al-Adha 2027 is expected around 16 May 2027, and because farms arrange animals in advance, families who book early are booking now. Online Qurbani is growing fast: UAE home-delivered Udhiya demand was forecast up roughly 200% for Eid 2026, and a Washington farm's $3,500 Eid-to-Eid goat — $500 deposit, $300 a month, weekly photo and video updates — shows families will pay a premium for transparency and a monthly plan. Published US prices put goat and lamb Qurbani at $375 to $475, beef shares at $375 to $425 and a whole cow at $1,795 or more, so twenty extra paid reservations at around $400 is roughly $8,000 of season revenue — many times a seasonal retainer. The honest competition note: generic farm and butcher marketing agencies exist, and charity Qurbani campaigns are everywhere, but search shows no specialist building a done-for-you reservation funnel — local search, deposit booking, WhatsApp confirmation and trust video — for local halal farms in the US, UK and Canada. The honest limits: this is seasonal work, your capacity is limited, and we never perform or certify Qurbani or give a fatwa — certification wording comes only from your own documents.",
+    "related": [
+      "halal-meat-box-subscription-funnel",
+      "halal-grocery-whatsapp-pre-order"
+    ],
+    "short": "Done-for-you Qurbani reservation system for local halal farms and slaughterhouses — local search pages, package and deposit booking pages, WhatsApp confirmation, early-bird and monthly-plan pages, and farm trust videos, with aqiqah and sadaqah bookings year-round.",
+    "slug": "qurbani-reservation-funnel"
   }
 ];
 
