@@ -14,9 +14,41 @@ export default function BooksPage() {
     <div className="wrap page">
       <h1>Books &amp; digital products</h1>
       <p className="lead">
-        Our first products are in production. Nothing here is for sale yet — what you see
-        below is an honest preview, and you can ask to be notified on WhatsApp when each
-        product is ready.
+        Our first children&apos;s Islamic books are ready — in Hindi, Urdu and English,
+        with Arabic duas in the original. Each book has a launch price, and readers who
+        receive a promo code can download their copy free.
+      </p>
+      <div className="grid">
+        <div className="card">
+          <h3>Ramadan Activity Book for Kids</h3>
+          <p>
+            A 7-day starter journey for ages 4–8: one good deed every day, a Ramadan quiz,
+            a good-deed tracker and a colouring page. Hindi, Urdu and English editions.
+          </p>
+          <p className="small"><strong>Launch price: $5.99</strong> — free download with a promo code.</p>
+        </div>
+        <div className="card">
+          <h3>30 Short Islamic Stories for Kids — Part 1</h3>
+          <p>
+            The first 10 original moral stories for ages 4–8: honesty, kindness, patience,
+            sharing and dua — each ending with a simple lesson. Hindi, Urdu and English editions.
+          </p>
+          <p className="small"><strong>Launch price: $6.99</strong> — free download with a promo code.</p>
+        </div>
+        <div className="card">
+          <h3>My First Duas Book</h3>
+          <p>
+            12 everyday duas for ages 4–8 with Arabic text and meaning: waking up, eating,
+            entering the home and masjid, dua for parents and for knowledge.
+            Hindi, Urdu and English editions.
+          </p>
+          <p className="small"><strong>Launch price: $4.99</strong> — free download with a promo code.</p>
+        </div>
+      </div>
+      <p className="lead">
+        Promo-code download opens on our books platform shortly. If you received a code
+        from our YouTube channel, the Noor website or the Quran app, keep it safe — and
+        message us on WhatsApp if you need help.
       </p>
       <div className="grid">
         <div className="card">
