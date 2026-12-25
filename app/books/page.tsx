@@ -20,6 +20,7 @@ export default function BooksPage() {
       </p>
       <div className="grid">
         <div className="card">
+          <img src="/books/ramadan-activity-cover.jpg" alt="Ramadan Activity Book for Kids cover with mosque, crescent moon and lanterns" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", objectPosition: "top", borderRadius: "8px", display: "block", marginBottom: "0.8rem" }} />
           <h3>Ramadan Activity Book for Kids</h3>
           <p>
             A 7-day starter journey for ages 4–8: one good deed every day, a Ramadan quiz,
@@ -28,6 +29,7 @@ export default function BooksPage() {
           <p className="small"><strong>Launch price: $5.99</strong> — free download with a promo code.</p>
         </div>
         <div className="card">
+          <img src="/books/islamic-stories-cover.jpg" alt="30 Short Islamic Stories for Kids cover with mosque, palm tree and crescent moon" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", objectPosition: "top", borderRadius: "8px", display: "block", marginBottom: "0.8rem" }} />
           <h3>30 Short Islamic Stories for Kids — Part 1</h3>
           <p>
             The first 10 original moral stories for ages 4–8: honesty, kindness, patience,
@@ -36,6 +38,7 @@ export default function BooksPage() {
           <p className="small"><strong>Launch price: $6.99</strong> — free download with a promo code.</p>
         </div>
         <div className="card">
+          <img src="/books/my-first-duas-cover.jpg" alt="My First Duas Book cover with open book and lanterns" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", objectPosition: "top", borderRadius: "8px", display: "block", marginBottom: "0.8rem" }} />
           <h3>My First Duas Book</h3>
           <p>
             12 everyday duas for ages 4–8 with Arabic text and meaning: waking up, eating,
