@@ -27,6 +27,7 @@ export default function BooksPage() {
             a good-deed tracker and a colouring page. Hindi, Urdu and English editions.
           </p>
           <p className="small"><strong>Launch price: $5.99</strong> — free download with a promo code.</p>
+          <p><a className="btn btn-primary" href="https://readnest.rf.gd" target="_blank" rel="noopener noreferrer">Download with promo code</a></p>
         </div>
         <div className="card">
           <img src="/books/islamic-stories-cover.jpg" alt="30 Short Islamic Stories for Kids cover with mosque, palm tree and crescent moon" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", objectPosition: "top", borderRadius: "8px", display: "block", marginBottom: "0.8rem" }} />
@@ -36,6 +37,7 @@ export default function BooksPage() {
             sharing and dua — each ending with a simple lesson. Hindi, Urdu and English editions.
           </p>
           <p className="small"><strong>Launch price: $6.99</strong> — free download with a promo code.</p>
+          <p><a className="btn btn-primary" href="https://readnest.rf.gd" target="_blank" rel="noopener noreferrer">Download with promo code</a></p>
         </div>
         <div className="card">
           <img src="/books/my-first-duas-cover.jpg" alt="My First Duas Book cover with open book and lanterns" style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", objectPosition: "top", borderRadius: "8px", display: "block", marginBottom: "0.8rem" }} />
@@ -46,12 +48,13 @@ export default function BooksPage() {
             Hindi, Urdu and English editions.
           </p>
           <p className="small"><strong>Launch price: $4.99</strong> — free download with a promo code.</p>
+          <p><a className="btn btn-primary" href="https://readnest.rf.gd" target="_blank" rel="noopener noreferrer">Download with promo code</a></p>
         </div>
       </div>
       <p className="lead">
-        Promo-code download opens on our books platform shortly. If you received a code
-        from our YouTube channel, the Noor website or the Quran app, keep it safe — and
-        message us on WhatsApp if you need help.
+        Promo-code download is live on our books platform, ReadNest. If you received a
+        code from our YouTube channel, the Noor website or the Quran app, use it there
+        to download free — and message us on WhatsApp if you need help.
       </p>
       <div className="grid">
         <div className="card">
