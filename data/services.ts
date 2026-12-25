@@ -6274,6 +6274,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you Qurbani reservation system for local halal farms and slaughterhouses — local search pages, package and deposit booking pages, WhatsApp confirmation, early-bird and monthly-plan pages, and farm trust videos, with aqiqah and sadaqah bookings year-round.",
     "slug": "qurbani-reservation-funnel"
+  },
+  {
+    "audiences": [
+      "Independent swim schools with empty off-peak hours — Sunday evenings, weekday mornings",
+      "Private pool operators near diaspora cities in the US, UK, Canada and Australia",
+      "Schools that can staff female instructors and lifeguards and arrange a privacy setup",
+      "Operators who want term enrollment and a waitlist, not one-off drop-in sessions"
+    ],
+    "deliverables": [
+      "Local search pages matched to real searches — women only swim lessons near me, Muslim women swimming in your city — plus Google Business Profile setup",
+      "A privacy-first landing page: female instructors and lifeguards, curtains or covered windows, no cameras and no filming, hijab and burkini welcome, changing privacy — stated plainly",
+      "Waitlist and term enrollment funnel, so interest becomes paid term places and the next cohort is already queued",
+      "Facility-only short videos — empty pool tour, privacy setup, changing area, female instructor introduction with her written consent; learners never filmed",
+      "Term launch calendar timed to January fitness demand and spring and summer enrollment, with re-enrollment reminders each term",
+      "Monthly plain-number reporting: searches, waitlist joins, enrollments and re-enrollments"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A swim school reception desk with a blank open enrollment notebook and a smartphone, looking through glass onto an empty indoor pool",
+        "caption": "From an empty Sunday-evening block to a waitlist and paid term enrollment — the same pool, with its quietest hours finally earning.",
+        "src": "/images/services/women-only-swim-block-funnel-booking.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Your location, term price, session time and female staffing decide how many women enrol; those are yours alone. What we build is the route to a full block: local search pages matched to how women search, a privacy-first landing page, waitlist and term enrollment, and facility-only videos, reported plainly every month.",
+        "q": "Can you guarantee a full women-only cohort for our pool?"
+      },
+      {
+        "a": "The one-time launch setup is $999 to $1,999 — local search and Google Business Profile setup, the privacy-first landing and enrollment pages, and your first facility videos — plus a retainer of $399 to $699 a month, term-wise. It starts with a free off-peak block audit, so you see exactly what your empty hours could earn first.",
+        "q": "How much does the Women-Only Swim Block Funnel cost?"
+      },
+      {
+        "a": "Never. We do not teach swimming, and we never supply instructors or lifeguards. Your own certified female staff run every session, and your school arranges the privacy setup — curtains or covered windows, changing privacy, no cameras. We bring enrolled women to your pool; the teaching, safety and staffing stay entirely with your qualified team, as they should.",
+        "q": "Do you teach swimming or provide instructors and lifeguards?"
+      },
+      {
+        "a": "No. Learners are never photographed or filmed for anything we make — that rule is the foundation of the whole offer. Our videos show the empty pool, the privacy setup, the changing area and, only with her own written consent, your female instructor introducing herself. For a woman deciding whether she can trust your pool, that restraint is the trust signal.",
+        "q": "Will learners be photographed or filmed for marketing?"
+      },
+      {
+        "a": "In the hours that are not busy: Sunday evenings, weekday mornings, the off-peak blocks that sit empty while your children's classes fill. A women-only cohort uses water you already heat and staff you already schedule around, at times that do not touch your core program. The free audit maps your timetable first, so the block we launch never cannibalises a single children's class.",
+        "q": "Our pool is busy with children's classes. Where does this fit?"
+      }
+    ],
+    "image": "/images/services/women-only-swim-block-funnel-hero.jpg",
+    "imageAlt": "An empty private indoor pool with lane ropes and sheer privacy curtains over tall windows, folded towels on a wooden bench in morning light",
+    "imageCaption": "Your pool, your water and your empty off-peak hours already exist. What is missing is the route that turns a woman searching tonight into an enrolled term place.",
+    "isNew": true,
+    "name": "Women-Only Swim Block Funnel for Independent Swim Schools",
+    "priceLabel": "$999–$1,999 setup + $399–$699/mo term-wise",
+    "priceNote": "The one-time launch setup is $999–$1,999, plus a retainer of $399–$699 a month, term-wise. Start with a free off-peak block audit: we map your empty hours and show you exactly what a searching woman finds today, before any money changes hands.",
+    "problem": [
+      "On a Sunday evening in Minneapolis, London or Toronto, your pool sits warm, lit and empty — the children's classes are done, the lanes are still, and the water you are paying to heat earns nothing. Across town, a woman who has wanted to learn to swim for years is searching women only swim lessons near me on her phone. She is not looking for a mixed public session with glass walls and phone cameras; she is looking for female instructors, covered windows, private changing and a clear promise that nobody will film her. What she finds is a council leisure page, a children's swim school that never mentions adult women, and nothing she can actually enrol in. She closes the tab. Your empty block stays empty, and her term fee goes nowhere.",
+      "That search is growing, because the demand is documented. London Sport and Swim England have launched a women-only swimming toolkit for leisure providers, after research found 97% of British Muslim women want to be more active while 37% take part in no sport at all — with the lack of a women-only environment a leading reason. Live cohorts are filling: in Minnesota, private lessons for Muslim women at a swim school have signed up 175 women since summer 2025, at about $33 a lesson across an 11-week term, in a Sunday off-peak block; in Canberra, more than 50 women registered interest as soon as a program was promoted online. Adult learn-to-swim is a vast untapped market — the CDC reports 55% of US adults have never had a swimming lesson — and ladies-only lessons already sell at £55 to £60 a month in the UK. The women are searching. The private schools who could serve them are invisible."
+    ],
+    "process": [
+      {
+        "text": "We map your timetable's empty hours, search the way a woman searches — women only swim lessons near me — and show you the gap in plain screenshots, including the staffing and privacy requirements stated up front.",
+        "title": "Free off-peak block audit"
+      },
+      {
+        "text": "Local search pages, the privacy-first landing page, waitlist and term enrollment, and facility-only videos — every privacy promise checked against what your pool actually provides before publication.",
+        "title": "We build the launch funnel"
+      },
+      {
+        "text": "Term launch timed to enrollment season, waitlist filling the next cohort, re-enrollment reminders each term, and monthly reporting of searches, joins and enrollments.",
+        "title": "Cohort launch, re-enrollment and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. London Sport and Swim England built a women-only swimming toolkit for providers because 97% of British Muslim women want to be more active while 37% do no sport, largely for lack of a women-only environment. In Minnesota, 175 Muslim women have signed up for private lessons since summer 2025 at about $33 a lesson over an 11-week term — a cohort of 24 to 30 women is roughly $8,700 to $10,900 a term, earned in hours that would otherwise sit empty. In Canberra, 50-plus women registered interest the moment a program was promoted online, and UK ladies-only lessons sell at £55 to £60 a month. The honest competition note: generic swim-school marketing agencies exist, but they sell children's classes only — adult women-only cohorts are not in their playbook, and today's women-only sessions are mostly grant-funded community programs with weak marketing. Search shows no specialist filling private swim schools' off-peak blocks with a Muslim women cohort. The honest limits: your school must arrange female instructors, lifeguards and the privacy setup, and we never guarantee enrollment.",
+    "related": [
+      "modest-member-funnel",
+      "sisterhood-travel-booking-funnel"
+    ],
+    "short": "Done-for-you women-only off-peak block launch for independent swim schools and private pool operators — local search pages, a privacy-first landing page, waitlist and term enrollment funnel, and facility-only videos that fill empty hours with a Muslim women cohort.",
+    "slug": "women-only-swim-block-funnel"
   }
 ];
 

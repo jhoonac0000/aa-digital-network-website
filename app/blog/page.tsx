@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-swim-schools-fill-women-only-off-peak-blocks">
+            <img className="card-img" src="/images/blog/how-swim-schools-fill-women-only-off-peak-blocks.jpg" alt="A quiet empty indoor pool at dawn with frosted privacy glass panels, blue lane lines and folded towels on a wooden bench" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-swim-schools-fill-women-only-off-peak-blocks">How Swim Schools Fill Women-Only Off-Peak Blocks</Link></h3>
+            <p>Women are searching for private, women-only swim lessons now. Here is the funnel we build so they find your pool and enrol for the term.</p>
+            <p className="small"><Link href="/services/women-only-swim-block-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-farms-win-qurbani-reservations">
             <img className="card-img" src="/images/blog/how-halal-farms-win-qurbani-reservations.jpg" alt="A Muslim family seen from behind at a wooden fence, looking over a green pasture where sheep and goats graze in morning light" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-farms-win-qurbani-reservations">How Halal Farms Win Qurbani Reservations</Link></h3>

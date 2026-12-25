@@ -171,6 +171,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/bilingual-parent-funnel`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-myopia-control-practices-win-parent-consultations`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/qurbani-reservation-funnel`, lastModified: "2026-12-24", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-halal-farms-win-qurbani-reservations`, lastModified: "2026-12-24", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-halal-farms-win-qurbani-reservations`, lastModified: "2026-12-24", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/women-only-swim-block-funnel`, lastModified: "2026-12-25", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-swim-schools-fill-women-only-off-peak-blocks`, lastModified: "2026-12-25", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
