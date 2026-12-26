@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-certifiers-win-qualified-applications">
+            <img className="card-img" src="/images/blog/how-halal-certifiers-win-qualified-applications.jpg" alt="An export warehouse with stacked plain cardboard cartons on pallets and a pallet jack beside open loading doors" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-certifiers-win-qualified-applications">How Halal Certifiers Win Qualified Applications</Link></h3>
+            <p>Manufacturers are searching halal certification cost now, ahead of export deadlines. Here is the funnel we build so they apply to you.</p>
+            <p className="small"><Link href="/services/halal-certification-applicant-pipeline-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-swim-schools-fill-women-only-off-peak-blocks">
             <img className="card-img" src="/images/blog/how-swim-schools-fill-women-only-off-peak-blocks.jpg" alt="A quiet empty indoor pool at dawn with frosted privacy glass panels, blue lane lines and folded towels on a wooden bench" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-swim-schools-fill-women-only-off-peak-blocks">How Swim Schools Fill Women-Only Off-Peak Blocks</Link></h3>

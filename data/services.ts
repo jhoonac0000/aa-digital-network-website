@@ -6352,6 +6352,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you women-only off-peak block launch for independent swim schools and private pool operators — local search pages, a privacy-first landing page, waitlist and term enrollment funnel, and facility-only videos that fill empty hours with a Muslim women cohort.",
     "slug": "women-only-swim-block-funnel"
+  },
+  {
+    "audiences": [
+      "Small and independent halal certifying bodies in the US, UK and Canada",
+      "Solo halal compliance consultants and boutique certification practices",
+      "Certifiers with food manufacturing, meat processing, restaurant, cosmetics or supplement scopes",
+      "Bodies whose recognition matters to exporters targeting Indonesia, Malaysia and GCC markets"
+    ],
+    "deliverables": [
+      "Scope landing pages — food manufacturing, restaurants, meat processing, cosmetics and supplements, export — each matched to how manufacturers actually search",
+      "A certification cost and timeline estimator lead magnet: SKUs, facility and target market in, an honest estimate range and process steps out, with the scoping call booked",
+      "Export-deadline content in plain language — Indonesia, Malaysia and GCC requirements explained without jargon, verified against official sources before publication",
+      "Outreach to food, cosmetic, snack, sauce and supplement brands and export-ready manufacturers near a certification decision, approved by you before sending",
+      "Process explainer videos — the steps of certification, what an audit looks like, how renewal works — with no fatwa and no certificate promises",
+      "Monthly plain-number reporting: searches, estimator completions, scoping calls and qualified applications"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A consultant desk with a blank open notebook, a laptop showing a blurred generic dashboard, unlabelled ingredient sample jars and a calculator",
+        "caption": "From a manufacturer guessing at cost and timeline to an estimator, a scoping call and a qualified application on your desk.",
+        "src": "/images/services/halal-certification-applicant-pipeline-funnel-estimator.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. Certification is your audit and your decision, always; we never promise a certificate to anyone. What we build is the route to qualified applications: scope pages matched to how manufacturers search, a cost and timeline estimator, export-deadline content, and outreach, reported plainly every month.",
+        "q": "Can you guarantee certificates or a set number of applicants?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000 — scope landing pages, the cost and timeline estimator lead magnet, and your first deadline-content pages — plus a retainer of $499 to $799 a month. It starts with a free applicant visibility audit, so you see exactly what searching manufacturers find today first.",
+        "q": "How much does the Applicant Pipeline Funnel cost?"
+      },
+      {
+        "a": "Never. We do not certify anything, audit facilities, or give fatwas and religious rulings of any kind. The audit, the standard applied and the certification decision stay entirely with your qualified auditors and scholars, as they should. We bring qualified applications and scoping calls to your desk; the judgement is always yours alone.",
+        "q": "Do you certify products or give religious rulings?"
+      },
+      {
+        "a": "Food, snack, sauce, supplement and cosmetic brands and export-ready manufacturers in the US, UK and Canada who are near a certification decision — new brands, growing product lines, and exporters preparing for Indonesia, Malaysia and GCC requirements. Every list is built for your scopes and recognition, and you approve the outreach before it sends.",
+        "q": "Which manufacturers will you reach out to?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. Large certifiers and global inspection firms have their own teams; small bodies and solo consultants run on referrals and an old website. One manufacturer applicant, renewed annually, is worth more than a year of this retainer, which is why the funnel is priced for a small body.",
+        "q": "We are a small certifying body. Is this built for us?"
+      }
+    ],
+    "image": "/images/services/halal-certification-applicant-pipeline-funnel-hero.jpg",
+    "imageAlt": "A clean food manufacturing facility with a stainless steel production line, sealed packaged products on a conveyor and quality-check equipment",
+    "imageCaption": "Your auditors, your standards and your recognition already exist. What is missing is the route that turns a manufacturer searching tonight into a qualified application.",
+    "isNew": true,
+    "name": "Halal Certification Applicant Pipeline Funnel for Certifying Bodies & Consultants",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a retainer of $499–$799 a month. Start with a free applicant visibility audit: we search the way manufacturers search and show you exactly what they find today, before any money changes hands.",
+    "problem": [
+      "Somewhere in Chicago, Toronto or Birmingham tonight, the founder of a growing snack brand is searching halal certification cost on her phone. She has twelve SKUs, a co-packer, and a distributor asking whether her products can enter Indonesia and Malaysia. She is not looking for a lecture; she wants to know what certification costs, how long it takes, which scope covers her facility, and who she can trust with her product line. What she finds is a large certifier's generic form, a consultant's five-year-old website with no pricing guidance at all, and a forum thread full of guesses. She closes the tab and puts the decision off another quarter. Your auditors had the capacity. Her application — worth thousands of dollars a year, renewed annually — simply never reached you.",
+      "That search is growing, because the deadlines behind it are real. Indonesia has extended mandatory halal certification for imported food and beverages to 18 October 2028 — the obligation stands, and exporters now have a preparation window of roughly twenty-two months in which the certifiers who build a pipeline will capture the wave. Malaysia updated its list of recognised foreign halal bodies in January 2026, keeping export recognition a live commercial question. Market estimates put corporate halal certification services at about $555 million in 2025, growing toward roughly $970 million by 2032. And the value of a single applicant is unusually high: US food-manufacturing certification commonly runs $3,000 to $10,000 or more a year, and export-grade recognition can reach $15,000 to $35,000 or more. One manufacturer applicant can repay a full year of marketing. The manufacturers are searching. The small certifiers who could serve them are invisible."
+    ],
+    "process": [
+      {
+        "text": "We search halal certification cost and your scope terms the way a manufacturer searches, and show you the gap in plain screenshots — including which scopes and export markets your funnel should lead with.",
+        "title": "Free applicant visibility audit"
+      },
+      {
+        "text": "Scope landing pages, the cost and timeline estimator, and export-deadline content — every claim checked against your own standards and official sources, with the certification decision stated as yours alone.",
+        "title": "We build the applicant funnel"
+      },
+      {
+        "text": "Approved outreach to brands near a certification decision, estimator completions routed to scoping calls, renewal reminders each year, and monthly reporting of searches, calls and qualified applications.",
+        "title": "Outreach, scoping calls and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. Indonesia's mandatory halal certification for imported food and beverages now runs to 18 October 2028, giving exporters a defined preparation window; Malaysia refreshed its recognised foreign halal bodies list in January 2026. Corporate halal certification services are estimated at about $555 million in 2025, growing at roughly 8.3% a year toward about $970 million by 2032, inside a broader halal food market measured in the trillions. A single US food-manufacturing applicant is commonly worth $3,000 to $10,000 or more a year, export-grade recognition $15,000 to $35,000 or more, and renewal repeats annually — so one applicant can cover a year of this retainer. The honest competition note: large certifiers and global firms have their own teams, and search shows only one specialist selling lead generation to certifiers, UK-focused from about £499 a month; small US and Canadian bodies have no done-for-you applicant funnel at an offshore price. The honest limits: the prospect pool of small certifiers is genuinely small, deadlines must be re-verified against official sources before any pitch, and we never guarantee applicants or certificates.",
+    "related": [
+      "halal-local-seo",
+      "halal-supplements-funnel"
+    ],
+    "short": "Done-for-you applicant funnel for small halal certifying bodies and compliance consultants — scope landing pages, a certification cost and timeline estimator, export-deadline content, and outreach that brings qualified manufacturer applications to your desk.",
+    "slug": "halal-certification-applicant-pipeline-funnel"
   }
 ];
 
