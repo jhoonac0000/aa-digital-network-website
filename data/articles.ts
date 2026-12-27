@@ -8926,6 +8926,100 @@ export const ARTICLES: Article[] = [
     "service": "halal-certification-applicant-pipeline-funnel",
     "slug": "how-halal-certifiers-win-qualified-applications",
     "title": "How Halal Certifiers Win Qualified Applications"
+  },
+  {
+    "excerpt": "Learners are searching CNA classes near me now, ahead of January cohorts. Here is the bilingual funnel we build so they enrol with you.",
+    "extraImages": [
+      {
+        "after": "The funnel we build, page by page",
+        "alt": "A phlebotomy training station with a practice arm, sample tubes in a rack, gloves and a tourniquet on a clean bench",
+        "caption": "Your skills lab and instructors already exist. We build everything around them: the program pages, the bilingual answers and the callback route.",
+        "src": "/images/blog/how-healthcare-career-schools-fill-every-cohort-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee enrollments, jobs or financial aid for our students?",
+        "a": "No — and be careful with anyone who says they can. Admission, job placement and aid depend on your programs, your approvals and each student. What we build is the route to qualified inquiries: program and start-date pages, bilingual inquiry pages, a WhatsApp callback funnel and local search, reported plainly every month."
+      },
+      {
+        "q": "How much does the Bilingual Cohort Enrollment Funnel cost?",
+        "a": "The one-time funnel build is $1,000 to $2,000 — program and start-date landing pages, Urdu, Arabic and English inquiry pages, and your first instructor and facility videos — plus a retainer of $499 to $799 a month. It starts with a free cohort visibility audit, so you see exactly what searching learners find today first."
+      },
+      {
+        "q": "Will you mention Workforce Pell or WIOA in our marketing?",
+        "a": "Only for programs your school is actually approved for, and only after your own compliance review of every word. Funding rules are specific — eligible programs, completion and placement conditions, state approval — and a careless claim can put your school at risk. We write the plain-language explanation; you verify and approve it before anything publishes."
+      },
+      {
+        "q": "Do you film patients or clinical sites?",
+        "a": "Never. Patients are never filmed for anything we make. Our videos show your empty skills lab, your classrooms, your equipment and, only with written consent, your instructors introducing themselves. For a learner deciding whether she can trust your school, that restraint is the trust signal."
+      },
+      {
+        "q": "We are a small single-campus school. Is this built for us?",
+        "a": "Yes — that is exactly who it is built for. Large enrollment agencies chase high-tuition programs and charge cost-per-enrollment figures a CNA class cannot carry. One or two extra enrollments a cohort can repay this retainer, which is why the funnel is priced for a small independent school."
+      }
+    ],
+    "image": "/images/blog/how-healthcare-career-schools-fill-every-cohort.jpg",
+    "imageAlt": "The exterior of a small independent healthcare training school building in an American suburb at golden hour, glass entrance doors and empty parking",
+    "imageCaption": "January cohorts are forming and learners are searching now. Our funnel makes your school the answer they find and enrol with.",
+    "related": [
+      {
+        "slug": "how-muslim-tutoring-centers-win-more-students",
+        "title": "How Muslim Tutoring Centers Win More Students"
+      },
+      {
+        "slug": "how-bilingual-speech-therapists-win-more-bookings",
+        "title": "How Bilingual Speech Therapists Win More Bookings"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: be findable when learners search for your next start date",
+        "paragraphs": [
+          "If you run an independent healthcare career school — CNA, phlebotomy, patient care technician or medical assistant — in Houston, Dallas, Chicago, New York, New Jersey, Dearborn or Atlanta, learners are searching for you right now, and most of them cannot find you. They type CNA classes near me, phlebotomy school near me and medical assistant program with your city name, and what answers them is a large college's generic page, a directory with no dates, or your own website with no tuition, no start date and no total cost. Our Bilingual Cohort Enrollment Funnel exists to make your school that answer: a landing page for every program and every start date, Urdu, Arabic and English inquiry pages that answer the questions immigrant and Muslim women learners actually ask, a WhatsApp callback funnel in their own language, Google Business Profile and local search, and instructor and facility videos. It is a done-for-you service for small single-campus schools, and it starts with a free cohort visibility audit, so you can see exactly what searching learners find today before paying anything.",
+          "The timing matters, because January is the peak season for career-change cohorts and a new funding story is spreading at the same moment. Workforce Pell Grants took effect on 1 July 2026: for the first time, some short programs of 8 to 14 weeks and 150 to 599 clock hours can be eligible for federal Pell support, for governor-approved programs at accredited institutions meeting 70% completion and 70% placement conditions, with states approving programs through late 2026. Learners are hearing that short healthcare training may now be funded, and they are searching for schools that can explain it honestly. The school whose pages answer cost, dates and funding in plain words — in English, Urdu and Arabic — is the school whose January and February cohorts fill. The only question is whether that school is yours."
+        ]
+      },
+      {
+        "heading": "One or two enrollments repay the whole funnel",
+        "paragraphs": [
+          "This demand is documented, not imagined. The US Bureau of Labor Statistics, in its 2025 to 2035 projections, puts medical assistants at about 12.9% growth with roughly 109,700 openings a year, phlebotomists at about 6.8% growth with roughly 18,000 openings a year, and nursing assistants at roughly 196,200 openings a year, driven mostly by replacement demand. Healthcare support overall grows about 13.3%, against about 3.5% for all jobs. Behind every one of those openings is a learner who must first find a school, understand the cost, and trust it enough to enrol — and in diaspora cities, a large share of those learners are immigrant women asking questions no generic college page answers.",
+          "The arithmetic of a single seat is what makes this funnel work. Live tuition examples put CNA around $1,150 to $1,250, phlebotomy around $1,399, patient care technician around $3,599, and medical assistant from about $3,000 to $5,999. Your instructor and your clinical slot are fixed costs whether the cohort is full or half empty, so one or two extra enrollments in a cohort can repay a month of this retainer, and a filled medical assistant cohort repays many months. Yet small schools market as if seats were worthless: word of mouth, a Facebook page, and a website with no program pages, no start dates and no total cost. Here is the problem we see in audit after audit: the school has done the hard part — instructors, skills lab, clinical relationships, state approval — and then waits silently while learners search, find a bigger name, and enrol there. Your training was never the problem. The route to your training was."
+        ]
+      },
+      {
+        "heading": "Why bilingual, boundary-safe copy decides this enrollment",
+        "paragraphs": [
+          "Honesty first: trade-school enrollment agencies exist, and some are good at what they do. But they chase programs with $10,000 to $23,000 tuition — electrician and HVAC schools — and their published cost-per-enrollment runs around $700 to $756, which a $1,250 CNA class simply cannot carry. Small single-campus healthcare schools are too small for them to bother with, so those schools are left to Facebook and word of mouth. And no specialist we can find builds an Urdu and Arabic, hijab-and-prayer-aware enrollment funnel. There is a reason for the gap: education marketing is compliance-sensitive, and the copy requires cultural literacy at the same time. A generic agency will not answer whether clinicals are hijab-friendly, whether prayer breaks are respected, or whether women instructors teach the class — and worse, it might promise jobs or aid that no school may promise.",
+          "So the copy that fills a cohort is careful copy. It answers the real questions plainly — hijab-friendly clinicals, prayer breaks, women instructors, payment plans, total cost with nothing hidden — and only promises what your school actually provides, checked with you before publication. It never guarantees admission, job placement or financial aid. Workforce Pell and WIOA are mentioned only for programs your school is approved for, only in wording your own compliance review has approved, because a careless funding claim can put your school at risk. Patients are never filmed, ever; our videos show your empty skills lab, your equipment and your instructors. For a woman entrusting your school with her career change and her dignity, that restraint is not a limitation. It is the trust signal itself, and it is exactly the copy our halal-only, Urdu-speaking team writes every day."
+        ]
+      },
+      {
+        "heading": "The funnel we build, page by page",
+        "paragraphs": [
+          "The heart of the funnel is a page for every program and every start date, because learners do not search for healthcare training in general — they search for their situation. CNA, phlebotomy, patient care tech and medical assistant each get pages matched to the phrases learners type, with tuition, schedule, clinical site, program length and total cost in plain words, and the next start date stated where nobody can miss it. Beside them sit the bilingual inquiry pages: the same honest answers in Urdu and Arabic, written for the questions immigrant and Muslim women learners ask at the kitchen table — hijab at clinicals, prayer breaks, women instructors, payment plans, and the approved funding routes explained without jargon. Each page is built to be found and understood: direct answers up front, clear headings, and the exact phrases learners search, so search engines and AI assistants alike can match your page to their question.",
+          "Around the pages we build the route from question to seat. A WhatsApp callback funnel lets a learner ask in her own language and book a tour or admissions call without phoning a stranger in a second language. Google Business Profile and local search work put your school on the map for CNA classes near me in your neighbourhoods, with hours, programs and start dates kept accurate. Then come the videos: a classroom tour, a skills-lab demonstration, your instructor introducing herself — filmed without a single patient, only with written consent. A learner who has seen your lab, heard your instructor, read the total cost and asked her questions in Urdu arrives at her tour already trusting you, and trust is what turns an inquiry into an enrolled seat.",
+          "Finally, the funnel runs on your cohort calendar instead of against it. Every start date gets its own launch: pages refreshed, waitlist worked, tour reminders sent, and the next cohort queued before the current one begins, because a new class every 4 to 15 weeks means the funnel never sleeps. January career-change demand, spring cohorts and autumn starts each get their moment. Monthly reporting keeps it honest: searches, page visits, inquiries, callbacks, tours and enrollments by program and cohort, in plain numbers. Cohorts return, funding news spreads, and new learners search every month; the funnel is built to compound with all three."
+        ]
+      },
+      {
+        "heading": "What the monthly retainer does, month by month",
+        "paragraphs": [
+          "The build makes you enrolable; the retainer, at $499 to $799 a month, keeps every cohort full. Every month we refresh program and start-date pages as dates and tuition change, publish instructor and facility videos, keep your Google profile and local pages accurate, work the waitlist into the next cohort, send tour and start-date reminders, and report the numbers plainly. Learners decide slowly — a shift pattern changes, childcare is arranged, a payment plan comes together — and the school that has been answering their questions clearly every month, in their own language, with a callback ready, is the school they enrol with when the moment comes. Between cohorts, the waitlist carries the funnel, so no class ever starts from zero.",
+          "Just as important is what the retainer never does. We never promise a set number of enrollments, because that depends on your programs, your tuition, your location and your reputation. We never guarantee admission, job placement or financial aid, and we never publish a funding claim your compliance review has not approved. We never film a patient, never invent testimonials, and never enrol beyond the capacity your instructors and clinical sites set — when a cohort is full, the page says so and the waitlist opens. And we are honest about fit: CNA-only schools with low tuition should weigh the economics carefully, which is why the free audit shows the arithmetic, with screenshots, before any money changes hands."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The Bilingual Cohort Enrollment Funnel is a one-time build of $1,000 to $2,000 — program and start-date landing pages, Urdu, Arabic and English inquiry pages, the WhatsApp callback funnel, and your first instructor and facility videos — plus a retainer of $499 to $799 a month. Set that against your own arithmetic: at CNA tuition around $1,150 to $1,250 and medical assistant tuition from about $3,000 to $5,999, one or two extra enrollments a cohort repay the retainer, while the large enrollment agencies' cost-per-enrollment of around $700 to $756 would consume most of a CNA seat before you have taught a single class. It starts with the free cohort visibility audit, so the first thing you receive is evidence, not an invoice.",
+          "What nobody can promise is a set number of enrollments — that belongs to your programs, your tuition, your city and your name, and anyone guaranteeing it should not be trusted with your school's compliance. What we can promise is the work: pages that match how learners search, bilingual answers to the questions that decide enrollment, a callback route in their own language, videos that build trust without ever filming a patient, and monthly numbers showing exactly what arrived. Learners in your city are searching tonight, January cohorts are forming, and your skills lab has seats they cannot see. Send us your details, and the first thing you will get back is the audit showing whether they can find you — the exact searches, the exact pages and the exact gaps, in plain screenshots you can judge for yourself before deciding anything at all."
+        ]
+      }
+    ],
+    "service": "bilingual-cohort-enrollment-funnel",
+    "slug": "how-healthcare-career-schools-fill-every-cohort",
+    "title": "How Healthcare Career Schools Fill Every Cohort"
   }
 ];
 

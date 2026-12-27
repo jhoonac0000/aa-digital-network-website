@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-healthcare-career-schools-fill-every-cohort">
+            <img className="card-img" src="/images/blog/how-healthcare-career-schools-fill-every-cohort.jpg" alt="The exterior of a small independent healthcare training school building in an American suburb at golden hour, glass entrance doors and empty parking" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-healthcare-career-schools-fill-every-cohort">How Healthcare Career Schools Fill Every Cohort</Link></h3>
+            <p>Learners are searching CNA classes near me now, ahead of January cohorts. Here is the bilingual funnel we build so they enrol with you.</p>
+            <p className="small"><Link href="/services/bilingual-cohort-enrollment-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-halal-certifiers-win-qualified-applications">
             <img className="card-img" src="/images/blog/how-halal-certifiers-win-qualified-applications.jpg" alt="An export warehouse with stacked plain cardboard cartons on pallets and a pallet jack beside open loading doors" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-halal-certifiers-win-qualified-applications">How Halal Certifiers Win Qualified Applications</Link></h3>

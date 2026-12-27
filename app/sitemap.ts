@@ -175,6 +175,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/women-only-swim-block-funnel`, lastModified: "2026-12-25", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-swim-schools-fill-women-only-off-peak-blocks`, lastModified: "2026-12-25", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/halal-certification-applicant-pipeline-funnel`, lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-halal-certifiers-win-qualified-applications`, lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-halal-certifiers-win-qualified-applications`, lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/bilingual-cohort-enrollment-funnel`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-healthcare-career-schools-fill-every-cohort`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

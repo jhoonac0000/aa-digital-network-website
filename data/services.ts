@@ -6430,6 +6430,84 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you applicant funnel for small halal certifying bodies and compliance consultants — scope landing pages, a certification cost and timeline estimator, export-deadline content, and outreach that brings qualified manufacturer applications to your desk.",
     "slug": "halal-certification-applicant-pipeline-funnel"
+  },
+  {
+    "audiences": [
+      "Independent single-campus CNA and nursing assistant schools in US diaspora cities",
+      "Phlebotomy, patient care technician and medical assistant programs with cohort start dates",
+      "Schools in Houston, Dallas, Chicago, New York and New Jersey, Dearborn and Atlanta",
+      "Owners and instructors who fill seats by word of mouth and Facebook today"
+    ],
+    "deliverables": [
+      "Program and start-date landing pages — CNA, phlebotomy, patient care tech, medical assistant — each with tuition, schedule, clinical site and total cost in plain words",
+      "Urdu, Arabic and English inquiry pages answering the real questions: hijab-friendly clinicals, prayer breaks, women instructors, payment plans and approved funding routes",
+      "A WhatsApp callback funnel so a learner can ask in her own language and book a tour or admissions call without phoning a stranger",
+      "Google Business Profile and local SEO for CNA classes near me and program-plus-city searches, so your next start date is findable",
+      "Instructor and facility short videos — classroom tour, skills-lab demo, instructor introductions — with patients never filmed",
+      "Monthly plain-number reporting: searches, inquiries, callbacks, tours and enrollments by cohort"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A school admissions desk with a laptop showing a blurred calendar, a blank notebook, a calculator, a stethoscope and a blood pressure cuff",
+        "caption": "From a learner guessing at cost and dates to a clear program page, a callback in her own language and a booked tour.",
+        "src": "/images/services/bilingual-cohort-enrollment-funnel-admissions-desk.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee enrollments, jobs or financial aid for our students?",
+        "a": "No — and be careful with anyone who says they can. Admission, job placement and aid depend on your programs, your approvals and each student. What we build is the route to qualified inquiries: program and start-date pages, bilingual inquiry pages, a WhatsApp callback funnel and local search, reported plainly every month."
+      },
+      {
+        "q": "How much does the Bilingual Cohort Enrollment Funnel cost?",
+        "a": "The one-time funnel build is $1,000 to $2,000 — program and start-date landing pages, Urdu, Arabic and English inquiry pages, and your first instructor and facility videos — plus a retainer of $499 to $799 a month. It starts with a free cohort visibility audit, so you see exactly what searching learners find today first."
+      },
+      {
+        "q": "Will you mention Workforce Pell or WIOA in our marketing?",
+        "a": "Only for programs your school is actually approved for, and only after your own compliance review of every word. Funding rules are specific — eligible programs, completion and placement conditions, state approval — and a careless claim can put your school at risk. We write the plain-language explanation; you verify and approve it before anything publishes."
+      },
+      {
+        "q": "Do you film patients or clinical sites?",
+        "a": "Never. Patients are never filmed for anything we make. Our videos show your empty skills lab, your classrooms, your equipment and, only with written consent, your instructors introducing themselves. For a learner deciding whether she can trust your school, that restraint is the trust signal."
+      },
+      {
+        "q": "We are a small single-campus school. Is this built for us?",
+        "a": "Yes — that is exactly who it is built for. Large enrollment agencies chase high-tuition programs and charge cost-per-enrollment figures a CNA class cannot carry. One or two extra enrollments a cohort can repay this retainer, which is why the funnel is priced for a small independent school."
+      }
+    ],
+    "image": "/images/services/bilingual-cohort-enrollment-funnel-hero.jpg",
+    "imageAlt": "A bright healthcare career school skills lab with training beds, medical mannequins and phlebotomy practice stations, empty in morning light",
+    "imageCaption": "Your instructors, your skills lab and your next start date already exist. What is missing is the route that turns a learner searching tonight into an enrolled seat.",
+    "isNew": true,
+    "name": "Bilingual Cohort Enrollment Funnel for Healthcare Career Schools",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a retainer of $499–$799 a month. Start with a free cohort visibility audit: we search the way learners search and show you exactly what they find today, before any money changes hands.",
+    "problem": [
+      "Somewhere in Houston, Chicago or Dearborn tonight, a woman who has cared for her own family for years is searching CNA classes near me on her phone. She is not looking for a brochure; she wants to know what the program costs in total, when the next class starts, whether the clinical site will respect her hijab and her prayer breaks, whether there are women instructors, and whether she can pay in instalments. What she finds is a large college's generic page, a directory listing with no dates, and your school's ageing website with no tuition, no start date and no answer to a single one of her questions. She closes the tab. Your next cohort starts with empty seats — seats whose instructor and clinical slot you are paying for anyway.",
+      "That search is growing, because the jobs behind it are real. The US Bureau of Labor Statistics projects medical assistants growing about 12.9% with roughly 109,700 openings a year, phlebotomists growing about 6.8% with roughly 18,000 openings a year, and nursing assistants seeing roughly 196,200 openings a year on replacement demand alone — healthcare support overall growing about 13.3%, far faster than jobs in general. And a new catalyst has arrived: Workforce Pell Grants took effect on 1 July 2026, making some short programs of 8 to 14 weeks eligible for federal Pell support for the first time, for approved programs at accredited institutions, with states now approving programs. Learners are hearing the funding news and searching. The small schools who could train them are invisible."
+    ],
+    "process": [
+      {
+        "text": "We search CNA classes near me and your program terms the way a learner searches, and show you the gap in plain screenshots — including which programs and start dates your funnel should lead with.",
+        "title": "Free cohort visibility audit"
+      },
+      {
+        "text": "Program and start-date pages, bilingual inquiry pages and the WhatsApp callback funnel — every cost, schedule and funding claim checked and approved by your school before publication.",
+        "title": "We build the enrollment funnel"
+      },
+      {
+        "text": "Cohort launch timed to your start dates, waitlist filling the next class, tour reminders, and monthly reporting of searches, inquiries, callbacks and enrollments.",
+        "title": "Cohort launch, waitlist and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. BLS projections put medical assistants at about 12.9% growth and roughly 109,700 openings a year, phlebotomists at about 6.8% and roughly 18,000 openings, and nursing assistants at roughly 196,200 openings a year — healthcare support growing about 13.3% against about 3.5% for all jobs. Workforce Pell Grants, effective 1 July 2026, open federal support to some 8-to-14-week programs at accredited institutions with governor-approved programs meeting completion and placement conditions, and states are approving programs now. Tuition examples show the arithmetic: CNA around $1,150 to $1,250, phlebotomy around $1,399, patient care tech around $3,599 and medical assistant from about $3,000 to $5,999 — so one or two extra enrollments can repay a month of this retainer. The honest competition note: trade-school enrollment agencies exist, but they chase $10,000 to $23,000 tuition programs with cost-per-enrollment around $700 to $756, which a CNA class cannot carry, and no specialist builds an Urdu and Arabic, hijab-and-prayer-aware enrollment funnel. The honest limits: we never guarantee admission, jobs or aid, and funding copy publishes only for your approved programs after your compliance review.",
+    "related": [
+      "tutoring-enrollment-funnel",
+      "bilingual-speech-booking-funnel"
+    ],
+    "short": "Done-for-you cohort enrollment funnel for independent CNA, phlebotomy, patient care tech and medical assistant schools — program and start-date pages, Urdu, Arabic and English inquiry pages, a WhatsApp callback funnel and local search that fill every cohort.",
+    "slug": "bilingual-cohort-enrollment-funnel"
   }
 ];
 
