@@ -6508,6 +6508,85 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you cohort enrollment funnel for independent CNA, phlebotomy, patient care tech and medical assistant schools — program and start-date pages, Urdu, Arabic and English inquiry pages, a WhatsApp callback funnel and local search that fill every cohort.",
     "slug": "bilingual-cohort-enrollment-funnel"
+  },
+  {
+    "audiences": [
+      "Independent Class A and Class B CDL schools in California's Central Valley, Texas, Illinois, New York and New Jersey, Washington and Indiana",
+      "Schools already teaching in Urdu, Punjabi or Hindi whose websites say none of it",
+      "Owners and instructors who fill cohorts by phone calls and word of mouth today",
+      "Registry-active, compliant schools that want eligible, English-ready students only"
+    ],
+    "deliverables": [
+      "Class and start-date landing pages — Class A, Class B, refresher — each with tuition, schedule, total cost and your FMCSA Training Provider Registry listing stated plainly",
+      "Urdu, Punjabi, Hindi and English inquiry pages answering the real questions: total cost, payment plans, class timings, languages taught and what eligibility means",
+      "Eligibility-first screening questions in the student's own language, so ineligible inquiries stop before tuition — your school verifies every status itself",
+      "English-proficiency preparation content: road-sign recognition, inspector question practice and pre-trip vocabulary, explained in Urdu or Punjabi, practised in English",
+      "Google Business Profile and local SEO for CDL school near me and city searches, so your next start date is findable",
+      "Instructor and yard short videos — yard tour, backing practice, instructor introductions — filmed only with written consent",
+      "Monthly plain-number reporting: searches, inquiries, screenings passed, callbacks and enrolments by cohort"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "An empty truck driving school classroom with desks, a blank whiteboard, a model semi truck on the instructor desk and real trucks visible through the windows",
+        "caption": "From phone calls and guesswork to a clear start-date page, screening questions asked first and a booked callback in the student's own language.",
+        "src": "/images/services/compliant-bilingual-cohort-funnel-classroom.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee a licence, a job or eligibility for our students?",
+        "a": "No — and be careful with anyone who says they can. Licensing is the state's decision, hiring is the carrier's, and eligibility depends on each student's own status, which your school verifies. What we build is the route to qualified inquiries: start-date pages, bilingual inquiry pages, eligibility-first screening questions and English-proficiency preparation content, reported plainly every month."
+      },
+      {
+        "q": "How much does the Compliant Bilingual Cohort Funnel cost?",
+        "a": "The one-time funnel build is $1,000 to $2,000 — class and start-date landing pages, Urdu, Punjabi, Hindi and English inquiry pages, and your first instructor and yard videos — plus a retainer of $499 to $799 a month. It starts with a free cohort visibility and compliance-readiness audit, so you see exactly what searching students find today first."
+      },
+      {
+        "q": "Will you help students get around the English-proficiency or non-domiciled CDL rules?",
+        "a": "Never. We teach no way around any rule. The funnel does the opposite: it asks the eligibility questions first, before tuition changes hands, and it prepares eligible students properly for English proficiency — road-sign recognition, inspector questions and pre-trip vocabulary, explained in Urdu or Punjabi and practised in English. Every regulatory claim on your pages is checked and approved by your school before publication."
+      },
+      {
+        "q": "Who verifies a student's domicile and work authorisation?",
+        "a": "Your school does, always. The funnel only asks the right questions early, in the student's own language, so ineligible inquiries are stopped before they cost your instructors time or a student his savings. We never collect or judge anyone's documents, and nothing on the pages promises an outcome your school cannot control."
+      },
+      {
+        "q": "We are a small independent school. Is this built for us?",
+        "a": "Yes — that is exactly who it is built for. Generic agencies chase large carrier academies with English-only, paid-ads-heavy marketing. With median full-programme tuition around $4,895, one extra eligible enrolment can repay this retainer several times over, which is why the funnel is priced for a small independent school."
+      }
+    ],
+    "image": "/images/services/compliant-bilingual-cohort-funnel-hero.jpg",
+    "imageAlt": "A CDL training yard in morning light with two white semi trucks and orange cones marking a backing practice course",
+    "imageCaption": "Your trucks, your yard and your instructors already exist. What is missing is the compliant route that turns a searching student into an eligible, English-ready enrolment.",
+    "isNew": true,
+    "name": "Compliant Bilingual Cohort Funnel for CDL Truck Driving Schools",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a retainer of $499–$799 a month. Start with a free cohort visibility and compliance-readiness audit: we search the way students search and show you exactly what they find today, before any money changes hands.",
+    "problem": [
+      "Somewhere in Fresno, Houston or Chicago tonight, a man who has driven for years back home is searching CDL school near me on his phone. He wants to know what the course costs in total, when the next class starts, whether anyone teaches in Punjabi or Urdu, and whether he is even eligible under the new rules. What he finds is a large carrier academy's page, a directory listing with no dates, and your school's ageing website with no tuition, no start date, no languages and no eligibility answers. He calls a number that does not answer, or worse, he pays a school that never asks the questions that matter. Your next cohort starts with empty seats — seats whose trucks, fuel and instructor you are paying for anyway — while your phone fills with inquiries from students you cannot lawfully enrol.",
+      "The ground under this search has shifted, and compliant schools now win or lose on it. Since 25 June 2025, English proficiency at the roadside is an out-of-service violation under 49 CFR 391.11(b)(2), and tens of thousands of drivers have reportedly been placed out of service since enforcement tightened. A non-domiciled CDL final rule took effect on 16 March 2026, narrowing eligibility largely to H-2A, H-2B and E-2 categories, and a federal crackdown in early 2026 shut hundreds of CDL schools. At the same time the driver shortage has climbed back into the industry's top issues, with hundreds of thousands of openings projected each year. The result: eligible, English-ready students are more valuable than ever, enrolling the wrong student is more dangerous than ever, and the small school that screens first and teaches in the student's language is the school families trust."
+    ],
+    "process": [
+      {
+        "text": "We search CDL school near me and your class terms the way a student searches, and show you the gap in plain screenshots — including which classes and start dates your funnel should lead with.",
+        "title": "Free cohort visibility and compliance-readiness audit"
+      },
+      {
+        "text": "Start-date pages, bilingual inquiry pages, eligibility-first screening and English-preparation content — every cost and regulatory claim checked and approved by your school before publication.",
+        "title": "We build the compliant cohort funnel"
+      },
+      {
+        "text": "Cohort launch timed to your start dates, waitlist filling the next class, callback reminders, and monthly reporting of searches, inquiries, screenings and enrolments.",
+        "title": "Cohort launch, waitlist and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. The American Transportation Research Institute's 2026 survey puts the driver shortage back among the industry's top issues — fifth overall and third among motor carriers — after English-proficiency enforcement and non-domiciled CDL limits; the US Bureau of Labor Statistics projects roughly 214,500 openings a year, and the American Trucking Associations has estimated a shortage growing from about 82,000 toward 175,000. English proficiency became a roadside out-of-service violation on 25 June 2025, the non-domiciled CDL final rule took effect on 16 March 2026, and hundreds of schools were shut in the 2026 federal crackdown — so compliant schools need qualified, eligible, English-ready students, and the wrong enrolment is now expensive and risky. Median published tuition for a full CDL programme is around $4,895, with most programmes between roughly $3,561 and $5,995, so one extra eligible enrolment can repay this retainer several times over. Diaspora demand is real: an estimated 150,000 Punjabi Sikhs work in US trucking, and Urdu, Punjabi and Hindi instruction already exists in Fresno, Houston and beyond. The honest competition note: generic CDL marketing agencies exist, but they are English-only and paid-ads heavy, and no specialist we can find builds an Urdu, Punjabi and Hindi funnel with eligibility-first screening and English-proficiency preparation. The honest limits: we never guarantee a licence, a job or eligibility, we teach no way around any rule, and your school verifies every student's status and every regulatory claim.",
+    "related": [
+      "she-drives-booking-funnel",
+      "bilingual-cohort-enrollment-funnel"
+    ],
+    "short": "Done-for-you compliant cohort funnel for independent CDL truck driving schools — start-date pages, Urdu, Punjabi, Hindi and English inquiry pages, eligibility-first screening and English-proficiency preparation that fill every cohort with eligible students.",
+    "slug": "compliant-bilingual-cohort-funnel"
   }
 ];
 

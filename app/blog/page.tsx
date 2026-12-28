@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-cdl-truck-driving-schools-fill-every-cohort">
+            <img className="card-img" src="/images/blog/how-cdl-truck-driving-schools-fill-every-cohort.jpg" alt="The exterior of a small independent CDL truck driving school at golden hour, with semi trucks parked in a fenced yard beside it" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-cdl-truck-driving-schools-fill-every-cohort">How CDL Truck Driving Schools Fill Every Cohort</Link></h3>
+            <p>Students are searching CDL school near me now, under new eligibility and English rules. Here is the compliant bilingual funnel we build so they enrol with you.</p>
+            <p className="small"><Link href="/services/compliant-bilingual-cohort-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-healthcare-career-schools-fill-every-cohort">
             <img className="card-img" src="/images/blog/how-healthcare-career-schools-fill-every-cohort.jpg" alt="The exterior of a small independent healthcare training school building in an American suburb at golden hour, glass entrance doors and empty parking" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-healthcare-career-schools-fill-every-cohort">How Healthcare Career Schools Fill Every Cohort</Link></h3>
