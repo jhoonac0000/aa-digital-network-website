@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-nemt-operators-win-private-pay-riders">
+            <img className="card-img" src="/images/blog/how-nemt-operators-win-private-pay-riders.jpg" alt="A white wheelchair transport van waiting under the covered entrance of a brick assisted-living building at dawn" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-nemt-operators-win-private-pay-riders">How Small NEMT Operators Win Private-Pay Riders</Link></h3>
+            <p>Families are searching wheelchair transportation near me now, and choosing by language. Here is the bilingual private-pay funnel we build so they ride with you.</p>
+            <p className="small"><Link href="/services/bilingual-private-pay-ride-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-cdl-truck-driving-schools-fill-every-cohort">
             <img className="card-img" src="/images/blog/how-cdl-truck-driving-schools-fill-every-cohort.jpg" alt="The exterior of a small independent CDL truck driving school at golden hour, with semi trucks parked in a fenced yard beside it" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-cdl-truck-driving-schools-fill-every-cohort">How CDL Truck Driving Schools Fill Every Cohort</Link></h3>

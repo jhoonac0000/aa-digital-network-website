@@ -179,6 +179,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/bilingual-cohort-enrollment-funnel`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-healthcare-career-schools-fill-every-cohort`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/compliant-bilingual-cohort-funnel`, lastModified: "2026-12-28", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-cdl-truck-driving-schools-fill-every-cohort`, lastModified: "2026-12-28", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-cdl-truck-driving-schools-fill-every-cohort`, lastModified: "2026-12-28", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/bilingual-private-pay-ride-funnel`, lastModified: "2026-12-29", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-nemt-operators-win-private-pay-riders`, lastModified: "2026-12-29", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

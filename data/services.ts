@@ -6587,6 +6587,86 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you compliant cohort funnel for independent CDL truck driving schools — start-date pages, Urdu, Punjabi, Hindi and English inquiry pages, eligibility-first screening and English-proficiency preparation that fill every cohort with eligible students.",
     "slug": "compliant-bilingual-cohort-funnel"
+  },
+  {
+    "audiences": [
+      "Small non-emergency medical transport operators with one to ten vans in Houston, Dearborn and Detroit, Chicago, New Jersey and New York, Dallas and similar diaspora cities",
+      "Immigrant-owned operators whose drivers already speak Urdu, Punjabi or Arabic, but whose websites say none of it",
+      "Operators living on broker trips who want private-pay families and facility relationships of their own",
+      "Owners who take bookings by phone today and want standing-order inquiries they can plan routes around"
+    ],
+    "deliverables": [
+      "Local service pages for the searches families actually type — wheelchair transportation near me, dialysis transport in your city, medical rides for seniors — each stating your service area, vehicle types and hours plainly",
+      "Urdu, Punjabi, Arabic and English landing pages answering the real questions: what a private-pay ride costs, whether a family member can ride along, whether the driver speaks your parents' language, and how a standing order works",
+      "A standing-order inquiry funnel for recurring trips such as dialysis three times a week — name, phone and trip type only, never health details — so you can call back and book it yourself",
+      "A facility referral packet: a one-pager and a reliability proof page for dialysis centers, discharge planners and assisted-living homes, with your own licensing and insurance credentials stated exactly as you provide them",
+      "Google Business Profile and local SEO so your company is the answer when an adult child searches for a ride for a parent tonight",
+      "Dignified short videos — a van and wheelchair-lift tour, a driver introduction in your languages — filmed with no patient ever on camera",
+      "Monthly plain-number reporting: searches, calls, inquiries, standing orders started and facility packets delivered"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "The empty interior of a medical transport van with wheelchair securement tracks, folded seats and grab rails in soft daylight",
+        "caption": "Your vans, your drivers and your languages already exist. We build everything around them: the local pages, the bilingual landing pages and the standing-order inquiry form.",
+        "src": "/images/services/bilingual-private-pay-ride-funnel-van-interior.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We are not a transport operator, a medical provider or an insurer, and we never promise that a ride, a Medicaid or Medicare benefit, or a facility referral will happen. What we build is the route to private-pay inquiries: local pages families can find, bilingual landing pages they can trust, a standing-order inquiry form, and a referral packet facilities can keep — reported plainly every month.",
+        "q": "Can you guarantee rides, coverage or referrals for our company?"
+      },
+      {
+        "a": "The one-time funnel build is $750 to $1,250 — local service pages, Urdu, Punjabi, Arabic and English landing pages, the standing-order inquiry form and your first van and driver videos — plus a retainer of $399 to $599 a month. It starts with a free private-pay visibility audit, so you see exactly what searching families find today before any money changes hands.",
+        "q": "How much does the Bilingual Private-Pay Ride Funnel cost?"
+      },
+      {
+        "a": "No. The form asks only for a name, a phone number and the type of trip — for example a recurring dialysis ride or a one-time appointment ride. It never asks for diagnoses, treatment details or other health information. Booking, eligibility and every trip decision stay with your company, and no sensitive health data passes through our pages.",
+        "q": "Will the inquiry form collect a patient's health details?"
+      },
+      {
+        "a": "Never. There is no reward, kickback or per-referral payment system of any kind. The funnel is built for two clean routes only: private-pay families who find you themselves, and facility relationships earned on reliability — a clear one-pager, honest credentials and a record of showing up on time. Your licensing and insurance credentials are stated as your own, exactly as you provide them.",
+        "q": "Do you offer rewards for Medicaid or Medicare referrals?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. Generic agencies chase large fleets with English-only marketing. A single standing private-pay rider, travelling to dialysis three times a week, can be worth hundreds of dollars a month for years, which is why this funnel is priced for a small operator with one to ten vans.",
+        "q": "We are a small operator with a few vans. Is this built for us?"
+      }
+    ],
+    "image": "/images/services/bilingual-private-pay-ride-funnel-hero.jpg",
+    "imageAlt": "A white wheelchair transport van with its lift platform lowered outside a suburban medical building in morning light",
+    "imageCaption": "Broker trips pay a fraction of a private-pay ride. Our funnel makes your company the one families find, understand and call first.",
+    "isNew": true,
+    "name": "Bilingual Private-Pay Ride Funnel for NEMT Operators",
+    "priceLabel": "$750–$1,250 build + $399–$599/mo",
+    "priceNote": "The one-time funnel build is $750–$1,250, plus a retainer of $399–$599 a month. Start with a free private-pay visibility audit: we search the way families search and show you exactly what they find today, before any money changes hands.",
+    "problem": [
+      "Somewhere in Houston, Dearborn or Chicago tonight, an adult daughter is searching wheelchair transportation near me on her phone. Her mother starts dialysis next week — three trips a week, every week — and she wants a driver who speaks Urdu, a van with a proper lift, a price she can understand and someone who will treat her mother with dignity. What she finds is a broker's directory, a large fleet's generic page, and your company's thin website with no prices, no languages, no service area and no way to ask about a standing order. She books whoever answers first. Your van sits between broker trips that pay a few dollars, while the most valuable rider in your city — a standing private-pay dialysis passenger — goes to a competitor she could actually find.",
+      "The economics underneath that search have already shifted. Broker trips commonly pay only a small fraction of what a private-pay family pays for the same ride, and operator guides through late 2026 keep saying the same thing: facilities and private-pay families are where steady trips come from. Dialysis is the largest segment of non-emergency medical transport, and a dialysis passenger is not one trip — it is roughly twelve trips a month, month after month, often for years. At the same time, families are already choosing by language: provider directories now list which companies have Arabic or Hindi-speaking drivers, because that is what adult children ask for. The operator who says it clearly, in the family's own language, with a simple way to start a standing order, is the operator who gets the call."
+    ],
+    "process": [
+      {
+        "text": "We search wheelchair transportation near me and dialysis transport in your city the way a family searches, and show you the gap in plain screenshots — including which languages and trip types your funnel should lead with.",
+        "title": "Free private-pay visibility audit"
+      },
+      {
+        "text": "Local service pages, bilingual landing pages, the standing-order inquiry form and the facility referral packet — every price, credential and service claim checked and approved by your company before publication.",
+        "title": "We build the private-pay ride funnel"
+      },
+      {
+        "text": "Facility packets delivered to dialysis centers and assisted-living homes, review requests after completed rides, and monthly reporting of searches, calls, inquiries and standing orders.",
+        "title": "Facility outreach and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. Industry research puts the global non-emergency medical transport market at roughly $11.8 billion in 2025, growing toward about $12.8 billion in 2026 and a forecast near $18.9 billion by 2031 — growth above 8% a year. Dialysis is the largest segment, around 29% of the market, because those passengers travel three times a week, every week. Operator guides in late 2026 describe broker trips paying roughly $8 to $18 while private-pay rides commonly run $35 to $120, and provider directories already list companies by the languages their drivers speak, because families choose on it. One standing private-pay dialysis rider at those rates is worth hundreds of dollars a month — enough that one or two such riders can repay this retainer for a year. We promise none of that as a result; we build the pages, the form and the packet that make your company findable and callable, and we report what they produce.",
+    "related": [
+      "faith-aware-home-care",
+      "faith-aware-senior-living",
+      "halal-local-seo"
+    ],
+    "short": "Done-for-you private-pay and facility-referral funnel for small NEMT operators — local SEO, Urdu, Punjabi, Arabic and English landing pages, standing-order inquiries and a facility referral packet that win recurring riders.",
+    "slug": "bilingual-private-pay-ride-funnel"
   }
 ];
 
