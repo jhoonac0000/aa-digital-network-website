@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-dpc-practices-win-family-members">
+            <img className="card-img" src="/images/blog/how-dpc-practices-win-family-members.jpg" alt="A Muslim family at home in the evening looking at a laptop together on the sofa" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-dpc-practices-win-family-members">How Bilingual DPC Practices Win Family Members</Link></h3>
+            <p>Families are searching for a doctor who speaks their language and charges one clear family price. Here is the bilingual funnel we build so they join your panel.</p>
+            <p className="small"><Link href="/services/family-membership-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-nemt-operators-win-private-pay-riders">
             <img className="card-img" src="/images/blog/how-nemt-operators-win-private-pay-riders.jpg" alt="A white wheelchair transport van waiting under the covered entrance of a brick assisted-living building at dawn" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-nemt-operators-win-private-pay-riders">How Small NEMT Operators Win Private-Pay Riders</Link></h3>

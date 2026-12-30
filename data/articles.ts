@@ -9204,6 +9204,102 @@ export const ARTICLES: Article[] = [
     "service": "bilingual-private-pay-ride-funnel",
     "slug": "how-nemt-operators-win-private-pay-riders",
     "title": "How Small NEMT Operators Win Private-Pay Riders"
+  },
+  {
+    "excerpt": "Families are searching for a doctor who speaks their language and charges one clear family price. Here is the bilingual funnel we build so they join your panel.",
+    "extraImages": [
+      {
+        "after": "The small employer: the buyer nobody pitches",
+        "alt": "The owner of a small halal grocery shop talking with two staff members at the counter, shelves of goods behind them",
+        "caption": "The small employer is the buyer generic agencies ignore. One halal grocer or restaurant contract can bring several members at once — we build the pack that opens that conversation.",
+        "src": "/images/blog/how-dpc-practices-win-family-members-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We are not a medical provider, an insurer or an employer, and we never promise that a family will join, that an employer will sign, or that any health outcome will follow. What we build is the route to discovery calls: local pages families can find, bilingual family-membership pages they can trust, a simple booking funnel and a small-employer pitch pack — reported plainly every month.",
+        "q": "Can you guarantee new members for our practice?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000 — local service pages, Urdu, Arabic and English family-membership landing pages, the discovery-call booking funnel and your first doctor-intro videos — plus a retainer of $499 to $799 a month. It starts with a free panel visibility audit, so you see exactly what searching families find today before any money changes hands.",
+        "q": "How much does the Family Membership Funnel cost?"
+      },
+      {
+        "a": "No. The form asks only for a name, a phone number and a preferred language. It never asks for diagnoses, symptoms, treatment details or any other health information. Every clinical conversation stays between the family and you, and no sensitive health data passes through our pages.",
+        "q": "Will the booking form collect health details?"
+      },
+      {
+        "a": "No, and we write that line clearly on every page we build for you. Direct primary care is a membership for primary care with your practice; it is not insurance and does not replace it. Families still need cover for hospital care, specialists and emergencies, and we never present your membership as anything else. Your own licence and credentials are stated exactly as you provide them.",
+        "q": "Is direct primary care a replacement for insurance?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. Generic agencies chase large insurance-based clinics with English-only marketing. With a median membership around $99 a month, five to eight new members can cover this retainer, and one small-employer contract can bring several members at once, which is why the funnel is priced for a solo or small practice.",
+        "q": "We are a solo practice with a small panel. Is this built for us?"
+      }
+    ],
+    "image": "/images/blog/how-dpc-practices-win-family-members.jpg",
+    "imageAlt": "A Muslim family at home in the evening looking at a laptop together on the sofa",
+    "imageCaption": "The decision to join a practice is made at home, by the whole family, usually on a phone. Our pages are built for that moment and that language.",
+    "related": [
+      {
+        "slug": "how-small-clinics-win-patients-with-shorts",
+        "title": "How Small Clinics Win Patients with Shorts"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: we build the funnel that fills your panel",
+        "paragraphs": [
+          "If you run a solo or small direct primary care practice and your panel growth has slowed to word of mouth, the answer is not louder advertising — it is a funnel built for the two buyers who actually join practices like yours: the whole family, and the small employer. That is the work we do for you. We build local pages for the searches families type tonight, bilingual family-membership pages in Urdu, Arabic and English that state your price and your family plan plainly, a free discovery-call booking funnel that asks for a name, a phone number and a preferred language and nothing else, and a pitch pack you can put in front of the halal restaurants, grocers and shops near you. You keep doing the medicine; we make sure the families who would stay with you for years can find you, understand you and book a call.",
+          "We say the boundary first because it shapes everything we build. We never give medical advice, never promise a health outcome, and never guarantee a member count. Our forms collect no health details of any kind — no diagnoses, no symptoms, nothing clinical — because that conversation belongs between the family and you. And every page we publish states clearly that direct primary care is not insurance and does not replace it. Within those lines, we do the whole job for you: pages, profile, videos, employer outreach and monthly reporting in plain numbers. This article explains how that funnel works, piece by piece, and what it costs."
+        ]
+      },
+      {
+        "heading": "Why families cannot find the practice built for them",
+        "paragraphs": [
+          "Picture the search from the family's side. A father in Houston has just moved his parents in. His children need a doctor, his mother needs explanations in Urdu, his wife would prefer a female doctor, and the insurance clinic near the house gives seven minutes with a stranger. He searches Urdu speaking doctor and direct primary care near me on his phone. What comes back is a hospital system's marketing page, directory listings with no prices, and — somewhere below them — your practice, with a thin website that never mentions your family plan, your languages or how to book a first call. He does not reject you. He never meets you. He stays with the clinic he does not trust because it was the one he could find and understand.",
+          "That gap is exactly what we close for you. We build the local pages around the searches families actually type, each one stating your membership price, your family plan, your languages and your area in plain words. We set up and maintain your Google Business Profile so your practice is the answer on the map when a parent searches nearby. And we write the pages in the order a family decides: price first, then who the doctor is, then privacy and female-doctor options where you offer them, then the simple next step. A family that can see the whole offer in two minutes, in their own language, is a family that books the discovery call instead of scrolling past."
+        ]
+      },
+      {
+        "heading": "The market moved, and 2026 is the window",
+        "paragraphs": [
+          "This is not a guess about demand; the numbers are published. Hint Health's 2026 report puts direct primary care membership in the United States at 409 per 100,000 people in 2025, up from 44 in 2017 — growth of 837% per capita, roughly 1.4 million members and more than 2,700 clinicians. The median membership is around $99 a month and the average panel is about 504 patients, which means every family that joins is recurring revenue for years, and a practice needs a steady route to new members until its panel is full. Word of mouth commonly carries a practice to around 200 members and then stalls — that stall is precisely where our funnel takes over for you.",
+          "Two changes make this the moment to build it. Since 1 January 2026, qualifying direct primary care membership has been eligible for payment from a health savings account, so a family can now pay your membership with pre-tax money set aside for health — a real barrier for exactly the households you serve has just fallen, and practices are explaining it to families right now. And employer-funded memberships have risen from 18% in 2017 to roughly 60% in 2025: the buyer is increasingly a business paying for its staff. The practice that explains HSA payment clearly, in Urdu and Arabic as well as English, and that walks into local employers with a proper offer, is the practice that captures this window. We write those explanations for you, checked against your own pricing and approved by you before publication."
+        ]
+      },
+      {
+        "heading": "What we build for your practice",
+        "paragraphs": [
+          "The build has five parts, and we handle all of them. First, local service pages for direct primary care near me, Urdu speaking doctor and Arabic speaking doctor in your city, each stating price, family plan and area plainly. Second, bilingual family-membership landing pages that answer the real questions: what the family plan costs for parents and children together, whether a female doctor is available, how privacy is handled, what membership includes, and — stated clearly — that it is not insurance. Third, the discovery-call booking funnel: name, phone, preferred language, and a callback from you. No health details are ever asked, and no clinical information passes through our pages. Fourth, doctor-intro short videos in your languages, so a family sees and hears the person they would be joining before they ever call. Fifth, seasonal education pages — including Ramadan chronic-care topics — written for your review and published only with your sign-off.",
+          "Notice what is not in that list: paid ads you have to feed, a template website that looks like every clinic in the state, or copy written by someone who has never had to explain a family plan to a grandmother in Urdu. Generic direct primary care agencies exist, and we will be honest about them: published prices run roughly $934 to $2,300 or more a month, with website builds of $3,000 to $12,000, and the work is English-generic. None of them builds a bilingual family-membership funnel with faith-aware positioning — privacy, female doctor, Ramadan care — because that requires language and cultural literacy they do not have. That is the whole reason this service exists, and it is why our retainer is priced at roughly half of theirs."
+        ]
+      },
+      {
+        "heading": "The small employer: the buyer nobody pitches",
+        "paragraphs": [
+          "The second buyer is the one generic patient-acquisition playbooks miss entirely: the small Muslim-owned employer. The halal restaurant with twelve staff, the grocer with eight, the shop whose workers have no health cover at all — for that owner, a staff membership with a doctor his employees already trust is a benefit he can actually afford and explain. Employer-funded membership is now the majority route into direct primary care nationally, yet almost no small practice walks into these businesses with a clear offer. It is not because owners are uninterested; it is because nobody has ever put a two-minute explanation in front of them.",
+          "We build that explanation for you: a one-pager and a staff-membership offer page that state the per-employee price, what staff receive, what membership is not, and how enrolment works — in English and, where it helps, in the owner's language. We prepare the outreach list from the businesses around your practice, deliver the packs, and report back which owners asked for a conversation. One contract can bring several members at once, and those members' families often follow. You approve every price and every claim in the pack before it goes anywhere, and your own licence and credentials are stated exactly as you provide them — never embellished, never borrowed."
+        ]
+      },
+      {
+        "heading": "How we run it month to month",
+        "paragraphs": [
+          "After the build, the retainer keeps the funnel alive. We watch which searches and pages produce calls, which language pages produce discovery calls, and where families stall — a price they cannot find, a question nobody answered — and we fix the stall instead of guessing. Doctor-intro videos go out on a steady rhythm, because a family that has seen your face joins faster than one that has only read your name. Employer packs are refreshed as businesses open or change hands, because a pack in a drawer only works while the person who filed it still works there. Seasonal pages are prepared ahead of Ramadan and the new year, when families review their health spending and HSA balances.",
+          "You receive plain numbers every month: searches, calls, discovery calls booked, employer packs delivered, memberships started. No vanity metrics, no impression screenshots dressed up as results. If a page is not producing, we say so and change it. If the Urdu family page is producing your best members, we build more around it. The retainer is $499 to $799 a month after a $1,000 to $2,000 build, priced for a solo practice precisely because we know the arithmetic: at a median membership around $99 a month, five to eight new members cover the retainer, and everything after that is panel growth you keep. We would rather earn the renewal on reported discovery calls than on promises."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The one-time build is $1,000 to $2,000 and the retainer is $499 to $799 a month. It starts with a free panel visibility audit: we search the way families in your city search, in English and in your languages, and show you in plain screenshots what they find today — where you appear, where you do not, and what the practice that gets the call is saying that you are not. You judge the gap yourself before spending anything. If the audit shows you are already findable and clear, we will tell you that too, and you will have lost nothing but a conversation.",
+          "And the boundary, stated as plainly on your pages as it is here: we guarantee no members, no employer contracts and no health outcomes. We give no medical advice and collect no health details. Direct primary care is not insurance, and we never present it as such. What we do guarantee is the work itself — pages built, funnel live, packs delivered, numbers reported — and a route by which the families and employers around you can finally find the practice that was built for them. Send us your city and your languages, and the first thing you get back is the audit showing whether families can find you at all."
+        ]
+      }
+    ],
+    "service": "family-membership-funnel",
+    "slug": "how-dpc-practices-win-family-members",
+    "title": "How Bilingual DPC Practices Win Family Members"
   }
 ];
 
