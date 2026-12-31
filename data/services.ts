@@ -6748,6 +6748,86 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you member funnel for bilingual direct primary care practices — local SEO, Urdu, Arabic and English family-membership pages, discovery-call booking and a small-employer pitch pack that fill your panel.",
     "slug": "family-membership-funnel"
+  },
+  {
+    "audiences": [
+      "Independent audiology and hearing-aid clinics in Houston, Dallas, Chicago, Dearborn and Detroit, New Jersey and New York, London, Birmingham, Toronto and similar diaspora cities",
+      "Bilingual Urdu-, Hindi- or Arabic-speaking audiologists whose patients already arrive by word of mouth, but whose websites say none of it",
+      "Clinics where adult children book for their parents and need the first conversation to happen in the family's own language",
+      "Practices losing searching families to chains, warehouse counters and over-the-counter devices because nothing online explains their care"
+    ],
+    "deliverables": [
+      "Local service pages for the searches families actually type — Urdu speaking audiologist near me, Arabic hearing test near me, hearing test for parents — each stating your languages, area and first step plainly",
+      "Urdu, Arabic and English landing pages answering the real family questions: what a hearing test involves, whether a parent can be accompanied, how fitting and follow-up work, and what to bring to the first visit",
+      "A free hearing-screening booking and WhatsApp callback funnel — name, phone and preferred language only, never health details — so you can call the family back yourself",
+      "Google Business Profile and local SEO so your clinic is the answer when a son or daughter searches for an audiologist who speaks their parents' language",
+      "Dignified audiologist-intro short videos in Urdu, Arabic and English — who you are, how a hearing test works, how a fitting is done — with no patient ever filmed without written consent",
+      "Recall and review-request follow-up for past patients, including replacement-cycle reminders four to six years after a fitting, in the patient's preferred language",
+      "Monthly plain-number reporting: searches, calls, screenings booked, callbacks completed and fittings started"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A calm, empty audiology hearing-test room with a sound-treated booth, a chair and headphones inside, and an audiometer desk with a blank screen outside",
+        "caption": "Your test room, your languages and your fitting care already exist. We build everything around them: the local pages, the bilingual family pages and the screening booking funnel.",
+        "src": "/images/services/walidain-hearing-funnel-testing-room.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We are not an audiologist, a hearing-aid manufacturer or an insurer, and we never promise that a family will book, that a patient will buy a device, or that any hearing outcome will follow. What we build is the route to booked screenings: local pages families can find, bilingual pages they can trust, and a simple callback funnel — reported plainly every month.",
+        "q": "Can you guarantee new hearing patients for our clinic?"
+      },
+      {
+        "a": "The one-time funnel build is $1,000 to $2,000 — local service pages, Urdu, Arabic and English landing pages, the free hearing-screening booking and callback funnel and your first audiologist-intro videos — plus a retainer of $499 to $799 a month. It starts with a free bilingual visibility audit, so you see exactly what searching families find today before any money changes hands.",
+        "q": "How much does the Walidain Hearing Funnel cost?"
+      },
+      {
+        "a": "No. The form asks only for a name, a phone number and a preferred language. It never asks for symptoms, test results, medical history or any other health information. Every clinical conversation stays between the patient, the family and you, and no sensitive health data passes through our pages.",
+        "q": "Will the booking form collect health details?"
+      },
+      {
+        "a": "You do, always. Device prices, trial terms, warranties and insurance or financing details are stated in your clinic's own wording, exactly as you provide and approve them. We never invent a price, promise cover, or present a device as suitable for anyone — that judgement is yours as the clinician, and our pages say so.",
+        "q": "Who sets device prices and insurance wording on our pages?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. Generic audiology agencies chase chains and warehouse competition with English-only marketing. A single prescription hearing-aid pair averages several thousand dollars at a local clinic, so one new patient can cover many months of this retainer, which is why the funnel is priced for an independent bilingual practice.",
+        "q": "We are a small independent clinic. Is this built for us?"
+      }
+    ],
+    "image": "/images/services/walidain-hearing-funnel-hero.jpg",
+    "imageAlt": "An elderly father and his adult son welcomed at the reception desk of a small independent audiology clinic, hearing aids displayed behind them",
+    "imageCaption": "The patient is the parent; the searcher is usually the son or daughter. Our funnel is built for both — in the family's own language.",
+    "isNew": true,
+    "name": "Walidain Hearing Funnel for Bilingual Audiology Clinics",
+    "priceLabel": "$1,000–$2,000 build + $499–$799/mo",
+    "priceNote": "The one-time funnel build is $1,000–$2,000, plus a retainer of $499–$799 a month. Start with a free bilingual visibility audit: we search the way families search and show you exactly what they find today, before any money changes hands.",
+    "problem": [
+      "Somewhere in Houston, Chicago or London tonight, a daughter is searching Urdu speaking audiologist near me on her phone. Her father turns the television up until the neighbours hear it, answers questions nobody asked, and has quietly stopped following the khutbah he never used to miss. She wants a hearing test explained in his language, a clinic where she can sit beside him, and an honest first step that does not begin with a sales pitch. What she finds is a chain's booking page, a warehouse hearing counter, an over-the-counter device advertisement, and your clinic's thin website that never mentions your languages at all. She books the chain, or she puts it off another year. Your clinic — the one built for exactly this family — never enters the conversation.",
+      "The ground under that search is moving in your favour, and independent clinics now win or lose on it. More than 50 million people in the US live with hearing loss, roughly a third of those aged 65 to 74 and close to half of those over 75, yet hearing-aid adoption was only about 39% in 2025 — demand is rising while a large untreated gap remains. The first generation of diaspora parents is now in its late sixties and seventies, and their children search in English for care in Urdu, Hindi or Arabic. The clinic that says all of this clearly, in the family's own language, with a simple way to book a screening, is the clinic that family chooses."
+    ],
+    "process": [
+      {
+        "text": "We search Urdu speaking audiologist and Arabic hearing test in your city the way a family searches, and show you the gap in plain screenshots — including which family offers your funnel should lead with.",
+        "title": "Free bilingual visibility audit"
+      },
+      {
+        "text": "Local service pages, bilingual family landing pages, the screening booking and callback funnel and your first intro videos — every price, credential and device claim checked and approved by you before publication.",
+        "title": "We build the Walidain Hearing Funnel"
+      },
+      {
+        "text": "Intro videos published, recall and review follow-up running in each patient's language, and monthly reporting of searches, calls, screenings booked and fittings started.",
+        "title": "Follow-up and plain numbers"
+      }
+    ],
+    "proof": "The demand is documented, not imagined. The global hearing-aids market was about $10.9 billion in 2025 and is forecast to reach roughly $19.2 billion by 2035. In the US, more than 50 million people have hearing loss; about a third of adults aged 65 to 74 and close to half of those 75 and over are affected, while hearing-aid adoption reached only about 39.1% in 2025 — so the untreated gap is still large. An AARP analysis of national survey data counts about 40.7 million US adults with difficulty hearing, of whom only about 17% use a hearing aid. A single prescription pair averages about $4,727 without insurance, and about $3,601 at local clinics, so one new patient can cover many months of this retainer. The honest competition note: generic audiology marketing agencies exist, but a single office commonly spends $2,500 to $6,000 a month on marketing with leads at $60 to $150, their copy is English-generic, and no specialist we can find builds an Urdu and Arabic family funnel for audiology. The honest limits: we never diagnose, never promise a hearing outcome or a patient count, collect no health details, and state device prices and insurance only in your own wording.",
+    "related": [
+      "clinic-shorts-retainer",
+      "halal-local-seo",
+      "gbp-fix-review-system"
+    ],
+    "short": "Done-for-you patient funnel for bilingual audiology clinics — local SEO, Urdu, Arabic and English family pages, free screening booking and callback follow-up that bring parents through your door.",
+    "slug": "walidain-hearing-funnel"
   }
 ];
 

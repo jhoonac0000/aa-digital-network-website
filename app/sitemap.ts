@@ -183,6 +183,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/bilingual-private-pay-ride-funnel`, lastModified: "2026-12-29", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-nemt-operators-win-private-pay-riders`, lastModified: "2026-12-29", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/family-membership-funnel`, lastModified: "2026-12-30", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-dpc-practices-win-family-members`, lastModified: "2026-12-30", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-dpc-practices-win-family-members`, lastModified: "2026-12-30", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/walidain-hearing-funnel`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-bilingual-audiology-clinics-win-hearing-patients`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

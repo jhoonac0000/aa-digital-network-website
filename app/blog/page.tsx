@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-bilingual-audiology-clinics-win-hearing-patients">
+            <img className="card-img" src="/images/blog/how-bilingual-audiology-clinics-win-hearing-patients.jpg" alt="An adult daughter and her elderly mother looking at a laptop together at a home dining table in the evening" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-bilingual-audiology-clinics-win-hearing-patients">How Bilingual Audiology Clinics Win Hearing Patients</Link></h3>
+            <p>Adult children are searching for an audiologist who speaks their parents' language. Here is the bilingual funnel we build so they book with your clinic.</p>
+            <p className="small"><Link href="/services/walidain-hearing-funnel">Related service →</Link></p>
+          </div>
 <div className="card" key="how-dpc-practices-win-family-members">
             <img className="card-img" src="/images/blog/how-dpc-practices-win-family-members.jpg" alt="A Muslim family at home in the evening looking at a laptop together on the sofa" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-dpc-practices-win-family-members">How Bilingual DPC Practices Win Family Members</Link></h3>
