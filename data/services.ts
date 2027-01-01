@@ -6908,6 +6908,91 @@ export const SERVICES: Service[] = [
     ],
     "short": "A 24/7 WhatsApp and Instagram front desk for real estate teams — instant price, photo and location answers, site-visit booking with reminders, lead qualification and automatic follow-up, configured from our own template.",
     "slug": "real-estate-ai-front-desk"
+  },
+  {
+    "slug": "us-llc-registration-pakistani-founders",
+    "name": "US LLC Registration for Pakistani Founders",
+    "short": "Guided US LLC setup for founders in Pakistan — state filing, EIN without an SSN, registered agent and US business address, plus banking application support, arranged through established US formation partners with honest Urdu guidance at every step.",
+    "problem": [
+      "You sell to clients in America, run a store that pays in dollars, or freelance for companies that keep asking for a US entity and a US bank account — and every answer you find online is either a sales page promising everything in two minutes or a forum thread contradicting itself. Which state? Do you need an SSN for the EIN? Will a bank even look at a Pakistani passport? What does it cost in year two, not just year one? The confusion is exactly where founders overpay: they buy the first package an advertisement pushes, discover the registered agent, address and yearly filings cost extra, and only learn about the annual Form 5472 obligation after the company exists.",
+      "The facts are simpler than the advertisements make them look. A Pakistani citizen can own a US LLC without living in the US and without an SSN. The state filing itself is a form and a state fee. The EIN is issued free by the IRS, though without an SSN it is applied for by fax or mail and takes weeks, not minutes. A registered agent and a US business address are yearly services, and a foreign-owned single-member LLC has a yearly federal information filing even with no income. What a founder actually needs is someone who explains the whole cost — year one and every year after — in plain language, picks the right state for the business, and stays answerable on WhatsApp while the paperwork moves. That is the service we run."
+    ],
+    "audiences": [
+      "Pakistani freelancers and agency owners billing US clients",
+      "E-commerce and Amazon sellers who need a US entity",
+      "SaaS, app and digital-product founders selling in dollars",
+      "Content creators and consultants paid by US platforms",
+      "Founders who want US banking options such as Mercury, Wise Business, Payoneer or Airwallex"
+    ],
+    "deliverables": [
+      "State selection advice — Wyoming, Delaware or another state, explained against your business, not a sales script",
+      "LLC formation filing through an established US formation partner, with Articles of Organization and Operating Agreement",
+      "EIN application support for owners without an SSN or ITIN, with realistic timelines stated before you pay",
+      "Registered agent service and a US business address arranged for the first year, renewal prices disclosed up front",
+      "Banking application guidance — Mercury, Wise Business, Payoneer, Airwallex and similar routes, with the honest note that approval is always the bank's decision",
+      "A plain-language compliance calendar: state annual report, registered agent renewal and the yearly Form 5472 filing for foreign-owned LLCs",
+      "Urdu and English support on WhatsApp from first question to documents in hand"
+    ],
+    "proof": "We are an agency, not a law firm, and we say so plainly: the state filing, registered agent and address are provided through established US formation companies that specialise in non-resident founders, and our job is selection, guidance and follow-through in your language. Published partner pricing we work from includes formation bundles from about $297 a year plus state fees with EIN, agent and address included, and one-time formation from about $399 with state fees included — we confirm the exact current price for your state and package in writing before any payment, because provider prices change. The honest limits: no one can guarantee a bank account, a payment-processor approval or a visa, and anyone who promises those is selling you a story. An EIN itself is free from the IRS; what you pay for is correct filing, the agent, the address and not making an expensive mistake. Yearly costs after year one — agent renewal, state annual report and tax filing help if you want it — are listed in your quote before you commit, not discovered later.",
+    "priceLabel": "Quote on WhatsApp",
+    "priceNote": "Message us on WhatsApp with your business type and the state you are considering. We reply with a written quote that separates provider fees, state fees and our guidance fee, and shows the year-two renewal cost as well — no obligation, and no payment until the full cost is clear.",
+    "process": [
+      {
+        "title": "Free WhatsApp consultation",
+        "text": "Tell us what you sell, who pays you and why you want a US LLC. If an LLC will not actually help your situation, we say so before you spend anything."
+      },
+      {
+        "title": "Written quote and formation",
+        "text": "You receive the full written cost — formation, state fee, EIN support, registered agent, address and renewals. On approval, the filing is submitted through our US formation partner and you track each document as it arrives."
+      },
+      {
+        "title": "EIN, banking guidance and compliance calendar",
+        "text": "We guide the EIN application, walk you through banking applications with your documents ready, and hand over a simple yearly calendar so renewals and filings never surprise you."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a Pakistani citizen open a US LLC without visiting the US?",
+        "a": "Yes. US states allow foreign owners, and no US residency, citizenship or visit is required to form an LLC. You will need a passport for identity checks, a registered agent in the state of formation, and patience for the EIN step, which is slower without an SSN."
+      },
+      {
+        "q": "Do I need an SSN or ITIN for the EIN?",
+        "a": "No. The EIN is issued by the IRS free of charge. Owners without an SSN or ITIN apply using Form SS-4 by fax or mail, which typically takes several weeks. Our partners prepare and submit this correctly; we give you the realistic timeline in your quote, not a two-minute promise."
+      },
+      {
+        "q": "Will I definitely get a US bank account?",
+        "a": "No one can promise that, and be careful with anyone who does. With an LLC, EIN and US address you can apply to banks and fintechs that accept non-resident founders — Mercury, Wise Business, Payoneer, Airwallex and similar — but approval is always their decision based on your documents and business. We prepare your application properly and guide alternatives if one route declines."
+      },
+      {
+        "q": "What does it cost after the first year?",
+        "a": "Budget for three things: registered agent renewal, the state annual report fee (Wyoming's minimum is about $60; Delaware's LLC tax is higher), and tax filing help if you use it. A foreign-owned single-member LLC must file Form 5472 with a pro forma Form 1120 every year even with no income, and missing it carries heavy penalties, so we put it on your calendar from day one. Your quote shows these renewals before you pay."
+      },
+      {
+        "q": "Which state should I choose — Wyoming or Delaware?",
+        "a": "For most solo founders and small online businesses, Wyoming is the common choice: lower fees and no state income tax. Delaware suits companies planning investors or complex ownership. The right answer depends on your business, which is why the consultation comes before the quote."
+      },
+      {
+        "q": "Are you a law firm or tax advisor?",
+        "a": "No. AA Digital Network is an agency. Formation, registered agent and address services are provided by established US formation partners; we handle selection, guidance and follow-through in Urdu and English. For personal tax advice in Pakistan or the US, consult a qualified tax professional — we will tell you when a question needs one."
+      }
+    ],
+    "related": [
+      "website-development",
+      "instant-lead-response",
+      "tax-season-client-funnel"
+    ],
+    "isNew": true,
+    "image": "/images/services/us-llc-registration-pakistani-founders-hero.jpg",
+    "imageAlt": "A Pakistani founder at his desk in Lahore with a laptop, passport and business documents, planning his US company",
+    "imageCaption": "You do not need to move to America to own an American company. You need the right state, correct filings and honest timelines.",
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "src": "/images/services/us-llc-registration-pakistani-founders-documents.jpg",
+        "alt": "A neat folder of US business formation documents with a pen and smartphone on a desk",
+        "caption": "Articles of Organization, Operating Agreement, EIN letter — every document explained in plain language as it arrives."
+      }
+    ]
   }
 ];
 

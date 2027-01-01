@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/work`, lastModified: "2026-10-25", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/tools`, lastModified: "2026-10-25", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/free-website-check`, lastModified: "2026-11-23", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/free-seo-prompts`, lastModified: "2027-01-01", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/books`, lastModified: "2026-10-25", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog`, lastModified: "2026-11-10", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified: "2026-10-25", changeFrequency: "weekly", priority: 0.8 },
@@ -187,6 +188,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/walidain-hearing-funnel`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-bilingual-audiology-clinics-win-hearing-patients`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/real-estate-ai-front-desk`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-real-estate-agents-never-miss-a-night-enquiry`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-real-estate-agents-never-miss-a-night-enquiry`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/us-llc-registration-pakistani-founders`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-pakistani-founders-open-a-us-llc`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
