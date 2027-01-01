@@ -9564,6 +9564,87 @@ export const ARTICLES: Article[] = [
       }
     ]
   }
+,
+  {
+    "slug": "how-local-businesses-win-the-map-in-90-days",
+    "title": "How Local Businesses Win the Map in 90 Days",
+    "service": "90-day-local-seo",
+    "excerpt": "Categories, tracking, service-plus-city pages, AI listings, reviews and local press — the 90-day checklist that puts a local business in the map pack.",
+    "image": "/images/blog/how-local-businesses-win-the-map-in-90-days.jpg",
+    "imageAlt": "A person on a city sidewalk searching on a smartphone for a nearby local business, cafe and barbershop behind",
+    "imageCaption": "Local customers search on the street, on a phone, ready to call. Being in the map pack at that moment is the whole game.",
+    "extraImages": [
+      {
+        "after": "Reviews and local press: the trust layer",
+        "src": "/images/blog/how-local-businesses-win-the-map-in-90-days-2.jpg",
+        "alt": "A small business owner talking with a local newspaper reporter outside his shop",
+        "caption": "A local news mention is still the strongest trust signal a neighbourhood business can earn — and a link Google notices."
+      }
+    ],
+    "related": [
+      {
+        "slug": "why-local-businesses-lose-customers-on-google",
+        "title": "Why Local Businesses Lose Customers on Google"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee we rank number one on Google Maps?",
+        "a": "No — and be careful with anyone who says they can. Rankings depend on distance, competition and Google's own changes. What we do is fix every controllable factor — categories, services, reviews, pages, listings, tracking — and report the movement in plain numbers each month."
+      },
+      {
+        "q": "How much does the 90-Day Local SEO Sprint cost?",
+        "a": "Setup is $1,000 to $2,000 depending on services and cities, plus $499 to $799 a month. It starts with a free audit on WhatsApp +92 333 7476228, so you see your current map-pack position and gaps before deciding."
+      },
+      {
+        "q": "What are UTM and call tracking, and why do we need them?",
+        "a": "UTM tags tell you which link a visitor came from — your Google profile, Apple Maps, Yelp or an ad. Call tracking numbers tell you which of those produced phone calls. Together they end guessing: you see which visibility turns into jobs, and we double down on what works."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: fix the checklist, in order",
+        "paragraphs": [
+          "Local SEO fails for a boring reason: nobody worked the checklist. The Google Business Profile has a vague primary category, services are unlisted, reviews stopped a year ago, the website has one homepage for five services in three cities, Apple Maps shows an old phone number, and nothing is tracked, so the owner cannot tell a search call from a referral. Each gap is small. Together they hand the map pack to a competitor whose work may be no better — only better listed.",
+          "Our 90-Day Local SEO Sprint works that checklist in the order Google rewards it: profile categories and services first, UTM and call tracking so results are visible, one page per service and city, FAQ pages for the questions customers actually ask, listings corrected across Google, Apple Maps, Yelp, Bing and the sources AI assistants read, a reviews system, and a local news pitch. This article explains each piece and what it costs."
+        ]
+      },
+      {
+        "heading": "Days 1–30: categories, tracking and listings",
+        "paragraphs": [
+          "The primary category on a Google Business Profile is the strongest controllable ranking signal in local search, and it is wrong on a surprising share of profiles — a plumber listed as a contractor, a dental clinic listed as a medical centre. We set the primary and secondary categories to match what customers search, list every service with descriptions, correct service areas and hours, and add the photos and attributes Google uses to judge completeness.",
+          "Then we make the results measurable. UTM tags on every profile and listing link show which platform sent each visitor; call tracking numbers show which platform sent each phone call. At the same time we claim and correct Apple Maps, Yelp, Bing and the other listings AI assistants draw from, with identical name, address and phone everywhere — because a ChatGPT recommendation is built from that consistency, and an old number on Apple Maps quietly loses iPhone customers every week."
+        ],
+        "bullets": [
+          "Primary and secondary GBP categories matched to real searches",
+          "Every service listed, areas, hours, photos and attributes completed",
+          "UTM links plus call tracking: every call attributed to its source",
+          "Apple Maps, Yelp, Bing and AI-source listings claimed and corrected"
+        ]
+      },
+      {
+        "heading": "Days 31–60: one page per service and city",
+        "paragraphs": [
+          "Customers do not search for a business; they search for a job in a place — emergency plumber in this city, teeth whitening in that one. A single homepage cannot rank for all of those, and a page stuffed with every service and every suburb ranks for none. We publish one dedicated page per service-plus-city combination you genuinely serve, each with local proof, honest pricing guidance, the areas covered and a clear call button.",
+          "Alongside them go FAQ pages answering the questions customers ask before calling: what it costs, how fast you come, what is guaranteed, which areas you cover. These pages win Google's answer snippets, feed AI assistants the exact wording they quote, and pre-sell the caller — by the time the phone rings, the price question is already answered."
+        ]
+      },
+      {
+        "heading": "Reviews and local press: the trust layer",
+        "paragraphs": [
+          "Reviews volume and recency are the second great local ranking factor, and they are also what the customer reads before calling. We install the system that earns them honestly: QR cards at the counter or on the invoice, one polite follow-up message after each job, and a reply to every review in your voice. No bought reviews, ever — platforms remove them and can suspend the profile that needed them most.",
+          "The final piece is a local news pitch. Every local business has a genuine story — a milestone, a community job, a new service, a family history — and local papers, community sites and neighbourhood newsletters still publish them. A mention brings neighbourhood trust and a link from a site Google respects, the kind of signal no directory submission can imitate."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "The sprint setup is $1,000 to $2,000 depending on how many services and cities you cover, plus $499 to $799 a month for reviews, content, local links and reporting. It starts with a free audit on WhatsApp +92 333 7476228: we search your main service in your city and show you the map pack, your categories, your reviews gap and your listing errors before you spend anything.",
+          "The boundary, plainly: we guarantee no ranking position and no number of calls. Distance and competition are real, and anyone promising number one is selling a story. What we guarantee is the work — profile rebuilt, tracking installed, pages published, listings corrected, reviews system running, pitch sent — with monthly numbers showing visibility, calls and reviews as they move. Ninety days of the right checklist beats years of hoping the map notices you."
+        ]
+      }
+    ]
+  }
 ];
 
 export function getArticle(slug: string): Article | undefined {

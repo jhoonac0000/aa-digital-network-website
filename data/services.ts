@@ -6994,6 +6994,93 @@ export const SERVICES: Service[] = [
       }
     ]
   }
+,
+  {
+    "slug": "90-day-local-seo",
+    "name": "90-Day Local SEO Sprint",
+    "short": "A 90-day done-for-you local SEO sprint — Google Business Profile categories fixed, UTM and call tracking installed, one page per service and city, FAQ pages, ChatGPT, Apple Maps and Yelp listings, a reviews system and a local news pitch, so nearby customers find you first.",
+    "problem": [
+      "A customer two streets away searches plumber near me, dentist near me, best barber in your city — and your competitor's name appears in the map pack while yours does not. Not because their work is better. Because their Google Business Profile has the right primary category and yours has a vague one, their services are listed and yours are missing, their reviews arrive every week and yours stopped in 2023, and their website has a page for exactly that service in exactly that city while yours has one homepage trying to rank for everything. Local search is not a mystery and it is not luck. It is a checklist, and most local businesses have never had anyone work through it properly.",
+      "The ground is also shifting under the checklist. Customers now ask ChatGPT and other AI assistants who to call, check Apple Maps on their iPhone, and read Yelp before they trust the stars. A business listed only on Google is invisible in half of those answers. Meanwhile the owner cannot tell which calls came from search, which from ads and which from word of mouth, because nothing is tracked — so every marketing decision is a guess. Our 90-Day Local SEO Sprint fixes the whole chain in one quarter: profile, tracking, pages, listings, reviews and local press, with plain numbers at the end of each month."
+    ],
+    "audiences": [
+      "Local service businesses — plumbers, electricians, dentists, clinics, salons, barbers, restaurants, workshops — that live on nearby searches and phone calls",
+      "Multi-service or multi-city businesses whose one homepage cannot rank for every service in every area they cover",
+      "Owners spending on ads with no call tracking, who cannot say which spend produces jobs",
+      "Businesses with good work and thin reviews, losing the map pack to competitors with a reviews system",
+      "Clinics and practices that need to appear in ChatGPT answers, Apple Maps and Yelp, not only Google"
+    ],
+    "deliverables": [
+      "Google Business Profile rebuild: correct primary and secondary categories, every service listed with descriptions, service areas, hours, photos and attributes — the single biggest local ranking lever, set properly",
+      "UTM tracking on every profile and listing link, plus call tracking numbers, so you see exactly which searches, pages and listings produce calls",
+      "One dedicated page per service plus city — 'Emergency Plumber in [City]', not one generic page — each with local proof, pricing guidance and a call button",
+      "FAQ pages answering the real questions customers ask before calling — price, timing, guarantees, areas covered — written to win both Google snippets and AI answers",
+      "Listings claimed and corrected everywhere customers look: Google, Apple Maps, Yelp, Bing and the data sources AI assistants like ChatGPT draw from, with identical name, address and phone everywhere",
+      "A reviews system: QR cards and follow-up messages that ask every happy customer at the right moment, plus replies to every review in your voice",
+      "A local news pitch: a genuine story angle about your business pitched to local papers, community sites and neighbourhood newsletters for a mention and a link",
+      "Monthly plain-number reporting: map-pack visibility, calls tracked, reviews gained, pages ranking — no vanity metrics"
+    ],
+    "proof": "Local search behaviour is documented, not imagined: the overwhelming majority of local searches happen on a phone, with intent to call or visit the same day, and the map pack takes the clicks before any website. Category relevance is consistently the strongest controllable ranking factor in local studies, reviews volume and recency come next, and dedicated service-plus-city pages are how multi-area businesses outrank one-page competitors. AI assistants answer from the same listing data — consistent details across Google, Apple, Yelp and Bing are what get a business named in a ChatGPT answer. The honest limits: we never guarantee a ranking position or a number of calls, never buy or fake reviews, and never stuff keywords or invent locations you do not serve. What we guarantee is the work — profile rebuilt, tracking installed, pages published, listings corrected, reviews system running, pitch sent — reported in numbers you can check.",
+    "priceLabel": "$1,000–$2,000 setup + $499–$799/mo",
+    "priceNote": "The 90-day sprint setup is $1,000 to $2,000 — profile rebuild, tracking, service-plus-city pages, FAQ pages, listings and reviews system — plus a retainer of $499 to $799 a month for reviews, content, local links and reporting. Start with a free local SEO audit on WhatsApp +92 333 7476228: we search your main service in your city, show you the map pack, your categories, your reviews gap and your listings, before any money changes hands.",
+    "process": [
+      {
+        "title": "Free local SEO audit",
+        "text": "Message us on WhatsApp +92 333 7476228. We search your services in your city the way customers do and show you the map pack, your profile categories, review gap, listing errors and missing pages — in plain screenshots."
+      },
+      {
+        "title": "Days 1–30: profile, tracking, listings",
+        "text": "Google Business Profile categories and services rebuilt, UTM links and call tracking installed, Apple Maps, Yelp, Bing and AI-source listings claimed and corrected to match."
+      },
+      {
+        "title": "Days 31–90: pages, reviews, press",
+        "text": "Service-plus-city pages and FAQ pages published, reviews system running with QR cards and follow-ups, local news pitch sent, and monthly numbers showing calls, visibility and reviews as they move."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee we rank number one on Google Maps?",
+        "a": "No — and be careful with anyone who says they can. Rankings depend on distance, competition and Google's own changes. What we do is fix every controllable factor — categories, services, reviews, pages, listings, tracking — and report the movement in plain numbers each month."
+      },
+      {
+        "q": "How much does the 90-Day Local SEO Sprint cost?",
+        "a": "Setup is $1,000 to $2,000 depending on services and cities, plus $499 to $799 a month. It starts with a free audit on WhatsApp +92 333 7476228, so you see your current map-pack position and gaps before deciding."
+      },
+      {
+        "q": "What are UTM and call tracking, and why do we need them?",
+        "a": "UTM tags tell you which link a visitor came from — your Google profile, Apple Maps, Yelp or an ad. Call tracking numbers tell you which of those produced phone calls. Together they end guessing: you see which visibility turns into jobs, and we double down on what works."
+      },
+      {
+        "q": "Why one page per service and city?",
+        "a": "Because that is how customers search. 'Emergency plumber in Leeds' and 'boiler repair in Leeds' are different searches with different intent. One generic page ranks for neither; a dedicated page for each service and city you genuinely serve can rank for both."
+      },
+      {
+        "q": "How do ChatGPT and AI assistants fit in?",
+        "a": "AI assistants recommend businesses from listing data — Google, Apple, Yelp, Bing and review sites. Consistent name, address, phone, categories and fresh reviews across all of them are what get your business named in an AI answer. We claim and correct those listings as part of the sprint."
+      },
+      {
+        "q": "Will you get us reviews?",
+        "a": "We build the system that earns them honestly: QR cards at the counter, a polite follow-up message after each job, and replies to every review. We never buy or fake reviews — platforms remove them and can suspend the profile."
+      }
+    ],
+    "related": [
+      "halal-local-seo",
+      "gbp-fix-review-system",
+      "white-label-seo"
+    ],
+    "isNew": true,
+    "image": "/images/services/90-day-local-seo-hero.jpg",
+    "imageAlt": "A local plumber in his workshop checking his phone for customer calls, van and tools behind him",
+    "imageCaption": "Your next customer is searching two streets away. The map pack decides who gets the call — categories, reviews and pages decide the map pack.",
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "src": "/images/services/90-day-local-seo-reviews.jpg",
+        "alt": "A happy customer at a clinic reception scanning a QR card with her phone to leave a review",
+        "caption": "Reviews are earned at the counter, not wished for later. A QR card and one polite follow-up turn happy customers into the proof the next customer reads."
+      }
+    ]
+  }
 ];
 
 export function getService(slug: string): Service | undefined {

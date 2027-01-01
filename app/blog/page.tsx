@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-local-businesses-win-the-map-in-90-days">
+            <img className="card-img" src="/images/blog/how-local-businesses-win-the-map-in-90-days.jpg" alt="A person on a city sidewalk searching on a smartphone for a nearby local business, cafe and barbershop behind" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-local-businesses-win-the-map-in-90-days">How Local Businesses Win the Map in 90 Days</Link></h3>
+            <p>Categories, tracking, service-plus-city pages, AI listings, reviews and local press — the 90-day checklist that puts a local business in the map pack.</p>
+            <p className="small"><Link href="/services/90-day-local-seo">Related service →</Link></p>
+          </div>
 <div className="card" key="how-real-estate-agents-never-miss-a-night-enquiry">
             <img className="card-img" src="/images/blog/how-real-estate-agents-never-miss-a-night-enquiry.jpg" alt="A couple at home in the evening looking at house photos on a laptop together" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-real-estate-agents-never-miss-a-night-enquiry">How Real Estate Agents Never Miss a Night Enquiry</Link></h3>

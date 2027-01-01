@@ -190,6 +190,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/real-estate-ai-front-desk`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-real-estate-agents-never-miss-a-night-enquiry`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/us-llc-registration-pakistani-founders`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-pakistani-founders-open-a-us-llc`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-pakistani-founders-open-a-us-llc`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/90-day-local-seo`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-local-businesses-win-the-map-in-90-days`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
