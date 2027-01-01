@@ -11,6 +11,7 @@ import Link from "next/link";
 
 const TOOLS = [
   { name: "Website SEO & GEO Checker", desc: "Paste your website address and get an instant score out of 100, with a plain-English list of what to fix — title, headings, alt text, structured data and more.", href: "/free-website-check", internal: true },
+  { name: "Free SEO Prompts", desc: "15 copy-paste SEO prompts — keyword research, titles, content briefs, FAQs, internal links and Google Business Profile. No sign-up.", href: "/free-seo-prompts", internal: true },
   { name: "Prayer Times", desc: "Daily prayer times with an embeddable widget for community sites.", href: "https://islamic-noor-wesbite.vercel.app/tools/prayer-times" },
   { name: "Qibla Compass", desc: "Find the Qibla direction from your location, in the browser.", href: "https://islamic-noor-wesbite.vercel.app/tools/qibla-compass" },
   { name: "Hijri Calendar", desc: "Islamic calendar dates alongside the Gregorian calendar.", href: "https://islamic-noor-wesbite.vercel.app/tools/hijri-calendar" },

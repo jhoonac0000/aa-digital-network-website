@@ -147,3 +147,5 @@ h3 { color: var(--navy-900); }
   .wa-float svg { width: 1.7rem; height: 1.7rem; }
   .wa-float-label { display: none; }
 }
+.prompt-box { background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; margin: 0.6rem 0 1.4rem; }
+.prompt-box pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92rem; line-height: 1.6; margin: 0 0 0.8rem; color: var(--ink); }
