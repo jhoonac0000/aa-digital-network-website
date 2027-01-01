@@ -6828,6 +6828,86 @@ export const SERVICES: Service[] = [
     ],
     "short": "Done-for-you patient funnel for bilingual audiology clinics — local SEO, Urdu, Arabic and English family pages, free screening booking and callback follow-up that bring parents through your door.",
     "slug": "walidain-hearing-funnel"
+  },
+  {
+    "audiences": [
+      "Independent real estate agents, small brokerages and property dealers whose enquiries arrive on WhatsApp and Instagram after office hours",
+      "Teams running listings on portals and social media who lose buyers because the first reply comes next morning",
+      "Agencies where one person answers every message and site visits are booked from memory, with no reminders or follow-up",
+      "Developers and project marketers who need every enquiry qualified before a salesperson spends time on it"
+    ],
+    "deliverables": [
+      "A 24/7 WhatsApp front desk configured from our own AI Front Desk template — it answers price, photos, location, size and availability questions instantly from your approved listing data, at 11 pm as reliably as at 11 am",
+      "Site-visit booking inside the same chat: the buyer picks a time, gets a confirmation, a location pin and reminders before the visit, so fewer visits are forgotten",
+      "Automatic follow-up after every visit and every unanswered enquiry — polite check-ins that keep your listing in front of the buyer until they decide",
+      "Instagram and Facebook lead qualification: budget, area, timeline and financing questions asked in chat, so your team only calls buyers who are ready",
+      "A clean lead sheet for every conversation — name, number, property, budget, visit status — handed to your team each morning, with hot leads flagged",
+      "Human handover rules you approve: negotiation, legal questions and anything sensitive go straight to you, never answered by the system",
+      "Monthly plain-number reporting: enquiries answered, average first-reply time, visits booked, visits attended and leads qualified"
+    ],
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "alt": "A modern house exterior at dusk with warm lights in the windows and a plain blank for-sale sign",
+        "caption": "Your listings already have the photos, prices and locations. We configure the front desk that answers with them the moment a buyer asks — day or night.",
+        "src": "/images/services/real-estate-ai-front-desk-listing.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We never promise a sale, a buyer or a price. What we build is the route from enquiry to booked visit: instant answers from your approved data, visit booking with reminders, and follow-up that does not depend on someone remembering. That work is reported plainly every month.",
+        "q": "Can you guarantee property sales?"
+      },
+      {
+        "a": "The one-time setup is $1,000 to $2,000 — your listings loaded, WhatsApp and Instagram flows configured, booking and reminders set up, and your team shown the lead sheet — plus a retainer of $499 to $799 a month for follow-up, listing updates and reporting. It starts with a free enquiry audit: we message your own number the way a buyer would at night and show you exactly what happens today.",
+        "q": "How much does the Real Estate AI Front Desk cost?"
+      },
+      {
+        "a": "No. It is configured from our own AI Front Desk template, the same system we adapt for clinics, salons and restaurants. Your listings, prices, areas and rules go in as configuration — you are not renting someone else's chatbot subscription through us, and there is no per-seat software bill hiding in the retainer.",
+        "q": "Does this depend on a paid chatbot platform?"
+      },
+      {
+        "a": "Only what you approve. Prices, photos, locations and availability come from your listing data, exactly as you provide them. Negotiation, payment plans, legal status and anything sensitive are handed to you or your team — the front desk books the visit and keeps the conversation warm, it never negotiates on your behalf.",
+        "q": "Will it quote prices or negotiate with buyers?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. One extra completed sale covers many months of retainer, and the enquiries you lose today are not lost to better properties, they are lost to faster replies. A small team with an instant front desk answers like a big brokerage.",
+        "q": "We are a small agency. Is this built for us?"
+      }
+    ],
+    "image": "/images/services/real-estate-ai-front-desk-hero.jpg",
+    "imageAlt": "A real estate desk at night with a smartphone, house keys and a small model house under warm lamp light",
+    "imageCaption": "Most property enquiries arrive at night, when nobody is at the desk. Our front desk answers in seconds, with your price, photos and location.",
+    "isNew": true,
+    "name": "Real Estate AI Front Desk",
+    "priceLabel": "$1,000–$2,000 setup + $499–$799/mo",
+    "priceNote": "The one-time setup is $1,000 to $2,000, plus a retainer of $499 to $799 a month. Start with a free enquiry audit: we message your number at night, the way a buyer would, and show you the reply time and what the buyer actually receives — before any money changes hands.",
+    "problem": [
+      "It is 10:40 pm. A buyer scrolling listings sees your house, likes the photos, and sends the message every agent knows: price? location? available? You are asleep, or with family, or driving. The reply goes out at 9 the next morning — polite, complete, and too late. In those ten hours the buyer has messaged four other agents, two replied within minutes, and a site visit is already booked for Saturday. You did not lose that buyer on price or location. You lost him on reply time, and it happens every single night, quietly, in the chat you never saw.",
+      "The pattern underneath is simple. Property hunting happens after work — evenings, weekends, late nights — exactly when small teams are offline. Portals and Instagram have trained buyers to expect an instant answer, and the first agent to respond with price, photos and a visit time usually gets the visit. Meanwhile the follow-up that actually closes sales — the reminder before the visit, the check-in after it, the second message to the enquiry that went quiet — depends on someone remembering, so it mostly does not happen. A front desk that answers instantly, books the visit and follows up on schedule fixes all three leaks at once."
+    ],
+    "process": [
+      {
+        "text": "We message your WhatsApp and Instagram the way a buyer would, at night, and show you the reply time and the answers a buyer receives today — including which listings get asked about most.",
+        "title": "Free enquiry audit"
+      },
+      {
+        "text": "Your listings, prices, photos, locations and handover rules are loaded into our AI Front Desk template; booking, reminders and follow-up flows are configured and tested with your team before go-live.",
+        "title": "We configure your front desk"
+      },
+      {
+        "text": "Every enquiry answered in seconds, visits booked and reminded, quiet leads followed up, and a plain-number report each month: enquiries, reply times, visits booked and attended.",
+        "title": "Follow-up and plain numbers"
+      }
+    ],
+    "proof": "The behaviour is documented, not imagined. Industry lead-response research has shown for years that the odds of qualifying a lead collapse as response time stretches from minutes to hours, and property buyers behave the same way: they message several agents at once and visit with whoever answers first with useful detail. Most listing traffic and enquiries arrive outside office hours, when small teams cannot reply. The honest competition note: generic chatbot tools exist, but they are rented subscriptions you must configure and babysit yourself, and most real-estate CRMs assume a salesperson is awake to work the lead. What we install instead is a configured front desk — your listings, your rules, booking and follow-up included — built from the same AI Front Desk template we run for clinics, salons and restaurants, so there is no third-party chatbot bill and no setup project on your side. The honest limits: we never promise a sale or a buyer, never negotiate or quote beyond your approved data, and every sensitive conversation is handed to you.",
+    "related": [
+      "instant-lead-response",
+      "ai-receptionist-setup",
+      "faith-aware-dream-home-funnel"
+    ],
+    "short": "A 24/7 WhatsApp and Instagram front desk for real estate teams — instant price, photo and location answers, site-visit booking with reminders, lead qualification and automatic follow-up, configured from our own template.",
+    "slug": "real-estate-ai-front-desk"
   }
 ];
 

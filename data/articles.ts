@@ -9400,6 +9400,99 @@ export const ARTICLES: Article[] = [
     "service": "walidain-hearing-funnel",
     "slug": "how-bilingual-audiology-clinics-win-hearing-patients",
     "title": "How Bilingual Audiology Clinics Win Hearing Patients"
+  },
+  {
+    "excerpt": "Buyers message at night and visit with whoever replies first. Here is the AI front desk we configure so your agency answers in seconds, books the visit and follows up.",
+    "extraImages": [
+      {
+        "after": "Booking the visit is where the money is",
+        "alt": "A bright modern apartment living room with large windows, ready for a site visit",
+        "caption": "An answered enquiry is only the start. The visit — booked, reminded and followed up — is where properties actually sell.",
+        "src": "/images/blog/how-real-estate-agents-never-miss-a-night-enquiry-2.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No — and be careful with anyone who says they can. We never promise a sale, a buyer or a price. What we build is the route from enquiry to booked visit: instant answers from your approved data, visit booking with reminders, and follow-up that does not depend on someone remembering. That work is reported plainly every month.",
+        "q": "Can you guarantee property sales?"
+      },
+      {
+        "a": "The one-time setup is $1,000 to $2,000 — your listings loaded, WhatsApp and Instagram flows configured, booking and reminders set up, and your team shown the lead sheet — plus a retainer of $499 to $799 a month for follow-up, listing updates and reporting. It starts with a free enquiry audit: we message your own number the way a buyer would at night and show you exactly what happens today.",
+        "q": "How much does the Real Estate AI Front Desk cost?"
+      },
+      {
+        "a": "No. It is configured from our own AI Front Desk template, the same system we adapt for clinics, salons and restaurants. Your listings, prices, areas and rules go in as configuration — you are not renting someone else's chatbot subscription through us, and there is no per-seat software bill hiding in the retainer.",
+        "q": "Does this depend on a paid chatbot platform?"
+      },
+      {
+        "a": "Only what you approve. Prices, photos, locations and availability come from your listing data, exactly as you provide them. Negotiation, payment plans, legal status and anything sensitive are handed to you or your team — the front desk books the visit and keeps the conversation warm, it never negotiates on your behalf.",
+        "q": "Will it quote prices or negotiate with buyers?"
+      },
+      {
+        "a": "Yes — that is exactly who it is built for. One extra completed sale covers many months of retainer, and the enquiries you lose today are not lost to better properties, they are lost to faster replies. A small team with an instant front desk answers like a big brokerage.",
+        "q": "We are a small agency. Is this built for us?"
+      }
+    ],
+    "image": "/images/blog/how-real-estate-agents-never-miss-a-night-enquiry.jpg",
+    "imageAlt": "A couple at home in the evening looking at house photos on a laptop together",
+    "imageCaption": "Property hunting happens at home, in the evening, on a phone. The agent who answers then gets the visit.",
+    "related": [
+      {
+        "slug": "how-bilingual-audiology-clinics-win-hearing-patients",
+        "title": "How Bilingual Audiology Clinics Win Hearing Patients"
+      },
+      {
+        "slug": "how-dpc-practices-win-family-members",
+        "title": "How Bilingual DPC Practices Win Family Members"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: answer in seconds, book the visit, follow up",
+        "paragraphs": [
+          "If your enquiries arrive on WhatsApp and Instagram and your replies arrive next morning, you do not have a marketing problem — you have a front-desk problem. The work we do for real estate teams is to install that front desk: a configured system that answers price, photo, location and availability questions instantly from your approved listing data, books the site visit inside the same chat, reminds the buyer before it, qualifies Instagram leads before your team calls them, and follows up every quiet enquiry until the buyer decides. It runs at 11 pm exactly as it runs at 11 am, because that is when buyers actually message.",
+          "We say the boundary first because it shapes everything we configure. The front desk never negotiates, never quotes beyond the prices you approve, and never touches legal or payment questions — those go straight to you. It is built from our own AI Front Desk template, the same system we adapt for clinics, salons and restaurants, so your listings and rules go in as configuration rather than a rented chatbot subscription you have to set up and babysit. This article explains how it works, piece by piece, and what it costs."
+        ]
+      },
+      {
+        "heading": "The 10:40 pm enquiry you never saw",
+        "paragraphs": [
+          "Picture the buyer. Dinner is done, the children are asleep, and he is scrolling listings on his phone the way everyone now hunts for a home. Your house catches his eye. He sends the three questions every agent knows — price, location, available — and waits. You are asleep, or driving, or finally off your phone. By the time your polite, complete reply lands at nine the next morning, he has messaged four other agents, two answered within minutes with photos and a pin, and his Saturday visit is booked with one of them. He never rejected your property. He never really met it.",
+          "This is not a rare bad night; it is the normal shape of property demand. Hunting happens after work, on evenings and weekends, while small teams keep office hours. Portals and Instagram have trained buyers to expect an instant answer, and lead-response research across industries shows the same cliff: qualify a lead in minutes and you are in the conversation, answer in hours and you are mostly writing to someone who has already moved on. The agencies winning your buyers are not always better. Very often they are simply awake — or they have a front desk that is."
+        ]
+      },
+      {
+        "heading": "What the front desk actually does",
+        "paragraphs": [
+          "The configuration has five parts, and we handle all of them. First, instant answers: your listings are loaded with price, photos, location, size and availability, and the front desk replies in seconds on WhatsApp with exactly that — no invented detail, nothing beyond what you approved. Second, site-visit booking in the same chat: the buyer chooses a time, receives confirmation and a location pin, and gets reminders before the visit, so the appointment survives the week. Third, Instagram and Facebook qualification: budget, preferred area, timeline and financing questions are asked politely in chat, so your team spends calls only on buyers who are ready. Fourth, automatic follow-up: after a visit, a check-in; after a quiet enquiry, a gentle nudge with fresh photos — the messages that close sales and that nobody remembers to send. Fifth, a clean lead sheet every morning: name, number, property, budget, visit status, hot leads flagged.",
+          "Notice what is not in that list: a generic chatbot rented from a software company, a CRM your team must learn, or copy written by someone who has never sold a house. Generic tools exist, and we will be honest about them — they charge per seat or per conversation, they arrive empty, and configuring them around listings, visit slots and handover rules becomes your project. Most real-estate CRMs, meanwhile, quietly assume a salesperson is awake to work the lead. What we install is the opposite: a finished front desk, configured around your stock and your rules, tested with your team before it ever speaks to a buyer."
+        ]
+      },
+      {
+        "heading": "Booking the visit is where the money is",
+        "paragraphs": [
+          "An answered enquiry feels like progress, but properties sell at visits, and visits are where small teams leak the most. The buyer who said Saturday, maybe, and received no confirmation, no pin and no reminder, spends Saturday with the agent who sent all three. The buyer who visited, liked the house, and heard nothing for a week assumes the agent is not serious — or buys the second house he saw, from the agent who checked in on Monday. None of this requires more advertising. It requires the unglamorous machinery of confirmation, reminder and follow-up, running on schedule whether anyone remembers or not.",
+          "That machinery is the heart of the configuration. Every booked visit produces a confirmation and timed reminders. Every completed visit produces a follow-up while the impression is fresh. Every enquiry that goes quiet produces a polite second touch instead of silence. And every morning your team opens one sheet that shows who asked, who booked, who visited and who is warm — instead of scrolling three phones of chat history. You keep doing the part only you can do: the visit, the negotiation, the close. The front desk makes sure you get to do it with buyers who are still listening."
+        ]
+      },
+      {
+        "heading": "How we run it month to month",
+        "paragraphs": [
+          "After setup, the retainer keeps the front desk accurate and improving. New listings are loaded and sold ones removed, so answers never quote a house that is gone. We watch which properties draw questions, where buyers stall — a price they cannot find, a location pin missing, a visit time nobody offers — and fix the stall instead of guessing. Qualification questions are tuned as your stock changes, and follow-up wording is refreshed so it stays human. If a listing is drawing enquiries but no visits, we say so plainly and show you the conversations that prove it.",
+          "You receive plain numbers every month: enquiries answered, average first-reply time, visits booked, visits attended, leads qualified. No vanity metrics, no screenshot of impressions dressed up as results. The setup is $1,000 to $2,000 and the retainer $499 to $799 a month, priced for an independent agency precisely because we know the arithmetic: one extra completed sale covers many months of it, and the enquiries you are losing today are not lost to better properties — they are lost to faster replies. We would rather earn the renewal on booked visits than on promises."
+        ]
+      },
+      {
+        "heading": "What it costs, and what nobody can promise",
+        "paragraphs": [
+          "It starts with a free enquiry audit. We message your WhatsApp and Instagram at night, the way a buyer would, and show you the reply time and exactly what a buyer receives today — including which listings get asked about and where the conversation dies. You judge the gap yourself before spending anything. If your replies are already instant and your follow-up already runs on schedule, we will tell you that too, and you will have lost nothing but a conversation.",
+          "And the boundary, stated as plainly in your configuration as it is here: we guarantee no sales, no buyers and no prices. The front desk quotes only your approved data, never negotiates, and hands every sensitive conversation to you. What we do guarantee is the work itself — listings loaded, flows configured and tested, booking and follow-up running, numbers reported — and an agency that answers at midnight like it answers at noon. Send us your listings page, and the first thing you get back is the audit showing what your buyers experience tonight."
+        ]
+      }
+    ],
+    "service": "real-estate-ai-front-desk",
+    "slug": "how-real-estate-agents-never-miss-a-night-enquiry",
+    "title": "How Real Estate Agents Never Miss a Night Enquiry"
   }
 ];
 

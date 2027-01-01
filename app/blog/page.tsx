@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-real-estate-agents-never-miss-a-night-enquiry">
+            <img className="card-img" src="/images/blog/how-real-estate-agents-never-miss-a-night-enquiry.jpg" alt="A couple at home in the evening looking at house photos on a laptop together" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-real-estate-agents-never-miss-a-night-enquiry">How Real Estate Agents Never Miss a Night Enquiry</Link></h3>
+            <p>Buyers message at night and visit with whoever replies first. Here is the AI front desk we configure so your agency answers in seconds, books the visit and follows up.</p>
+            <p className="small"><Link href="/services/real-estate-ai-front-desk">Related service →</Link></p>
+          </div>
 <div className="card" key="how-bilingual-audiology-clinics-win-hearing-patients">
             <img className="card-img" src="/images/blog/how-bilingual-audiology-clinics-win-hearing-patients.jpg" alt="An adult daughter and her elderly mother looking at a laptop together at a home dining table in the evening" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-bilingual-audiology-clinics-win-hearing-patients">How Bilingual Audiology Clinics Win Hearing Patients</Link></h3>

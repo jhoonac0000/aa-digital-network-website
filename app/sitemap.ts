@@ -185,6 +185,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/family-membership-funnel`, lastModified: "2026-12-30", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-dpc-practices-win-family-members`, lastModified: "2026-12-30", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/walidain-hearing-funnel`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-bilingual-audiology-clinics-win-hearing-patients`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-bilingual-audiology-clinics-win-hearing-patients`, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/real-estate-ai-front-desk`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-real-estate-agents-never-miss-a-night-enquiry`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
   ];
 }
