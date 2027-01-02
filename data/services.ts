@@ -7081,6 +7081,93 @@ export const SERVICES: Service[] = [
       }
     ]
   }
+,
+  {
+    "slug": "ai-answer-visibility",
+    "name": "AI Answer Visibility (GEO) for Halal & Local Businesses",
+    "short": "Done-for-you AI-answer visibility for halal and diaspora local businesses — we test what ChatGPT, Gemini, Perplexity and Google AI say about your category, fix the facts, pages and mentions behind the answer, and re-test every month.",
+    "problem": [
+      "Ask ChatGPT for the best halal restaurant in your city, or an Urdu-speaking dentist near you, and watch what happens. The answer names two, three, maybe four businesses — confidently, in a friendly paragraph, with reasons. If your business is not one of those names, you did not lose a ranking. You were never in the conversation. The customer reads the shortlist, picks one, and calls. There is no page two to be on, no blue link to scroll to, and no sign anywhere that a customer just chose your competitor because an AI assistant had never clearly heard of you.",
+      "This is the quiet shift underneath local search. Owners check their Google ranking, see themselves on the map, and feel safe — while a growing share of customers has stopped searching and started asking. AI answers are built from facts scattered across the web: your Google profile, Yelp and directory listings, your website's service and FAQ pages, reviews and replies, and mentions on other sites. When those facts disagree, are thin, or never state the things your customers care about — halal certification, languages spoken, women-only hours, family seating — the assistant recommends the business whose facts are clear. We fix exactly that, and we prove the starting point with screenshots before you pay anything."
+    ],
+    "audiences": [
+      "Halal restaurants, grocers, butchers and bakeries whose customers now ask AI assistants where to eat and shop",
+      "Clinics, dentists and pharmacies serving Urdu, Hindi or Arabic-speaking families who search by language",
+      "Realtors, salons, tutors and trades in diaspora neighbourhoods across the US, UK and Canada",
+      "Owners who rank fine on Google but have never once checked what ChatGPT or Gemini says about them",
+      "Businesses whose real strengths — certification, languages, women-only hours, prayer space — appear nowhere in plain words online"
+    ],
+    "deliverables": [
+      "A free 3-prompt audit first: we ask ChatGPT, Gemini and Perplexity the questions your customers ask and send you the screenshots, competitor names included",
+      "A full 10-prompt visibility test across ChatGPT, Gemini, Perplexity and Google AI Mode, recorded as your baseline report",
+      "Listing facts made identical everywhere — Google Business Profile, Yelp, Apple Maps, Bing and key directories: name, address, phone, hours, categories and services",
+      "Website pages AI can quote: clear service, area and FAQ pages stating your halal status, languages, hours and prices in plain sentences, with schema markup",
+      "A robots and llms.txt check so AI crawlers are actually allowed to read your site, not silently blocked",
+      "Review replies and a steady reviews system, because fresh, answered reviews are one of the signals assistants weigh",
+      "Third-party mentions earned honestly — local directories, community listings and genuine local press angles, never fake reviews or planted mentions",
+      "Monthly re-testing of the same prompts with a plain report: where you are named, where competitors still win, and what we fix next"
+    ],
+    "proof": "The behaviour is measured, not imagined. BrightLocal reported in February 2026 that 45% of US adults had used AI tools for local business recommendations in the previous year, up from just 6% a year earlier. SOCi's 2026 Local Discovery Index found AI use for finding local businesses rising from 9% to 52% in a year. And the gap is exactly where small businesses sit: an Indexed study in November 2026 tested 284 small businesses with 852 questions across four AI engines and found 55% were never named by any engine, while 79% of answers named only competitors. Specialist GEO agencies exist, but published pricing puts the median retainer near $6,850 a month, with local starter packages around $2,950 a month — far beyond a neighbourhood restaurant or clinic. Our sprint is $499 once, then $249 to $399 a month. The honest limits: we never guarantee that any AI assistant will recommend you — answers change from day to day — and we never fake reviews or mentions. What we do is make your facts clear, consistent and quotable everywhere the assistants look, then show you the prompt results every month.",
+    "priceLabel": "$499 fix sprint + $249–$399/mo",
+    "priceNote": "The one-time fix sprint is $499 — listings corrected, quotable service and FAQ pages with schema, AI-crawler check, reviews system — plus a retainer of $249 to $399 a month for monthly prompt re-testing, content and mentions. It starts with a free 3-prompt audit on WhatsApp: we show you exactly what the assistants say about your category today, before any money changes hands.",
+    "process": [
+      {
+        "title": "Free 3-prompt audit",
+        "text": "Message us on WhatsApp with your business and city. We ask ChatGPT, Gemini and Perplexity what your customers ask — best halal restaurant, Urdu-speaking dentist, and the like — and send you the screenshots, whoever gets named."
+      },
+      {
+        "title": "The $499 fix sprint",
+        "text": "We correct your listing facts everywhere, publish the service, area and FAQ pages assistants quote, add schema, open your site to AI crawlers, and start your reviews system — every claim checked with you before it goes live."
+      },
+      {
+        "title": "Monthly prompt tests",
+        "text": "Each month we re-run your ten customer prompts across the four engines and report plainly: named or not, who won instead, and the next fixes. No vanity metrics, no screenshots cherry-picked to flatter."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee ChatGPT will recommend my business?",
+        "a": "No — and be careful with anyone who says they can. AI answers change from day to day; research shows only a share of named businesses repeat when the same question is asked again. What we guarantee is the work: your facts corrected and consistent, quotable pages published, AI crawlers allowed in, mentions earned honestly, and the same ten prompts re-tested and reported every month so you see the trend, not a promise."
+      },
+      {
+        "q": "How much does AI Answer Visibility cost?",
+        "a": "The fix sprint is $499 once, then $249 to $399 a month for monitoring, content and mentions. Compare that with published GEO agency pricing — a median retainer near $6,850 a month and local starter packages around $2,950 a month. It starts with a free 3-prompt audit on WhatsApp, so you see your current position before deciding anything."
+      },
+      {
+        "q": "We already rank well on Google. Why do we need this?",
+        "a": "Because asking is replacing searching. BrightLocal found 45% of US adults used AI tools for local recommendations in a year, up from 6% the year before. A strong Google ranking does not put your name in a ChatGPT answer — consistent facts, quotable pages and mentions do. This service covers the channel your Google ranking cannot see."
+      },
+      {
+        "q": "What exactly do you fix in the sprint?",
+        "a": "Four things. Your listing facts — name, address, phone, hours, categories — made identical on Google, Yelp, Apple Maps, Bing and directories. Your website: service, area and FAQ pages that state your halal status, languages and hours in plain sentences, with schema. Your site's AI access: robots and llms.txt checked so crawlers are not blocked. And your trust signals: review replies, a reviews system and honest third-party mentions."
+      },
+      {
+        "q": "Why does halal and language wording matter to an AI assistant?",
+        "a": "Because assistants recommend from stated facts. If your certification, your Urdu or Arabic service, or your women-only hours are only in a photo, a logo or your customers' heads, the assistant cannot say them — so it recommends a competitor whose facts are written down. We write your real strengths in the plain sentences assistants quote, checked and approved by you first."
+      },
+      {
+        "q": "How will I know it is working?",
+        "a": "You get the same ten customer prompts re-tested every month across ChatGPT, Gemini, Perplexity and Google AI Mode, with screenshots and a plain count of where you are named, where competitors win, and what we fix next. One screenshot proves nothing; the monthly trend is the report."
+      }
+    ],
+    "related": [
+      "90-day-local-seo",
+      "halal-local-seo",
+      "gbp-fix-review-system"
+    ],
+    "isNew": true,
+    "image": "/images/services/ai-answer-visibility-hero.jpg",
+    "imageAlt": "A halal restaurant owner in an apron looking thoughtfully at his smartphone in his warm, empty restaurant in the evening",
+    "imageCaption": "Your customers are asking an AI assistant where to eat tonight. The answer names three restaurants — the question is whether yours is one of them.",
+    "extraImages": [
+      {
+        "after": "deliverables",
+        "src": "/images/services/ai-answer-visibility-clinic.jpg",
+        "alt": "A clinic receptionist in hijab answering the phone at a bright modern reception desk",
+        "caption": "When a family asks for a clinic that speaks their language, the assistant can only name clinics that say so in plain words. We make sure yours does."
+      }
+    ]
+  }
 ];
 
 export function getService(slug: string): Service | undefined {

@@ -9645,6 +9645,125 @@ export const ARTICLES: Article[] = [
       }
     ]
   }
+,
+  {
+    "slug": "how-halal-businesses-get-named-in-ai-answers",
+    "title": "How Halal Businesses Get Named in AI Answers",
+    "service": "ai-answer-visibility",
+    "excerpt": "Customers now ask ChatGPT instead of searching Google — and the answer names only a few businesses. Here is the visibility work we do so yours is one of them.",
+    "image": "/images/blog/how-halal-businesses-get-named-in-ai-answers.jpg",
+    "imageAlt": "A customer on his sofa in the evening asking his smartphone for a recommendation, a lit grocery store across the street",
+    "imageCaption": "The recommendation now happens on the sofa, in a chat window. Three names get mentioned. Everyone else is invisible.",
+    "extraImages": [
+      {
+        "after": "What we fix in the $499 sprint",
+        "src": "/images/blog/how-halal-businesses-get-named-in-ai-answers-2.jpg",
+        "alt": "A shop owner reading a monthly report with simple bar charts at his counter, laptop beside him",
+        "caption": "Every month we re-ask your customers' questions and report the trend plainly — named, not named, and what we fix next."
+      }
+    ],
+    "related": [
+      {
+        "slug": "how-local-businesses-win-the-map-in-90-days",
+        "title": "How Local Businesses Win the Map in 90 Days"
+      },
+      {
+        "slug": "why-local-businesses-lose-customers-on-google",
+        "title": "Why Local Businesses Lose Customers on Google"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you guarantee ChatGPT will recommend my business?",
+        "a": "No — and be careful with anyone who says they can. AI answers change from day to day; research shows only a share of named businesses repeat when the same question is asked again. What we guarantee is the work: your facts corrected and consistent, quotable pages published, AI crawlers allowed in, mentions earned honestly, and the same ten prompts re-tested and reported every month so you see the trend, not a promise."
+      },
+      {
+        "q": "How much does AI Answer Visibility cost?",
+        "a": "The fix sprint is $499 once, then $249 to $399 a month for monitoring, content and mentions. Compare that with published GEO agency pricing — a median retainer near $6,850 a month and local starter packages around $2,950 a month. It starts with a free 3-prompt audit on WhatsApp, so you see your current position before deciding anything."
+      },
+      {
+        "q": "We already rank well on Google. Why do we need this?",
+        "a": "Because asking is replacing searching. BrightLocal found 45% of US adults used AI tools for local recommendations in a year, up from 6% the year before. A strong Google ranking does not put your name in a ChatGPT answer — consistent facts, quotable pages and mentions do. This service covers the channel your Google ranking cannot see."
+      },
+      {
+        "q": "What exactly do you fix in the sprint?",
+        "a": "Four things. Your listing facts — name, address, phone, hours, categories — made identical on Google, Yelp, Apple Maps, Bing and directories. Your website: service, area and FAQ pages that state your halal status, languages and hours in plain sentences, with schema. Your site's AI access: robots and llms.txt checked so crawlers are not blocked. And your trust signals: review replies, a reviews system and honest third-party mentions."
+      },
+      {
+        "q": "Why does halal and language wording matter to an AI assistant?",
+        "a": "Because assistants recommend from stated facts. If your certification, your Urdu or Arabic service, or your women-only hours are only in a photo, a logo or your customers' heads, the assistant cannot say them — so it recommends a competitor whose facts are written down. We write your real strengths in the plain sentences assistants quote, checked and approved by you first."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The short answer: assistants name businesses whose facts are clear",
+        "paragraphs": [
+          "When a customer asks ChatGPT for the best halal restaurant in Houston, or Gemini for an Urdu-speaking dentist nearby, the assistant does not search the way Google does. It assembles an answer from facts it can find and trust: listing data from Google, Yelp, Apple Maps and Bing, the words on your own website, your reviews and how you reply to them, and mentions of your business on other sites. It then names a short list — usually two to four businesses — with confident reasons. If your facts are inconsistent, thin, or never written down in plain sentences, you are simply not in that list, however good your food or your dentistry is.",
+          "That is the work our AI Answer Visibility service does for halal and diaspora local businesses. We start by showing you the truth for free: three real customer prompts, asked on the real assistants, screenshots sent to you whoever gets named. Then, if you want it fixed, a $499 sprint corrects the facts, pages and signals behind the answer, and a monthly retainer re-tests the same questions so you watch your name appear more often, in plain numbers. This article explains what we check, what we fix, and what nobody honest can promise."
+        ]
+      },
+      {
+        "heading": "Why this matters now, in numbers",
+        "paragraphs": [
+          "This is not a prediction; it is measured behaviour. BrightLocal reported in February 2026 that 45% of US adults had used AI tools to get local business recommendations in the previous twelve months — up from just 6% a year earlier. SOCi's 2026 Local Discovery Index found the share using AI to find local businesses in the previous thirty days rising from 9% to 52% in a single year. AI assistants are now one of the main ways customers choose where to eat, shop and book, alongside Google and social media.",
+          "The uncomfortable part is who gets named. An Indexed study in November 2026 tested 284 small businesses with 852 customer-style questions across four AI engines. Fifty-five percent of those businesses were never named by any engine, and in 79% of answers only competitors were named. A WSI survey the following month found that while 86% of business leaders knew customers use AI to find businesses, more than half had never once checked their own category. Most owners are losing customers in a channel they have never looked at — which is why our first step is always the free screenshot audit, not a sales pitch."
+        ],
+        "bullets": [
+          "45% of US adults used AI for local recommendations in a year, up from 6% (BrightLocal, Feb 2026)",
+          "AI local discovery rose from 9% to 52% in a year (SOCi, 2026)",
+          "55% of small businesses were never named by any AI engine in testing (Indexed, Nov 2026)",
+          "In 79% of answers, only competitors were named (Indexed, Nov 2026)"
+        ]
+      },
+      {
+        "heading": "What we test: your customers' real questions",
+        "paragraphs": [
+          "We do not test vanity prompts. We write the questions your customers actually ask — best halal restaurant in your city, halal butcher open on Sunday, Urdu-speaking dentist near me, women-only salon hours, family restaurant with prayer space — ten of them, matched to your trade and your neighbourhood. Then we ask them on ChatGPT, Gemini, Perplexity and Google AI Mode, and record every answer: who was named, in what order, with what reasons, and what was said about you if you appeared at all.",
+          "That baseline report is yours whether or not you hire us, and the free version covers three prompts. Owners are often surprised twice: first that a competitor they consider weaker is being recommended, and second at the reasons given — the assistant praises the competitor's stated halal certification, languages or family seating, the very strengths the owner offers but never wrote down anywhere an assistant can read."
+        ]
+      },
+      {
+        "heading": "What we fix in the $499 sprint",
+        "paragraphs": [
+          "The sprint fixes the four layers an answer is built from. First, listing facts: your name, address, phone, hours, categories and services made identical on your Google Business Profile, Yelp, Apple Maps, Bing and the directories assistants draw from. Contradictions — an old phone number here, different hours there — teach an assistant to trust someone else. Second, your website: clear service, area and FAQ pages that state your halal status, certification, languages spoken, women-only hours and prices in plain sentences, with schema markup, because assistants quote sentences, not photos of menus.",
+          "Third, access: we check your robots file and add an llms.txt so AI crawlers are allowed to read your site at all — a surprising number of business sites silently block them. Fourth, trust signals: replies to your existing reviews, a simple system that earns fresh reviews honestly, and third-party mentions from local directories, community listings and genuine local press angles. Every claim about your business is checked and approved by you before it goes live, and we never fake a review or plant a mention; assistants and platforms both punish that, and so does your reputation."
+        ],
+        "bullets": [
+          "Identical listing facts on Google, Yelp, Apple Maps, Bing and directories",
+          "Service, area and FAQ pages assistants can quote, with schema",
+          "Robots and llms.txt checked so AI crawlers can read your site",
+          "Review replies, an honest reviews system and real third-party mentions"
+        ]
+      },
+      {
+        "heading": "Why halal and diaspora businesses need this most",
+        "paragraphs": [
+          "Generic GEO agencies — and their pricing is steep, with published medians near $6,850 a month and local starter packages around $2,950 a month — write generic copy. They do not state halal certification properly, they do not think about Urdu or Arabic service, women-only hours, family seating or prayer space, because those are not their world. Yet those are exactly the facts your customers ask about, and exactly the facts an assistant needs in plain words before it can recommend you for them.",
+          "That is our home ground. AA Digital Network works with halal and diaspora businesses every day, runs AI-crawler access checks on our own sites as routine, and already builds the local SEO and profile work this sits on top of. The sprint is $499 once and the retainer $249 to $399 a month — a fraction of agency pricing — because the work is focused: ten prompts, four engines, your facts made clear, re-tested monthly."
+        ]
+      },
+        {
+          "heading": "What the monthly report actually shows you",
+          "paragraphs": [
+            "A report is only useful if an owner can read it in five minutes and know exactly where things stand. Ours opens with the count that matters: out of your ten customer prompts, asked on four engines, in how many answers was your business named, and how does that compare with last month and with your baseline. Underneath sits the detail owners actually ask about — the exact wording each assistant used about you, which competitor won the prompts you missed, and whether the reasons given for choosing them are facts you also offer but have not yet stated clearly enough. When a competitor is praised for Sunday hours you also keep, or a language your own staff speaks, that is not bad luck; it is a fixable sentence, and it goes on next month's list.",
+            "The report also separates movement from noise. Because AI answers vary, a single good week proves little and a single bad week should not panic anyone. We track the trend across months, note which fixes went live in between — a corrected listing, a new FAQ page, a fresh run of answered reviews, a community mention — and say plainly which changes appear to be working and which prompts remain stubborn. If a prompt is dominated by a large chain with hundreds of reviews, we will tell you that too, and shift effort to the questions a neighbourhood business can realistically win: the language-specific, certification-specific and area-specific questions your best customers ask. That honesty is the difference between a visibility service and a monthly screenshot with an invoice attached."
+          ],
+          "bullets": [
+            "Named in how many of forty prompt-and-engine combinations, versus baseline",
+            "The exact words each assistant used about your business",
+            "Which competitors won the prompts you missed, and why",
+            "Fixes completed this month and the next three planned"
+          ]
+        },
+      {
+        "heading": "What nobody can promise, and what we report instead",
+        "paragraphs": [
+          "Plainly: nobody can guarantee an AI assistant will recommend you. Answers vary from day to day — BrightLocal's research shows only a share of named businesses repeat when the same question is asked again — so a single screenshot, ours or anyone's, proves nothing. Anyone selling a guaranteed ChatGPT recommendation is selling a story. What can be done, and what we do, is remove every reason the assistant currently has to skip you: wrong facts, missing pages, blocked crawlers, silent reviews, no mentions.",
+          "Then we measure honestly. Every month the same ten prompts are re-asked on the same four engines, and you receive the count: named in how many answers, in what position, who won the rest, and what we fix next. If the trend is not moving, you will see that in the same report. Start with the free 3-prompt audit on WhatsApp — see what the assistants say about your category today, competitor names and all, and decide from evidence, not from our say-so."
+        ]
+      }
+    ]
+  }
 ];
 
 export function getArticle(slug: string): Article | undefined {

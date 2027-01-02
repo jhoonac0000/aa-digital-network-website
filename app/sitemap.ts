@@ -192,6 +192,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/services/us-llc-registration-pakistani-founders`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/blog/how-pakistani-founders-open-a-us-llc`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/services/90-day-local-seo`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/blog/how-local-businesses-win-the-map-in-90-days`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 }
+    { url: `${SITE_URL}/blog/how-local-businesses-win-the-map-in-90-days`, lastModified: "2027-01-01", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/services/ai-answer-visibility`, lastModified: "2027-01-02", changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/blog/how-halal-businesses-get-named-in-ai-answers`, lastModified: "2027-01-02", changeFrequency: "weekly", priority: 0.8 }
   ];
 }

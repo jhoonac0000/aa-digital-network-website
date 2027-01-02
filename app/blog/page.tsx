@@ -18,6 +18,12 @@ export default function BlogPage() {
         service page if you want help with it.
       </p>
       <div className="grid">
+<div className="card" key="how-halal-businesses-get-named-in-ai-answers">
+            <img className="card-img" src="/images/blog/how-halal-businesses-get-named-in-ai-answers.jpg" alt="A customer on his sofa in the evening asking his smartphone for a recommendation, a lit grocery store across the street" width={2048} height={1152} loading="lazy" />
+            <h3><Link href="/blog/how-halal-businesses-get-named-in-ai-answers">How Halal Businesses Get Named in AI Answers</Link></h3>
+            <p>Customers now ask ChatGPT instead of searching Google — and the answer names only a few businesses. Here is the visibility work we do so yours is one of them.</p>
+            <p className="small"><Link href="/services/ai-answer-visibility">Related service →</Link></p>
+          </div>
 <div className="card" key="how-local-businesses-win-the-map-in-90-days">
             <img className="card-img" src="/images/blog/how-local-businesses-win-the-map-in-90-days.jpg" alt="A person on a city sidewalk searching on a smartphone for a nearby local business, cafe and barbershop behind" width={2048} height={1152} loading="lazy" />
             <h3><Link href="/blog/how-local-businesses-win-the-map-in-90-days">How Local Businesses Win the Map in 90 Days</Link></h3>
